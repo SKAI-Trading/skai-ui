@@ -32,6 +32,8 @@ export function specBuilder(figma, lib, opt) {
   const SPLIT = (opt && opt.split) || 60000;
   const MIN_CUT = (opt && opt.minCut) || 4000;
   const MAX_TEXT = 500;
+  // U+2026, from its code: the script stays printable ASCII with no escape a copy could turn into the character.
+  const ELLIPSIS = String.fromCharCode(0x2026);
   const MAX_DEPTH = 80;
   const MIXED = figma.mixed;
   const AL = { HORIZONTAL: 'H', VERTICAL: 'V', GRID: 'G' };
@@ -199,7 +201,7 @@ export function specBuilder(figma, lib, opt) {
     let e = MAX_TEXT;
     const c = t.charCodeAt(e - 1);
     if (c >= 0xd800 && c < 0xdc00) e--;
-    return t.slice(0, e) + '\u2026';
+    return t.slice(0, e) + ELLIPSIS;
   };
   const lineHeight = (v) => (!v || v.unit === 'AUTO' ? 'auto' : v.unit === 'PERCENT' ? rd(v.value) + '%' : rd(v.value));
   const spacing = (v) => (!v ? 0 : v.unit === 'PERCENT' ? rd(v.value) + '%' : rd(v.value));

@@ -667,6 +667,21 @@ export async function runScript(text, figma) {
   return JSON.parse(JSON.stringify(out));
 }
 
+/**
+ * What in a script would not survive being copied by hand: a character outside
+ * printable ASCII (a newline is allowed), or a \u or \x escape, which a copy has
+ * been seen to send as the character it names. Each as [offset, what].
+ */
+export function scriptProblems(text) {
+  const out = [];
+  for (let i = 0; i < text.length; i++) {
+    const c = text.charCodeAt(i);
+    if (c !== 10 && (c < 32 || c > 126)) out.push([i, `char ${c.toString(16)}`]);
+  }
+  for (const m of text.matchAll(/\\(?:u[0-9a-fA-F]{4}|u\{|x[0-9a-fA-F]{2})/g)) out.push([m.index, `escape ${m[0]}`]);
+  return out;
+}
+
 /** The item list a segment holding a whole stream carries. */
 const segItems = (seg) => transport.decode(seg.z.join(""), seg.zh).value;
 
@@ -743,6 +758,12 @@ async function selfTest() {
     ok ? pass++ : fail++;
   };
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "figma-sync-selftest-"));
+  // Every script this test runs, so the last check can hold each one to what a hand copy survives.
+  const scripts = [];
+  const run = (text, figma) => {
+    scripts.push(text);
+    return runScript(text, figma);
+  };
   const FILE = "FIXTUREFILEKEY00000000A";
   let clock = Date.parse("2026-09-24T08:00:00Z");
   const mkctx = (name, extra = {}) => {
@@ -760,6 +781,10 @@ async function selfTest() {
   check("keys sort, whitespace goes, syncedAt drops at any depth", canonicalJson({ b: 1, a: { syncedAt: "x", z: [1, { y: 2, syncedAt: 3 }] }, syncedAt: "t" }) === '{"a":{"z":[1,{"y":2}]},"b":1}');
   check("undefined values drop, undefined slots and NaN become null, -0 is 0", canonicalJson({ u: undefined, a: [undefined, NaN, -0] }) === '{"a":[null,null,0]}');
   check("quote, backslash and control characters escape; other text is kept", canonicalJson(['q"\\', "a\nb\u0001", "✅ é 🎰"]) === '["q\\"\\\\","a\\u000ab\\u0001","✅ é 🎰"]');
+  const unitRef = (c) => (c === 34 ? '"\\""' : c === 92 ? '"\\\\"' : c < 32 ? `"\\u${c.toString(16).padStart(4, "0")}"` : `"${String.fromCharCode(c)}"`);
+  let unitBad = null;
+  for (let c = 0; c < 0x10000 && unitBad === null; c++) if (canonicalJson(String.fromCharCode(c)) !== unitRef(c)) unitBad = c;
+  check("every UTF-16 code unit alone: below 32 as \\u00XX, quote and backslash escaped, any other kept as itself", unitBad === null, unitBad);
   const refFnv = (s) => {
     let h = 0xcbf29ce484222325n;
     for (const b of Buffer.from(s, "utf8")) h = ((h ^ BigInt(b)) * 0x100000001b3n) & 0xffffffffffffffffn;
@@ -784,7 +809,7 @@ async function selfTest() {
   check("a hash script stays under the script budget", hs.length < pack.SCRIPT_BUDGET, hs.length);
   let hr;
   try {
-    hr = await runScript(hs, m1.figma);
+    hr = await run(hs, m1.figma);
   } catch (e) {
     hr = { error: e.message };
   }
@@ -794,7 +819,7 @@ async function selfTest() {
   check("the result's checksum verifies", sumOk(hr));
   check("the result reports how long page loading and the rest took", Array.isArray(hr.ms) && hr.ms.length === 2 && hr.ms.every((x) => Number.isFinite(x) && x >= 0), hr.ms);
   const es = pack.extractScript({ file: FILE, nonce: "n-ext-1", pages: ["1:1", "2:1"], ids: [["10:1", 0, null]] });
-  const er = await runScript(es, mockFigma(docRaw()).figma);
+  const er = await run(es, mockFigma(docRaw()).figma);
   const seg = er.segs && er.segs[0];
   const parts = seg ? assemble(segItems(seg)) : [];
   const tree = parts[0] && parts[0].tree;
@@ -804,6 +829,12 @@ async function selfTest() {
   check("the frame hash is the FNV-1a of the canonical tree", tree && treeHash(tree) === seg.H);
   const again = seg ? transport.encode(segItems(seg)) : null;
   check("the script packs a frame to exactly the bytes the module does, dictionary and all", again && again.b64 === seg.z.join("") && again.bytes.length === seg.Z && again.zh === seg.zh && Buffer.byteLength(again.text) === seg.R, seg && [seg.Z, again && again.bytes.length]);
+  const longDoc = docRaw();
+  const longText = "a".repeat(499) + "🎰" + "b".repeat(200);
+  longDoc.pages[0].children.push({ id: "70:1", type: "FRAME", name: "Long text", x: 0, y: 0, width: 400, height: 40, children: [{ id: "70:2", type: "TEXT", name: "Body", x: 0, y: 0, width: 400, height: 40, characters: longText, fontName: { family: "Inter", style: "Regular" }, fontSize: 12, fontWeight: 400, lineHeight: { unit: "AUTO" }, letterSpacing: { unit: "PIXELS", value: 0 }, textStyleId: "", fills: [] }] });
+  const lr = await run(pack.extractScript({ file: FILE, nonce: "n-long", pages: ["1:1"], ids: [["70:1", 0, null]] }), mockFigma(longDoc).figma);
+  const cutText = lr.segs && lr.segs[0] ? assemble(segItems(lr.segs[0]))[0].tree.c[0].tx.c : null;
+  check("text over 500 characters is cut before a split pair and ends in U+2026", cutText === "a".repeat(499) + "…", cutText && [cutText.length, cutText.slice(-3)]);
 
   console.log("ingest writes the spec, and the stored bytes hash to the live hash");
   const c1 = mkctx("ingest", { frames: [{ key: `${FILE}:10:1`, fileKey: FILE, node: "10:1", pageId: "1:1", order: 0 }] });
@@ -836,14 +867,14 @@ async function selfTest() {
   const title = m2.raw.pages[0].children[0].children[0];
   title.characters = "Buy No";
   const m2b = mockFigma(m2.raw);
-  const hr2 = await runScript(pack.hashScript({ file: FILE, nonce: "n-hash-3", pages: ["1:1"], ids: ["10:1"] }), m2b.figma);
+  const hr2 = await run(pack.hashScript({ file: FILE, nonce: "n-hash-3", pages: ["1:1"], ids: ["10:1"] }), m2b.figma);
   check("changing one text node changes the frame hash", hr2.frames["10:1"] !== hr.frames["10:1"]);
   const h2 = hashIngest(c1, hr2);
   check("a moved live hash marks the stored frame stale", h2.stale.includes(`${FILE}:10:1`) && loadIndex(c1).frames[`${FILE}:10:1`].stale === true, h2);
   check("status counts it stale", status(c1).stale === 1);
   const moved = mockFigma(docRaw());
   moved.raw.pages[0].children[0].x = 99999;
-  const hr3 = await runScript(pack.hashScript({ file: FILE, nonce: "n-hash-4", pages: ["1:1"], ids: ["10:1"] }), mockFigma(moved.raw).figma);
+  const hr3 = await run(pack.hashScript({ file: FILE, nonce: "n-hash-4", pages: ["1:1"], ids: ["10:1"] }), mockFigma(moved.raw).figma);
   check("moving the frame on the canvas does not change its hash", hr3.frames["10:1"] === hr.frames["10:1"]);
 
   console.log("the ledger and the budget");
@@ -890,7 +921,7 @@ async function selfTest() {
   c3.hooks.beforeWrite = () => {
     throw new Error("crash after the ledger line");
   };
-  const er3 = await runScript(pack.extractScript({ file: FILE, nonce: "n-ext-crash", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
+  const er3 = await run(pack.extractScript({ file: FILE, nonce: "n-ext-crash", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
   let crashed = null;
   try {
     extractIngest(c3, er3);
@@ -902,7 +933,7 @@ async function selfTest() {
   check("and nothing was written to the store", !fs.existsSync(c3.indexFile) && !fs.existsSync(path.join(c3.storeDir, FILE)));
 
   const c4 = mkctx("damaged");
-  const er4 = await runScript(pack.extractScript({ file: FILE, nonce: "n-ext-dmg", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
+  const er4 = await run(pack.extractScript({ file: FILE, nonce: "n-ext-dmg", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
   const damaged = JSON.parse(JSON.stringify(er4));
   const z0 = damaged.segs[0].z[0];
   damaged.segs[0].z[0] = z0.slice(0, 9) + (z0[9] === "A" ? "B" : "A") + z0.slice(10);
@@ -924,8 +955,8 @@ async function selfTest() {
   big.pages[0].children.push(bigFrame("30:1", 3, 25));
   const mb = mockFigma(big);
   const split = { split: 4000, minCut: 500 };
-  const hb = await runScript(pack.hashScript({ file: FILE, nonce: "n-hb", pages: ["1:1"], ids: ["30:1"], ...split }), mb.figma);
-  const eb = await runScript(pack.extractScript({ file: FILE, nonce: "n-eb", pages: ["1:1"], ids: [["30:1", 0, null]], budget: 60000, ...split }), mb.figma);
+  const hb = await run(pack.hashScript({ file: FILE, nonce: "n-hb", pages: ["1:1"], ids: ["30:1"], ...split }), mb.figma);
+  const eb = await run(pack.extractScript({ file: FILE, nonce: "n-eb", pages: ["1:1"], ids: [["30:1", 0, null]], budget: 60000, ...split }), mb.figma);
   const bparts = assemble(segItems(eb.segs[0]));
   const refs = bparts[0].tree.c.filter((k) => k.ref);
   check("a frame over the split size is cut into ref parts", bparts.length === 4 && refs.length === 3, bparts.map((p) => p.node));
@@ -936,7 +967,7 @@ async function selfTest() {
   const idx5 = loadIndex(c5).frames;
   check("parts are stored beside the frame, indexed under frame/part, and name their frame", idx5[`${FILE}:30:1/30:900`] && idx5[`${FILE}:30:1/30:900`].partOf === `${FILE}:30:1` && idx5[`${FILE}:30:1/30:900`].path === `store/${FILE}/30-1/30-900.json`, Object.keys(idx5));
   big.pages[0].children[big.pages[0].children.length - 1].children[2].children[7].characters = "changed deep inside a part";
-  const hb2 = await runScript(pack.hashScript({ file: FILE, nonce: "n-hb2", pages: ["1:1"], ids: ["30:1"], ...split }), mockFigma(big).figma);
+  const hb2 = await run(pack.hashScript({ file: FILE, nonce: "n-hb2", pages: ["1:1"], ids: ["30:1"], ...split }), mockFigma(big).figma);
   check("a change inside a cut part changes the frame hash", hb2.frames["30:1"] !== hb.frames["30:1"]);
 
   const c6 = mkctx("transfer", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
@@ -950,7 +981,7 @@ async function selfTest() {
   while (calls < 30) {
     const plan = await planExtractScript(Object.assign(c6, { split: split.split, minCut: split.minCut }), { budget: tiny });
     if (!plan.plan) break;
-    const res = await runScript(plan.text, mt.figma);
+    const res = await run(plan.text, mt.figma);
     biggest = Math.max(biggest, resultBytes(res));
     last = extractIngest(c6, res);
     calls++;
@@ -961,7 +992,7 @@ async function selfTest() {
   const c7 = mkctx("restart", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
   Object.assign(c7, { split: split.split, minCut: split.minCut, maxCalls: 40 });
   const p1 = await planExtractScript(c7, { budget: tiny });
-  extractIngest(c7, await runScript(p1.text, mockFigma(big).figma));
+  extractIngest(c7, await run(p1.text, mockFigma(big).figma));
   const changed = JSON.parse(JSON.stringify(big));
   changed.pages[0].children[changed.pages[0].children.length - 1].children[0].children[0].characters = "edited mid-transfer";
   const mc = mockFigma(changed);
@@ -970,17 +1001,17 @@ async function selfTest() {
   while (n7 < 30) {
     const plan = await planExtractScript(c7, { budget: tiny });
     if (!plan.plan) break;
-    refused7 += extractIngest(c7, await runScript(plan.text, mc.figma)).refused.length;
+    refused7 += extractIngest(c7, await run(plan.text, mc.figma)).refused.length;
     n7++;
   }
-  const hc = await runScript(pack.hashScript({ file: FILE, nonce: "n-hc", pages: ["1:1"], ids: ["30:1"], ...split }), mockFigma(changed).figma);
+  const hc = await run(pack.hashScript({ file: FILE, nonce: "n-hc", pages: ["1:1"], ids: ["30:1"], ...split }), mockFigma(changed).figma);
   const v7 = verifyStored(c7, `${FILE}:30:1`);
   check("a design edited mid-transfer restarts the transfer and stores the new design", v7 && v7.recomputed === hc.frames["30:1"], v7);
   check("the restart happens inside Figma, in the same call, so no slice is wasted", refused7 === 0, refused7);
   const c8 = mkctx("oversize", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
   Object.assign(c8, { split: split.split, minCut: split.minCut, maxCalls: 3 });
   const p8 = await planExtractScript(c8, { budget: tiny });
-  const r8 = extractIngest(c8, await runScript(p8.text, mockFigma(big).figma));
+  const r8 = extractIngest(c8, await run(p8.text, mockFigma(big).figma));
   const next8 = await planExtractScript(c8, { budget: tiny });
   const forced8 = await planExtractScript(c8, { budget: tiny, file: FILE, nodes: ["30:1"] });
   check("a transfer that would need more than the per-frame cap is parked, not planned again", r8.partial[0] && r8.partial[0].oversize === true && next8.plan === null && status(c8).oversize.length === 1, [r8.partial, next8.plan]);
@@ -989,13 +1020,13 @@ async function selfTest() {
   // Budgets from measured packed sizes: `alone` is a result holding only the
   // first frame, `whole` the second frame's segment when it is sent whole.
   const sliceBytes = (s) => Buffer.from(s.z.join(""), "base64").length;
-  const one = async (ids, budget, m) => runScript(pack.extractScript({ file: FILE, nonce: "n-size", pages: ["1:1"], ids, budget, ...split }), m.figma);
+  const one = async (ids, budget, m) => run(pack.extractScript({ file: FILE, nonce: "n-size", pages: ["1:1"], ids, budget, ...split }), m.figma);
   const mb10 = mockFigma(big);
   const alone20 = resultBytes(await one([["20:1", 0, null]], 60000, mb10));
   const whole30 = resultBytes((await one([["30:1", 0, null]], 60000, mb10)).segs[0]);
   const room10 = Math.floor(whole30 * 0.6);
   const b10a = alone20 + room10;
-  const r10 = await runScript(pack.extractScript({ file: FILE, nonce: "n-late", pages: ["1:1"], ids: [["20:1", 0, null], ["30:1", 0, null]], budget: b10a, ...split }), mockFigma(big).figma);
+  const r10 = await run(pack.extractScript({ file: FILE, nonce: "n-late", pages: ["1:1"], ids: [["20:1", 0, null], ["30:1", 0, null]], budget: b10a, ...split }), mockFigma(big).figma);
   const s10 = r10.segs || [];
   check(
     "a frame too big for the room left still starts, as the last segment, when a quarter of the budget is free",
@@ -1008,7 +1039,7 @@ async function selfTest() {
   const alone40 = resultBytes(await one([["40:1", 0, null]], 60000, m10));
   const room10b = Math.floor(alone40 / 3) - 20;
   const b10 = alone40 + room10b;
-  const r10b = await runScript(pack.extractScript({ file: FILE, nonce: "n-late-b", pages: ["1:1"], ids: [["40:1", 0, null], ["30:1", 0, null]], budget: b10, ...split }), m10.figma);
+  const r10b = await run(pack.extractScript({ file: FILE, nonce: "n-late-b", pages: ["1:1"], ids: [["40:1", 0, null], ["30:1", 0, null]], budget: b10, ...split }), m10.figma);
   check(
     "with less than a quarter of the budget free it waits in rest instead (and not for want of the minimum room)",
     room10b < b10 / 4 && room10b >= 450 && room10b < whole30 && (r10b.segs || []).length === 1 && r10b.segs[0].f === "40:1" && r10b.rest[0] === "30:1" && resultBytes(r10b) <= b10,
@@ -1016,7 +1047,7 @@ async function selfTest() {
   );
 
   const waiting = Array.from({ length: 20 }, (_, k) => [`${7000 + k}:${80000 + k}`, 0, null]);
-  const r10c = await runScript(pack.extractScript({ file: FILE, nonce: "n-rest", pages: ["1:1"], ids: [["30:1", 0, null], ...waiting], budget: 1400, ...split }), mockFigma(big).figma);
+  const r10c = await run(pack.extractScript({ file: FILE, nonce: "n-rest", pages: ["1:1"], ids: [["30:1", 0, null], ...waiting], budget: 1400, ...split }), mockFigma(big).figma);
   check(
     "a slice that fills the result still leaves room for every id sent back in rest",
     (r10c.segs || []).length === 1 && r10c.segs[0].f === "30:1" && sliceBytes(r10c.segs[0]) < r10c.segs[0].Z && r10c.rest.length === 20 && resultBytes(r10c) <= 1400 && resultBytes(r10c) > 1300,
@@ -1024,7 +1055,7 @@ async function selfTest() {
   );
 
   const c9 = mkctx("forged");
-  const er9 = await runScript(pack.extractScript({ file: FILE, nonce: "n-ext-forged", pages: ["1:1"], ids: [["20:1", 0, null]] }), mockFigma(docRaw()).figma);
+  const er9 = await run(pack.extractScript({ file: FILE, nonce: "n-ext-forged", pages: ["1:1"], ids: [["20:1", 0, null]] }), mockFigma(docRaw()).figma);
   const forged = segItems(er9.segs[0]);
   forged[2].n = "not what Figma drew";
   er9.segs[0] = repack(er9.segs[0], forged);
@@ -1032,7 +1063,7 @@ async function selfTest() {
   const r9 = extractIngest(c9, er9);
   check("a stream whose content does not hash to its part hash is refused, not stored", r9.stored.length === 0 && r9.refused.length === 1 && /hash does not match/.test(r9.refused[0].error) && !fs.existsSync(path.join(c9.storeDir, FILE, "20-1.json")), r9);
   const c9b = mkctx("miscounted");
-  const er9b = await runScript(pack.extractScript({ file: FILE, nonce: "n-ext-count", pages: ["1:1"], ids: [["20:1", 0, null]] }), mockFigma(docRaw()).figma);
+  const er9b = await run(pack.extractScript({ file: FILE, nonce: "n-ext-count", pages: ["1:1"], ids: [["20:1", 0, null]] }), mockFigma(docRaw()).figma);
   er9b.segs[0].T -= 1;
   const r9b = extractIngest(c9b, resum(er9b));
   check("a stream holding a different number of items than the frame declared is refused", r9b.stored.length === 0 && r9b.refused.length === 1 && /declared/.test(r9b.refused[0].error), r9b);
@@ -1069,8 +1100,8 @@ async function selfTest() {
   const goodScript = pack.extractScript({ file: FILE, nonce: "n-dict-ok", pages: ["1:1", "2:1"], ids: [["10:1", 0, null]] });
   const at300 = goodScript.indexOf("Coal 300");
   const slipScript = goodScript.slice(0, at300) + "Coal 3O0" + goodScript.slice(at300 + 8).replace('"nonce":"n-dict-ok"', '"nonce":"n-dict-slip"');
-  const okRes = await runScript(goodScript, mockFigma(docRaw()).figma);
-  const slipRes = await runScript(slipScript, mockFigma(docRaw()).figma);
+  const okRes = await run(goodScript, mockFigma(docRaw()).figma);
+  const slipRes = await run(slipScript, mockFigma(docRaw()).figma);
   const c16 = mkctx("dict-slip", { frames: [{ key: `${FILE}:10:1`, fileKey: FILE, node: "10:1", pageId: "1:1", order: 0 }] });
   const r16 = extractIngest(c16, slipRes);
   const v16 = verifyStored(c16, `${FILE}:10:1`);
@@ -1095,7 +1126,7 @@ async function selfTest() {
     for (let n = 0; n < 30; n++) {
       const plan = await planExtractScript(c, { budget: tiny });
       if (!plan.plan) break;
-      const res = await runScript(n === slipAt ? slipped(plan.text) : plan.text, m.figma);
+      const res = await run(n === slipAt ? slipped(plan.text) : plan.text, m.figma);
       const got = extractIngest(c, res);
       const s = (res.segs || [])[0] || {};
       log.push({ job: plan.plan.dz, id: plan.plan.ids[0] || [], dz: res.dz, o: s.o, refused: got.refused.length, have: got.partial[0] ? got.partial[0].have : null, stored: got.stored.length });
@@ -1137,7 +1168,7 @@ async function selfTest() {
   const stressDoc = docRaw();
   stressDoc.pages[0].children.push(stressFrame("60:1", 1600, 5));
   const ms = mockFigma(stressDoc);
-  const hs60 = await runScript(pack.hashScript({ file: FILE, nonce: "n-h60", pages: ["1:1"], ids: ["60:1"] }), ms.figma);
+  const hs60 = await run(pack.hashScript({ file: FILE, nonce: "n-h60", pages: ["1:1"], ids: ["60:1"] }), ms.figma);
   const c11 = mkctx("stress", { frames: [{ key: `${FILE}:60:1`, fileKey: FILE, node: "60:1", pageId: "1:1", order: 0 }] });
   c11.maxCalls = 40;
   let n11 = 0;
@@ -1146,7 +1177,7 @@ async function selfTest() {
   while (n11 < 40) {
     const plan = await planExtractScript(c11, {});
     if (!plan.plan) break;
-    const res = await runScript(plan.text, ms.figma);
+    const res = await run(plan.text, ms.figma);
     worst11 = Math.max(worst11, resultBytes(res));
     const got = extractIngest(c11, res);
     if (got.stored.length) packed11 = got.stored[0];
@@ -1163,7 +1194,7 @@ async function selfTest() {
   const c12 = mkctx("old-partial", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
   writeState(c12, { live: {}, partial: { [`${FILE}:30:1`]: { H: "7e29b21f4eee250f", T: 99, pg: "✅ Test", n: "Big board", w: 400, h: 3000, x: [{ _p: "30:1", _h: "7e29b21f4eee250f" }], calls: 1, oversize: true } } });
   const p12 = await planExtractScript(Object.assign(c12, { split: split.split, minCut: split.minCut }), {});
-  const r12 = p12.plan ? extractIngest(c12, await runScript(p12.text, mockFigma(big).figma)) : null;
+  const r12 = p12.plan ? extractIngest(c12, await run(p12.text, mockFigma(big).figma)) : null;
   check(
     "a transfer parked in the plain format before z1 is planned again from 0, and the frame is stored",
     p12.plan && p12.plan.ids[0][1] === 0 && p12.plan.ids[0][2] === null && r12 && r12.stored.length === 1 && !loadState(c12).partial[`${FILE}:30:1`],
@@ -1171,7 +1202,7 @@ async function selfTest() {
   );
 
   const c13 = mkctx("foreign");
-  const er13 = await runScript(pack.extractScript({ file: FILE, nonce: "n-foreign", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
+  const er13 = await run(pack.extractScript({ file: FILE, nonce: "n-foreign", pages: ["1:1"], ids: [["10:1", 0, null]] }), mockFigma(docRaw()).figma);
   let f13 = null;
   try {
     extractIngest(c13, resum({ ...er13, dz: "00000000" }));
@@ -1190,9 +1221,9 @@ async function selfTest() {
   const c14 = mkctx("wrong-continuation", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
   Object.assign(c14, { split: split.split, minCut: split.minCut, maxCalls: 40 });
   const p14 = await planExtractScript(c14, { budget: tiny });
-  const first14 = extractIngest(c14, await runScript(p14.text, mockFigma(big).figma));
+  const first14 = extractIngest(c14, await run(p14.text, mockFigma(big).figma));
   const next14 = await planExtractScript(c14, { budget: tiny });
-  const res14 = await runScript(next14.text, mockFigma(big).figma);
+  const res14 = await run(next14.text, mockFigma(big).figma);
   const other = resum(JSON.parse(JSON.stringify({ ...res14, nonce: "n-other" })));
   other.segs[0].H = "ffffffffffffffff";
   resum(other);
@@ -1200,7 +1231,7 @@ async function selfTest() {
   check("a slice that does not continue the transfer on record is refused and the transfer starts over", first14.partial.length === 1 && next14.plan.ids[0][1] === first14.partial[0].have && r14.refused.length === 1 && /does not continue/.test(r14.refused[0].error) && !loadState(c14).partial[`${FILE}:30:1`], [first14.partial, r14]);
   const c15 = mkctx("ragged", { frames: [{ key: `${FILE}:30:1`, fileKey: FILE, node: "30:1", pageId: "1:1", order: 0 }] });
   Object.assign(c15, { split: split.split, minCut: split.minCut, maxCalls: 40 });
-  const res15 = await runScript((await planExtractScript(c15, { budget: tiny })).text, mockFigma(big).figma);
+  const res15 = await run((await planExtractScript(c15, { budget: tiny })).text, mockFigma(big).figma);
   const s15 = res15.segs[0];
   const cut15 = Buffer.from(s15.z.join(""), "base64").subarray(0, 100);
   Object.assign(s15, transport.toLines(cut15.toString("base64")));
@@ -1208,9 +1239,19 @@ async function selfTest() {
   check("a first slice that is not a whole number of base64 groups is refused", cut15.length % 3 !== 0 && r15.refused.length === 1 && /whole number of base64 groups/.test(r15.refused[0].error), r15);
 
   console.log("the mock refuses writes");
-  const guardCheck = await runScript("try { figma.createRectangle(); return 'wrote'; } catch (e) { return String(e.message); }", mockFigma(docRaw()).figma);
-  const guardCheck2 = await runScript("const n = await figma.getNodeByIdAsync('10:2'); try { n.name = 'x'; return 'wrote'; } catch (e) { return String(e.message); }", mockFigma(docRaw()).figma);
+  const guardCheck = await run("try { figma.createRectangle(); return 'wrote'; } catch (e) { return String(e.message); }", mockFigma(docRaw()).figma);
+  const guardCheck2 = await run("const n = await figma.getNodeByIdAsync('10:2'); try { n.name = 'x'; return 'wrote'; } catch (e) { return String(e.message); }", mockFigma(docRaw()).figma);
   check("the mock throws on a figma write API and on a node property write, so a passing run proves read-only", /touched figma\.createRectangle/.test(guardCheck) && /write to 10:2/.test(guardCheck2), [guardCheck, guardCheck2]);
+
+  console.log("every script is printable ASCII");
+  // Scripts are pasted into use_figma by hand. A copy was measured sending an escape as the character it names: the
+  // same JavaScript in other bytes, so the dictionary check and the nonce's code comparison both see a slip.
+  const planned = [r119, r200].flatMap((r) => (r && r.scripts) || []).map((s) => s.text);
+  const made = [bigScript, ...planned, pack.extractScript({ file: FILE, nonce: "n-none", pages: [], ids: [["30:1", 64, "0123456789abcdef", transport.DICT_NONE]], dz: transport.DICT_NONE, ...split })];
+  const unsafe = [...scripts, ...made].map((t, i) => [i, scriptProblems(t).slice(0, 3)]).filter(([, p]) => p.length);
+  check(`every script the self-test made or ran (${scripts.length + made.length}) is printable ASCII with no \\u or \\x escape`, scripts.length > 30 && unsafe.length === 0, unsafe);
+  const escaped = scriptProblems(["a", "…", "\\u2026", "\\x1f", "\\u{1F3B0}", "\r"].join("\n")).map((p) => p[1]);
+  check("and that check sees a non-ASCII character, each escape form and a carriage return", escaped.join() === "char 2026,char d,escape \\u2026,escape \\x1f,escape \\u{", escaped);
 
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`\n${pass} passed, ${fail} failed`);

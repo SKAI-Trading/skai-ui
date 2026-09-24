@@ -16,7 +16,9 @@
  * and undefined array slots become null; undefined object values are dropped.
  */
 export function canonicalJson(value) {
-  const SAFE = /["\\\u0000-\u001f]/;
+  // The control range is built from char codes: a script sync prints is kept to printable ASCII with no \u escape,
+  // because a copy of one has been seen to turn an escape into the character it names.
+  const SAFE = new RegExp('["\\\\' + String.fromCharCode(0) + '-' + String.fromCharCode(31) + ']');
   const str = (s) => {
     if (!SAFE.test(s)) return '"' + s + '"';
     let o = '"';

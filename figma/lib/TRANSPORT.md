@@ -63,8 +63,14 @@ The driver measures the returned JSON in UTF-8 bytes as it builds it, and holds 
 so a result that stops early still fits. A last check after `ms` is set drops a segment rather than send a result over
 the budget; that check should never fire. `extract-script --budget <bytes>` changes the figure.
 
-After the codec, the base script and the dictionary, an extract script is about 37,400 characters. That is under the
+After the codec, the base script and the dictionary, an extract script is about 37,700 characters. That is under the
 45,000 that `pack.mjs` allows and use_figma's 50,000.
+
+Every script sync prints is printable ASCII (plus newlines) with no `\u` or `\x` escape in it. A copy of a script was
+measured sending the builder's `…` as the character itself: the same JavaScript in other bytes, which the
+nonce's code comparison then reports as a slip. So a character the scripts need that is not ASCII (the ellipsis a cut
+text ends in, the control range canonical JSON escapes) is made from its code with `String.fromCharCode`, and the
+dictionary is ASCII. The sync self-test holds every script it makes or runs to this.
 
 ## What makes it lossless, and what is checked where
 
