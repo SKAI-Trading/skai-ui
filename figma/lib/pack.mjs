@@ -235,6 +235,8 @@ export function planExtract({ frames, index, state, rank, file = null, nodes = n
     pick.push({ f, off: p ? p.got : 0, want: p ? p.H : null, dz: p ? p.dz : null });
     est += p ? Math.min(budget, p.Z - p.got + 400) : estimateBytes(idx[f.key]);
   }
+  // Nothing of the file asked for needs a call (the pool held other files' frames only), or the limit is 0.
+  if (!pick.length) return null;
   const pages = [...new Set(pick.map((p) => p.f.pageId).filter(Boolean))];
   return { file: fileKey, pages, dz, ids: pick.map((p) => [p.f.node, p.off, p.want, p.dz]), keys: pick.map((p) => p.f.key) };
 }

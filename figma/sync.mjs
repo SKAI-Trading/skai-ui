@@ -539,7 +539,7 @@ async function main(argv) {
       const budget = argOf(args, "--budget") ? Number(argOf(args, "--budget")) : undefined;
       const r = await planExtractScript(ctx, { file: argOf(args, "--file") || null, nodes: listOf(argOf(args, "--nodes")), limit, budget });
       if (r.why) console.error(`note: ${r.why}`);
-      if (!r.plan) return console.log("nothing to extract: every tracked frame is stored and none is stale");
+      if (!r.plan) return console.log(`nothing to extract: every tracked frame${argOf(args, "--file") ? ` of ${argOf(args, "--file")}` : ""} is stored and none is stale`);
       if (print) return process.stdout.write(r.text + "\n");
       const p = writeScript(outDir, `extract-${r.plan.file}-${r.nonce}.js`, r.text);
       console.log(`extract batch for ${r.plan.file}: ${r.plan.ids.length} frame(s), first ${r.plan.keys[0]}${r.plan.ids[0][1] ? ` (continuing at byte ${r.plan.ids[0][1]} of its packed stream)` : ""}`);
@@ -1078,6 +1078,17 @@ async function selfTest() {
   check("a worklist packet frame goes first, and a batch holds one file only", plan8.keys[0] === `${FILE}:10:1` && plan8.keys.length === 2 && plan8.file === FILE, plan8);
   const plan8b = pack.planExtract({ frames: frames8, index: { frames: { [`${FILE}:10:1`]: { hash: "x", bytes: 10 }, [`${FILE}:20:1`]: { hash: "y", bytes: 10, stale: true } } }, state: {}, rank: pack.rankOf([]) });
   check("stored fresh frames are skipped, stale ones are planned", plan8b.keys.includes(`${FILE}:20:1`) && !plan8b.keys.includes(`${FILE}:10:1`), plan8b);
+  const OTHER = "OTHERFILEKEY00000000000B";
+  const cDone = mkctx("file-done", { frames: [frames8[1], frames8[2]] });
+  extractIngest(cDone, er);
+  const doneFile = await planExtractScript(cDone, { file: FILE });
+  const doneNone = await planExtractScript(cDone, { limit: 0 });
+  const doneAll = await planExtractScript(cDone, {});
+  check(
+    "extract-script --file for a file with nothing to extract plans nothing (an empty batch crashed the CLI and wrote a script with no ids), as does --limit 0, while another file's missing frame is still planned",
+    doneFile.plan === null && !doneFile.text && doneNone.plan === null && doneAll.plan && doneAll.plan.file === OTHER && doneAll.plan.ids.length === 1,
+    [doneFile.plan, doneNone.plan, doneAll.plan],
+  );
   const manyIds = [];
   for (let i = 0; i < 1200; i++) manyIds.push({ key: `${FILE}:${9000 + i}:${100000 + i}`, fileKey: FILE, node: `${9000 + i}:${100000 + i}`, pageId: `${i % 7}:1`, order: i });
   const groups = pack.planHashGroups(manyIds);
