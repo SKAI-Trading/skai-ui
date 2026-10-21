@@ -201,6 +201,20 @@ describe("OrderBook level highlight — report d97f0616", () => {
     expect(b.lit()).toEqual([]);
   });
 
+  it("drops a highlight from its record once it is over", () => {
+    const b = mount(book(ASKS, BIDS));
+    b.next(book([[50001, 0.5], ...ASKS.slice(1)], BIDS));
+    b.after(801);
+    expect(b.lit()).toEqual([]);
+    // The record is private, so this reads it through the wall clock: set back
+    // a minute (an NTP correction, a laptop waking), an ended highlight still on
+    // record reads as running for that minute and holds the level dark.
+    vi.setSystemTime(Date.now() - 60_000);
+    b.next(book([[50001, 0.25], ...ASKS.slice(1)], BIDS));
+    b.after(1);
+    expect(b.lit()).toEqual(["ask 50001.0"]);
+  });
+
   it("only lights rows it draws", () => {
     const b = mount(book(ASKS, BIDS), { levels: 2 });
     b.next(book([...ASKS.slice(0, 2), [50003, 9]], BIDS));

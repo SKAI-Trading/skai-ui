@@ -335,7 +335,8 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
     // book, which is never compared with anything.
     const prevSizesRef = React.useRef<Map<string, number> | null>(null);
     // When each level's current highlight ends, so a second change inside it
-    // does not restart it.
+    // does not restart it. An entry goes with its highlight; kept, an ungrouped
+    // ladder would hold one for every price that ever lit.
     const flashEndsRef = React.useRef<Map<string, number>>(new Map());
     // Every pending start and end, cancelled on unmount: a live book schedules
     // these continuously, and a leaked one sets state on an unmounted widget.
@@ -384,14 +385,15 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
           later(delay, () => setFlashing((on) => new Map(on).set(key, end)));
           // Clears only its own highlight: a timer that fires late must not
           // put out the next one on the same level.
-          later(delay + FLASH_MS, () =>
+          later(delay + FLASH_MS, () => {
+            if (flashEndsRef.current.get(key) === end) flashEndsRef.current.delete(key);
             setFlashing((on) => {
               if (on.get(key) !== end) return on;
               const next = new Map(on);
               next.delete(key);
               return next;
-            }),
-          );
+            });
+          });
         });
       };
       light("ask", data.asks.slice(0, askLevels));
