@@ -146,15 +146,13 @@ describe("OrderBook depth bar — report ee0af2a5", () => {
   */
   it("draws both sides on one scale, so a thin side reads as thin", () => {
     const view = render(
-      <OrderBook
-        data={{ ...deepBook, asks: deepBook.asks.slice(0, 2) }}
-      />,
+      <OrderBook data={{ ...deepBook, asks: deepBook.asks.slice(0, 2) }} />
     );
     const widths = (label: string) =>
       Array.from(
         view.container
           .querySelector(`[aria-label="${label}"]`)!
-          .querySelectorAll<HTMLElement>('[aria-hidden="true"]'),
+          .querySelectorAll<HTMLElement>('[aria-hidden="true"]')
       ).map((bar) => bar.style.width);
     expect(widths("Bid orders")).toEqual(["12.5%", "25%", "50%", "100%"]);
     expect(widths("Ask orders")).toEqual(["12.5%", "25%"]);
@@ -166,7 +164,7 @@ describe("OrderBook depth bar — report ee0af2a5", () => {
       Array.from(
         view.container
           .querySelector(`[aria-label="${label}"]`)!
-          .querySelectorAll<HTMLElement>('[aria-hidden="true"]'),
+          .querySelectorAll<HTMLElement>('[aria-hidden="true"]')
       ).map((bar) => bar.style.width);
     for (const label of ["Ask orders", "Bid orders"]) {
       expect(widths(label)).toEqual(["50%", "100%"]);
@@ -254,15 +252,16 @@ describe("OrderBook ladder rows — report 1ec7f3d4", () => {
   running total from the spread (81,453 0.23469 / 0.23469, then 81,456 1.29908
   / 1.53377), and each bar is that figure over the deepest one drawn. A Total
   that was each row's own notional beside a bar that runs cumulative put two
-  different readings of depth side by side, and a click on a row fills the
-  whole stack down to it, which only a running total names.
+  different readings of depth side by side. The running total is also about
+  what a click on the row fills (the stack down to it, in base size, less the
+  clicker's own orders); a row's own notional is not.
 */
 describe("OrderBook Total column — report d97f0616", () => {
   const totals = (view: ReturnType<typeof render>, label: string) =>
     Array.from(
       view.container
         .querySelector(`[aria-label="${label}"]`)!
-        .querySelectorAll<HTMLElement>('[role="row"]'),
+        .querySelectorAll<HTMLElement>('[role="row"]')
     ).map((row) => row.querySelectorAll("span")[2].textContent);
   const fixed = (v: number) => v.toFixed(2);
 
@@ -290,7 +289,7 @@ describe("OrderBook Total column — report d97f0616", () => {
           bids: deepBook.bids.map((l, i) => (i === 1 ? { ...l, size: NaN } : l)),
         }}
         formatTotal={fixed}
-      />,
+      />
     );
     expect(totals(view, "Bid orders")).toEqual(["121723.00", "—", "—", "—"]);
     expect(totals(view, "Ask orders")[3]).toBe("974321.00");

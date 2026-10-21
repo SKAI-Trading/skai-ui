@@ -29,8 +29,18 @@ function book(asks: L[], bids: L[]): OrderBookData {
   let ca = 0;
   let cb = 0;
   return {
-    asks: asks.map(([price, size], i) => ({ id: `a${i}`, price, size, total: (ca += size) })),
-    bids: bids.map(([price, size], i) => ({ id: `b${i}`, price, size, total: (cb += size) })),
+    asks: asks.map(([price, size], i) => ({
+      id: `a${i}`,
+      price,
+      size,
+      total: (ca += size),
+    })),
+    bids: bids.map(([price, size], i) => ({
+      id: `b${i}`,
+      price,
+      size,
+      total: (cb += size),
+    })),
     spread: asks[0][0] - bids[0][0],
     spreadPercent: 0.01,
     lastUpdate: 0,
@@ -54,14 +64,16 @@ function lit(container: HTMLElement): string[] {
     (el) =>
       `${el.getAttribute("data-book-flash")} ${
         el.closest('[role="row"]')!.querySelector("span")!.textContent
-      }`,
+      }`
   );
 }
 
 /** The widget's previous row tint, which keyed on position. None may be left. */
 function tinted(container: HTMLElement): number {
-  return Array.from(container.querySelectorAll('[role="rowgroup"] [role="row"]')).filter((r) =>
-    /(^|\s)bg-(alien-green-bright|skai-red-300)\/20(\s|$)/.test(r.className),
+  return Array.from(
+    container.querySelectorAll('[role="rowgroup"] [role="row"]')
+  ).filter((r) =>
+    /(^|\s)bg-(alien-green-bright|skai-red-300)\/20(\s|$)/.test(r.className)
   ).length;
 }
 
@@ -81,7 +93,10 @@ beforeEach(() => {
       removeEventListener: () => {},
     }),
   });
-  Object.defineProperty(HTMLElement.prototype, "animate", { configurable: true, value: animate });
+  Object.defineProperty(HTMLElement.prototype, "animate", {
+    configurable: true,
+    value: animate,
+  });
 });
 
 afterEach(() => {
@@ -89,9 +104,13 @@ afterEach(() => {
   delete (HTMLElement.prototype as { animate?: unknown }).animate;
 });
 
-function mount(first: OrderBookData, props: Partial<React.ComponentProps<typeof OrderBook>> = {}) {
+function mount(
+  first: OrderBookData,
+  props: Partial<React.ComponentProps<typeof OrderBook>> = {}
+) {
   const view = render(<OrderBook data={first} pricePrecision={1} {...props} />);
-  const next = (data: OrderBookData) => view.rerender(<OrderBook data={data} pricePrecision={1} {...props} />);
+  const next = (data: OrderBookData) =>
+    view.rerender(<OrderBook data={data} pricePrecision={1} {...props} />);
   const after = (ms: number) => act(() => void vi.advanceTimersByTime(ms));
   // Dark at every 25 ms step: a highlight that came and went inside one long
   // advance would never be seen by a single look at the end.
@@ -102,7 +121,14 @@ function mount(first: OrderBookData, props: Partial<React.ComponentProps<typeof 
       expect(tinted(view.container)).toBe(0);
     }
   };
-  return { view, next, after, darkFor, lit: () => lit(view.container), tinted: () => tinted(view.container) };
+  return {
+    view,
+    next,
+    after,
+    darkFor,
+    lit: () => lit(view.container),
+    tinted: () => tinted(view.container),
+  };
 }
 
 describe("OrderBook level highlight — report d97f0616", () => {
@@ -134,9 +160,10 @@ describe("OrderBook level highlight — report d97f0616", () => {
     b.after(1);
     expect(b.lit()).toEqual(["bid 50000.0"]);
     // App/Green-O: #17F9B4 at 24%.
-    expect(b.view.container.querySelector<HTMLElement>("[data-book-flash]")!.style.backgroundColor).toBe(
-      "rgba(23, 249, 180, 0.24)",
-    );
+    expect(
+      b.view.container.querySelector<HTMLElement>("[data-book-flash]")!.style
+        .backgroundColor
+    ).toBe("rgba(23, 249, 180, 0.24)");
   });
 
   it("lights a new order's price and not the rows it pushed down the ladder", () => {
@@ -227,10 +254,16 @@ describe("OrderBook level highlight — report d97f0616", () => {
     b.after(1);
     expect(animate).toHaveBeenCalledTimes(1);
     const [frames, timing] = animate.mock.calls[0];
-    expect(frames).toEqual([{ opacity: 0 }, { opacity: 1, offset: 0.2 }, { opacity: 0 }]);
+    expect(frames).toEqual([
+      { opacity: 0 },
+      { opacity: 1, offset: 0.2 },
+      { opacity: 0 },
+    ]);
     expect(timing).toMatchObject({ duration: 800, fill: "forwards" });
     // Until the animation runs the overlay is invisible: no animation, no tint.
-    expect(b.view.container.querySelector<HTMLElement>("[data-book-flash]")!.style.opacity).toBe("0");
+    expect(
+      b.view.container.querySelector<HTMLElement>("[data-book-flash]")!.style.opacity
+    ).toBe("0");
   });
 
   it("draws nothing for a reader who asked for reduced motion", () => {

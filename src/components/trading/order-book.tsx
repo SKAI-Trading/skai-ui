@@ -100,10 +100,13 @@ function depthScale(...sides: OrderBookLevel[][]): number {
 
 /**
  * The Total column: each row's notional added to every row between it and the
- * spread, as Hyperliquid's book writes it. It is what a click on the row fills
- * (the whole stack down to it), and it runs the way the depth bar beside it
- * does. A level whose notional is not a number makes that row and every row
- * past it NaN: a total that stepped over it would understate the stack.
+ * spread, as Hyperliquid's book writes it, and it runs the way the depth bar
+ * beside it does. It is about what a click on the row fills, not exactly: a
+ * caller fills the stack down to the row in base size and may leave the
+ * clicker's own orders out, and at a tick a row's notional is its bucket price
+ * times the bucket's size. A level whose notional is not a number makes that
+ * row and every row past it NaN: a total that stepped over it would understate
+ * the stack.
  */
 function runningTotals(shown: OrderBookLevel[]): number[] {
   let sum = 0;
@@ -329,7 +332,7 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
     // Levels lit right now: flashKey -> the time that highlight ends, which is
     // also its identity (the overlay's key, and what its end timer checks).
     const [flashing, setFlashing] = React.useState<ReadonlyMap<string, number>>(
-      () => new Map(),
+      () => new Map()
     );
     // Size at every price of the last book, per side. null until the first
     // book, which is never compared with anything.
@@ -359,8 +362,10 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
     React.useEffect(() => {
       if (!data) return;
       const sizes = new Map<string, number>();
-      for (const level of data.asks) sizes.set(flashKey("ask", level.price), level.size);
-      for (const level of data.bids) sizes.set(flashKey("bid", level.price), level.size);
+      for (const level of data.asks)
+        sizes.set(flashKey("ask", level.price), level.size);
+      for (const level of data.bids)
+        sizes.set(flashKey("bid", level.price), level.size);
       const prev = prevSizesRef.current;
       prevSizesRef.current = sizes;
       if (!prev || !highlightChanges || prefersReducedMotion()) return;
@@ -439,7 +444,7 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
     const renderLevel = (
       level: OrderBookLevel,
       side: "bid" | "ask",
-      runningTotal: number,
+      runningTotal: number
     ) => {
       const flashId = flashing.get(flashKey(side, level.price));
       const isAsk = side === "ask";
@@ -483,7 +488,7 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
             // stops the digits shifting sideways as the ladder reprices.
             "relative flex items-center justify-between px-4 py-px",
             "font-mulish text-xs leading-4 tracking-[-0.48px] tabular-nums",
-            "transition-all duration-200 motion-reduce:transition-none cursor-pointer select-none",
+            "cursor-pointer select-none transition-all duration-200 motion-reduce:transition-none",
             isAsk
               ? "hover:bg-skai-red-300/10"
               : "hover:bg-alien-green-bright/10",
@@ -525,9 +530,7 @@ export const OrderBook = React.forwardRef<HTMLDivElement, OrderBookProps>(
             {level.size.toFixed(sizePrecision)}
           </span>
           <span className="relative z-10 w-[70px] shrink-0 text-right text-white">
-            {Number.isFinite(runningTotal)
-              ? totalMoney(runningTotal)
-              : UNKNOWN_FIGURE}
+            {Number.isFinite(runningTotal) ? totalMoney(runningTotal) : UNKNOWN_FIGURE}
           </span>
         </div>
       );
