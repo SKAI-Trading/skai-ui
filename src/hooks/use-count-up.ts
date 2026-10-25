@@ -1,14 +1,31 @@
 import { useState, useEffect, useRef } from "react";
+import { useReducedMotion } from "framer-motion";
 
 interface UseCountUpOptions {
   /** Animation duration in ms (default: 1000) */
   duration?: number;
-  /** Decimal places (default: 0) */
+  /** Decimal places (default: 0). Ignored when `format` is given. */
   decimals?: number;
   /** Easing function (default: easeOutExpo) */
   easing?: (t: number) => number;
   /** Start counting when true (default: true) */
   enabled?: boolean;
+  /**
+   * Count up from 0 when first shown (default: true). False shows the first
+   * value as it is and counts only the changes after it, which is what a
+   * live balance wants: it is already right when the page opens.
+   */
+  fromZero?: boolean;
+  /** Turns the running number into the text shown. The last frame is always
+   *  `format(target)`, so the figure ends on exactly what it was given. */
+  format?: (value: number) => string;
+}
+
+export interface CountUpValue {
+  /** The figure to show this frame. */
+  text: string;
+  /** True while it is moving towards a new value. */
+  counting: boolean;
 }
 
 /** Ease-out exponential — fast start, smooth deceleration */
@@ -17,9 +34,78 @@ function easeOutExpo(t: number): number {
 }
 
 /**
- * useCountUp — animated number counting hook (Figma: Number & value animations)
+ * useCountUpValue — animated number counting hook (Figma: Number & value animations)
  *
- * Smoothly animates from 0 (or previous value) to the target number.
+ * Counts from the figure on screen to the target. A target that moves again
+ * mid-count carries on from where the figure is, not from where the last
+ * count started. With reduced motion asked for, the figure changes at once.
+ *
+ * @example
+ * ```tsx
+ * const { text, counting } = useCountUpValue(points, { fromZero: false, format: formatCompact });
+ * ```
+ */
+export function useCountUpValue(
+  target: number,
+  options: UseCountUpOptions = {},
+): CountUpValue {
+  const {
+    duration = 1000,
+    decimals = 0,
+    easing = easeOutExpo,
+    enabled = true,
+    fromZero = true,
+    format,
+  } = options;
+  const reduced = useReducedMotion() === true;
+
+  const [shown, setShown] = useState(() => ({
+    value: fromZero && enabled && !reduced ? 0 : target,
+    counting: false,
+  }));
+  // The number on screen, for an effect that starts after the last one stopped.
+  const shownRef = useRef(shown.value);
+  const rafRef = useRef<number>();
+  // Read through a ref: an easing written inline is a new function every
+  // render, and every frame renders, so as a dependency it restarted the count
+  // on each frame and the figure never moved.
+  const easingRef = useRef(easing);
+  easingRef.current = easing;
+
+  useEffect(() => {
+    const from = shownRef.current;
+    if (!enabled || reduced || from === target || !Number.isFinite(from) || !Number.isFinite(target)) {
+      shownRef.current = target;
+      setShown({ value: target, counting: false });
+      return;
+    }
+
+    let startTime: number | null = null;
+    const step = (timestamp: number) => {
+      if (startTime === null) startTime = timestamp;
+      const progress = Math.min((timestamp - startTime) / duration, 1);
+      const value = progress < 1 ? from + (target - from) * easingRef.current(progress) : target;
+      shownRef.current = value;
+      setShown({ value, counting: progress < 1 });
+      if (progress < 1) rafRef.current = requestAnimationFrame(step);
+    };
+
+    rafRef.current = requestAnimationFrame(step);
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [target, duration, enabled, reduced]);
+
+  return {
+    text: format ? format(shown.value) : shown.value.toFixed(decimals),
+    counting: shown.counting,
+  };
+}
+
+/**
+ * useCountUp — the counting figure as text.
+ *
+ * Smoothly animates from 0 (or the figure on screen) to the target number.
  *
  * @example
  * ```tsx
@@ -31,55 +117,5 @@ export function useCountUp(
   target: number,
   options: UseCountUpOptions = {},
 ): string {
-  const {
-    duration = 1000,
-    decimals = 0,
-    easing = easeOutExpo,
-    enabled = true,
-  } = options;
-
-  const [display, setDisplay] = useState(target.toFixed(decimals));
-  const rafRef = useRef<number>();
-  const fromRef = useRef<number>(0);
-
-  useEffect(() => {
-    if (!enabled) {
-      setDisplay(target.toFixed(decimals));
-      return;
-    }
-
-    const from = fromRef.current;
-    const diff = target - from;
-
-    if (diff === 0) {
-      setDisplay(target.toFixed(decimals));
-      return;
-    }
-
-    let startTime: number | null = null;
-
-    const step = (timestamp: number) => {
-      if (!startTime) startTime = timestamp;
-      const elapsed = timestamp - startTime;
-      const progress = Math.min(elapsed / duration, 1);
-      const easedProgress = easing(progress);
-      const current = from + diff * easedProgress;
-
-      setDisplay(current.toFixed(decimals));
-
-      if (progress < 1) {
-        rafRef.current = requestAnimationFrame(step);
-      } else {
-        fromRef.current = target;
-      }
-    };
-
-    rafRef.current = requestAnimationFrame(step);
-
-    return () => {
-      if (rafRef.current) cancelAnimationFrame(rafRef.current);
-    };
-  }, [target, duration, decimals, easing, enabled]);
-
-  return display;
+  return useCountUpValue(target, options).text;
 }
