@@ -76,7 +76,11 @@ export function useCountUpValue(
     const from = shownRef.current;
     if (!enabled || reduced || from === target || !Number.isFinite(from) || !Number.isFinite(target)) {
       shownRef.current = target;
-      setShown({ value: target, counting: false });
+      // Unchanged state keeps the same object, so a figure already showing its
+      // value (every first render) does not render a second time.
+      setShown((prev) =>
+        Object.is(prev.value, target) && !prev.counting ? prev : { value: target, counting: false },
+      );
       return;
     }
 

@@ -105,6 +105,26 @@ describe("useCountUpValue", () => {
     expect(result.current.text).toBe("1,000");
   });
 
+  it("renders once when the figure has nowhere to go, and once again for a value it only shows", () => {
+    let renders = 0;
+    const { rerender } = renderHook(
+      ({ value }) => {
+        renders += 1;
+        return useCountUpValue(value, { fromZero: false, format: whole });
+      },
+      { initialProps: { value: Number.NaN } },
+    );
+    expect(renders).toBe(1);
+    rerender({ value: Number.NaN });
+    expect(renders).toBe(2);
+    // From an unknown figure the first number shows as it is: one render for the
+    // new value, and one for the figure to take it.
+    rerender({ value: 800 });
+    expect(renders).toBe(4);
+    rerender({ value: 800 });
+    expect(renders).toBe(5);
+  });
+
   it("formats with the latest format, so a change of format shows at once", () => {
     const { result, rerender } = renderHook(
       ({ format }) => useCountUpValue(1_234, { fromZero: false, format }),
