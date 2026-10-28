@@ -139,6 +139,18 @@ export const skaiKeyframes = {
     "0%, 100%": { opacity: "1" },
     "50%": { opacity: ".5" },
   },
+
+  // Price flash (Figma: Number & value animations): a figure that has just gone
+  // up or down. The keyframes styles/animations.css draws, carried here so an
+  // app that takes this preset and not that stylesheet can use them.
+  "price-flash-green": {
+    "0%": { backgroundColor: "rgba(45, 237, 173, 0.3)" },
+    "100%": { backgroundColor: "transparent" },
+  },
+  "price-flash-red": {
+    "0%": { backgroundColor: "rgba(255, 87, 74, 0.3)" },
+    "100%": { backgroundColor: "transparent" },
+  },
 } as const;
 
 // =============================================================================
@@ -171,6 +183,8 @@ export const skaiAnimations = {
   ticker: "ticker 30s linear infinite",
   "spin-slow": "spin-slow 3s linear infinite",
   gradient: "gradient 3s ease infinite",
+  "price-flash-green": "price-flash-green 0.6s ease-out",
+  "price-flash-red": "price-flash-red 0.6s ease-out",
 
   // Standard
   bounce: "bounce 1s infinite",
