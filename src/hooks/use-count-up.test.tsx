@@ -33,9 +33,9 @@ describe("useCountUpValue", () => {
     const { result } = renderHook(() =>
       useCountUpValue(800, { fromZero: false, format: whole }),
     );
-    expect(result.current).toEqual({ text: "800", counting: false });
+    expect(result.current).toEqual({ text: "800", counting: false, direction: null });
     frames(2000);
-    expect(result.current).toEqual({ text: "800", counting: false });
+    expect(result.current).toEqual({ text: "800", counting: false, direction: null });
   });
 
   it("counts from the old value to the new one and lands on it exactly", () => {
@@ -50,7 +50,25 @@ describe("useCountUpValue", () => {
     expect(midway).toBeLessThan(1_000);
     expect(result.current.counting).toBe(true);
     frames(600);
-    expect(result.current).toEqual({ text: "1,000", counting: false });
+    expect(result.current).toEqual({ text: "1,000", counting: false, direction: null });
+  });
+
+  it("says which way the figure is moving while it counts, and nothing once it lands", () => {
+    const { result, rerender } = renderHook(
+      ({ value }) => useCountUpValue(value, { fromZero: false, duration: 400, easing: linear, format: whole }),
+      { initialProps: { value: 50 } },
+    );
+    expect(result.current.direction).toBeNull();
+    rerender({ value: 90 });
+    frames(200);
+    expect(result.current.direction).toBe("up");
+    frames(300);
+    expect(result.current).toEqual({ text: "90", counting: false, direction: null });
+    rerender({ value: 10 });
+    frames(200);
+    expect(result.current.direction).toBe("down");
+    frames(300);
+    expect(result.current.direction).toBeNull();
   });
 
   it("counts down as well as up", () => {
@@ -89,7 +107,7 @@ describe("useCountUpValue", () => {
       { initialProps: { value: 800 } },
     );
     rerender({ value: 1_000 });
-    expect(result.current).toEqual({ text: "1,000", counting: false });
+    expect(result.current).toEqual({ text: "1,000", counting: false, direction: null });
   });
 
   it("still moves when the easing is written inline", () => {

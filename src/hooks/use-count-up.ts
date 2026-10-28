@@ -26,7 +26,12 @@ export interface CountUpValue {
   text: string;
   /** True while it is moving towards a new value. */
   counting: boolean;
+  /** Which way it is moving while it counts, for the price flash
+   *  (Figma: Number & value animations); null once it has landed. */
+  direction: "up" | "down" | null;
 }
+
+type Shown = { value: number; counting: boolean; direction: "up" | "down" | null };
 
 /** Ease-out exponential — fast start, smooth deceleration */
 function easeOutExpo(t: number): number {
@@ -59,9 +64,10 @@ export function useCountUpValue(
   } = options;
   const reduced = useReducedMotion() === true;
 
-  const [shown, setShown] = useState(() => ({
+  const [shown, setShown] = useState<Shown>(() => ({
     value: fromZero && enabled && !reduced ? 0 : target,
     counting: false,
+    direction: null,
   }));
   // The number on screen, for an effect that starts after the last one stopped.
   const shownRef = useRef(shown.value);
@@ -79,18 +85,25 @@ export function useCountUpValue(
       // Unchanged state keeps the same object, so a figure already showing its
       // value (every first render) does not render a second time.
       setShown((prev) =>
-        Object.is(prev.value, target) && !prev.counting ? prev : { value: target, counting: false },
+        Object.is(prev.value, target) && !prev.counting
+          ? prev
+          : { value: target, counting: false, direction: null },
       );
       return;
     }
 
+    const direction = target > from ? "up" : "down";
     let startTime: number | null = null;
     const step = (timestamp: number) => {
       if (startTime === null) startTime = timestamp;
       const progress = Math.min((timestamp - startTime) / duration, 1);
       const value = progress < 1 ? from + (target - from) * easingRef.current(progress) : target;
       shownRef.current = value;
-      setShown({ value, counting: progress < 1 });
+      setShown(
+        progress < 1
+          ? { value, counting: true, direction }
+          : { value, counting: false, direction: null },
+      );
       if (progress < 1) rafRef.current = requestAnimationFrame(step);
     };
 
@@ -103,6 +116,7 @@ export function useCountUpValue(
   return {
     text: format ? format(shown.value) : shown.value.toFixed(decimals),
     counting: shown.counting,
+    direction: shown.direction,
   };
 }
 
