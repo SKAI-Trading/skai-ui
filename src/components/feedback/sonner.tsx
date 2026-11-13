@@ -165,23 +165,39 @@ const SonnerToaster = ({ className, ...props }: ToasterProps) => {
       theme="system"
       className={cn("toaster group", className)}
       toastOptions={{
+        /*
+         * One card for every toast: the sportsbook placement card, the only
+         * toast the frames draw (3sSzw1KewMtUbeLAv7uW0r 4911:89072,
+         * 11130:119078, 11154:59514). #052D2D under a 1px Green Coal 100
+         * stroke, radius 12, the 0/10/80 shadow at 25%, a white title over a
+         * body in white at 64%, in Mulish. Success, info, warning and loading
+         * used to paint green-500, blue-500 and yellow-500 (1a683c9c); Sonner's
+         * own icon still tells them apart.
+         *
+         * An error stays the one red toast, written in white. Its fill and
+         * stroke are important because they share the base's specificity, and
+         * Tailwind emits the two in its own order, not the order written here;
+         * that is how the old error ink lost to text-foreground.
+         */
         classNames: {
           toast:
-            "group toast group-[.toaster]:bg-background group-[.toaster]:text-foreground group-[.toaster]:border-border group-[.toaster]:shadow-lg",
+            "group toast group-[.toaster]:rounded-xl group-[.toaster]:border-green-coal-100 group-[.toaster]:bg-wallet group-[.toaster]:font-mulish group-[.toaster]:text-white group-[.toaster]:shadow-[0px_10px_80px_rgba(0,0,0,0.25)]",
           // Important: Sonner's own description colour lands after ours in the
-          // production CSS and paints grey on the red and dark toasts.
-          description: "group-[.toast]:!text-inherit",
+          // production CSS and paints grey on the red and dark toasts. White
+          // at 64% on the red would read at under 2:1, so an error's body
+          // keeps the toast's own ink.
+          description:
+            "group-[.toast]:!text-white/64 group-[.toast[data-type=error]]:!text-inherit",
+          // Sonner draws a white disc in a light system theme; the button
+          // takes its toast's own fill and stroke instead.
+          closeButton:
+            "group-[.toast]:!border-green-coal-100 group-[.toast]:!bg-wallet group-[.toast]:!text-white group-[.toast[data-type=error]]:!border-destructive group-[.toast[data-type=error]]:!bg-destructive",
           actionButton:
             "group-[.toast]:bg-primary group-[.toast]:text-primary-foreground",
           cancelButton:
             "group-[.toast]:bg-muted group-[.toast]:text-foreground",
           error:
-            "group-[.toaster]:bg-destructive group-[.toaster]:text-destructive-foreground group-[.toaster]:border-destructive",
-          success:
-            "group-[.toaster]:bg-green-500 group-[.toaster]:text-white group-[.toaster]:border-green-600",
-          warning:
-            "group-[.toaster]:bg-yellow-500 group-[.toaster]:text-black group-[.toaster]:border-yellow-600",
-          info: "group-[.toaster]:bg-blue-500 group-[.toaster]:text-white group-[.toaster]:border-blue-600",
+            "group-[.toaster]:!border-destructive group-[.toaster]:!bg-destructive",
         },
       }}
       {...props}
