@@ -163,21 +163,25 @@ const SonnerToaster = ({ className, ...props }: ToasterProps) => {
   return (
     <Sonner
       theme="system"
-      className={cn("toaster group", className)}
+      // coal-themed: the card's Green Coal and white follow an app's light
+      // theme, as the rest of the app's chrome does (see skaiThemedCoal).
+      className={cn("toaster group coal-themed", className)}
       toastOptions={{
         /*
          * One card for every toast: the sportsbook placement card, the only
          * toast the frames draw (3sSzw1KewMtUbeLAv7uW0r 4911:89072,
          * 11130:119078, 11154:59514). #052D2D under a 1px Green Coal 100
          * stroke, radius 12, the 0/10/80 shadow at 25%, a white title over a
-         * body in white at 64%, in Mulish. Success, info, warning and loading
-         * used to paint green-500, blue-500 and yellow-500 (1a683c9c); Sonner's
-         * own icon still tells them apart.
+         * body in white at 64%, in Mulish. Success, info and warning used to
+         * paint green-500, blue-500 and yellow-500 (1a683c9c); Sonner's own
+         * icon still tells them apart.
          *
          * An error stays the one red toast, written in white. Its fill and
          * stroke are important because they share the base's specificity, and
          * Tailwind emits the two in its own order, not the order written here;
-         * that is how the old error ink lost to text-foreground.
+         * that is how the old error ink lost to text-foreground. Its white is
+         * a fixed one, since text-white turns dark in a light coal-themed
+         * subtree.
          */
         classNames: {
           toast:
@@ -191,13 +195,16 @@ const SonnerToaster = ({ className, ...props }: ToasterProps) => {
           // Sonner draws a white disc in a light system theme; the button
           // takes its toast's own fill and stroke instead.
           closeButton:
-            "group-[.toast]:!border-green-coal-100 group-[.toast]:!bg-wallet group-[.toast]:!text-white group-[.toast[data-type=error]]:!border-destructive group-[.toast[data-type=error]]:!bg-destructive",
+            "group-[.toast]:!border-green-coal-100 group-[.toast]:!bg-wallet group-[.toast]:!text-white group-[.toast[data-type=error]]:!border-destructive group-[.toast[data-type=error]]:!bg-destructive group-[.toast[data-type=error]]:!text-[#fff]",
+          // Sonner spins its bars in its own mid grey, faint on the card in
+          // either theme; they take the toast's ink.
+          loader: "[&_.sonner-loading-bar]:bg-current",
           actionButton:
             "group-[.toast]:bg-primary group-[.toast]:text-primary-foreground",
           cancelButton:
             "group-[.toast]:bg-muted group-[.toast]:text-foreground",
           error:
-            "group-[.toaster]:!border-destructive group-[.toaster]:!bg-destructive",
+            "group-[.toaster]:!border-destructive group-[.toaster]:!bg-destructive group-[.toaster]:!text-[#fff]",
         },
       }}
       {...props}
