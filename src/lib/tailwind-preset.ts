@@ -269,6 +269,11 @@ export const skaiSemanticColors = {
   ring: "hsl(var(--ring))",
   background: "hsl(var(--background))",
   foreground: "hsl(var(--foreground))",
+  // The tick a copy or a refresh shows once it worked, on every surface: the
+  // foreground ink (white on the dark theme), never a success green. A copy
+  // used to tick green in the wallet and white in the AI chat (reports
+  // a56400fe, e8fbb54f). Use `text-confirm-tick`; never colour a tick by hand.
+  "confirm-tick": "hsl(var(--foreground))",
   glass: "hsl(var(--glass))",
   primary: {
     DEFAULT: "hsl(var(--primary))",

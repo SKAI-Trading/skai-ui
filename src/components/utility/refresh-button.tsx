@@ -255,7 +255,7 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
               "size-4 shrink-0",
               iconClassName,
               refreshing && "animate-spin motion-reduce:animate-none",
-              status === "succeeded" && "text-alien-green-bright",
+              status === "succeeded" && "text-confirm-tick",
               status === "failed" && "text-skai-red",
             )}
           />
