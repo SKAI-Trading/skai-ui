@@ -324,6 +324,101 @@ function regenerate({ check }) {
     console.error(`\npipeline --check: ${stale.length} derived file(s) were stale. They are regenerated now — review and commit them.`);
     process.exit(1);
   }
+
+  rebuildAgedDist();
+}
+
+const DIST_STASH = ".dist-catalog-backup";
+
+/**
+ * Rebuilds the dist beside this catalog when this run has left it older than the
+ * catalog files, so a merge gate can still link it.
+ *
+ * HQ's gate may only link a build it can trust is the pin's, and it decides that
+ * by mtime alone: anything tracked that is newer than dist's oldest entry point
+ * counts against it, these data files included, though the build never reads them.
+ * When it decides no it runs a full root `npm ci` instead — measured 3h23m to
+ * 5h01m, against a six-hour step deadline. The 2026-11-28 refresh did that to
+ * every gate for five days, and on 12-03 three items were killed by the deadline
+ * having produced no verdict at all.
+ *
+ * A note was not enough, because that `npm ci` does not fix it: this package's
+ * prepare hook judges freshness from an INPUTS list that does not name this
+ * directory (scripts/ensure-dist.js), so it reports the dist up to date, skips the
+ * build, and leaves the mtimes where they were. Every later gate pays again. A
+ * rebuild is the only thing that converges, and it is honest where touching the
+ * files would not be: the output is made from the source as it stands, so calling
+ * it current is true rather than asserted.
+ *
+ * The oldest file in dist is the one compared, not a chosen entry point, because
+ * the gate takes the oldest of every entry the package declares. That errs toward
+ * building: minutes wasted against hours lost.
+ *
+ * tsup runs with `clean: true`, so the build empties dist before it knows the dts
+ * pass will succeed. The old dist is set aside first and put back if the build
+ * fails — a stale dist is a slow gate, but no dist at all breaks every consumer
+ * reading this package out of node_modules. Nothing here is fatal: aging a local
+ * build is no reason to fail a catalog refresh. Set SKAI_UI_SKIP_DIST_REBUILD to
+ * be told what would be done instead of doing it.
+ */
+function rebuildAgedDist() {
+  const pkg = path.join(DIR, "..");
+  const dist = path.join(pkg, "dist");
+  const stash = path.join(pkg, DIST_STASH);
+  const byHand = "npm run build, from modules/skai-ui";
+
+  // A run killed between the two renames below leaves the build under the stash
+  // name and nothing at dist. Put it back before judging anything.
+  if (!fs.existsSync(dist) && fs.existsSync(stash)) fs.renameSync(stash, dist);
+
+  let built = Infinity;
+  let entries = [];
+  try {
+    entries = fs.readdirSync(dist, { withFileTypes: true });
+  } catch {
+    return; // No dist to age — a fresh clone, which the prepare hook builds.
+  }
+  for (const d of entries) {
+    if (!d.isFile()) continue;
+    const at = fs.statSync(path.join(dist, d.name)).mtimeMs;
+    if (at < built) built = at;
+  }
+  if (built === Infinity) return;
+
+  let newest = 0;
+  for (const d of fs.readdirSync(DIR, { withFileTypes: true })) {
+    if (!d.isFile()) continue;
+    const at = fs.statSync(path.join(DIR, d.name)).mtimeMs;
+    if (at > newest) newest = at;
+  }
+  if (newest <= built) return;
+
+  if (process.env.SKAI_UI_SKIP_DIST_REBUILD) {
+    console.log(`
+pipeline: this refresh left dist/ older than the catalog beside it, so a merge gate
+will run a full root npm ci instead of linking it, and that npm ci will not fix it.
+Not rebuilt, because SKAI_UI_SKIP_DIST_REBUILD is set. By hand: ${byHand}`);
+    return;
+  }
+
+  console.log(`
+pipeline: this refresh left dist/ older than the catalog, which costs every merge
+gate hours. Rebuilding it now.`);
+  fs.rmSync(stash, { recursive: true, force: true });
+  fs.renameSync(dist, stash);
+  const r = spawnSync("npm", ["run", "build"], { cwd: pkg, stdio: "inherit", shell: true, timeout: 15 * 60_000 });
+  if (r.status === 0 && fs.existsSync(path.join(dist, "charts.js"))) {
+    fs.rmSync(stash, { recursive: true, force: true });
+    console.log("pipeline: dist/ rebuilt, and a merge gate can link it again.");
+    return;
+  }
+  fs.rmSync(dist, { recursive: true, force: true });
+  fs.renameSync(stash, dist);
+  const why = r.status === null ? `it did not exit cleanly: ${r.error ? r.error.message : "killed, possibly by the 15 minute limit"}` : `it exited ${r.status}`;
+  console.error(`
+pipeline: the dist rebuild failed — ${why} — so the dist that was there is back in
+place. The catalog refresh itself is fine and its files are written. Merge gates
+will keep running the slow install until this is done by hand: ${byHand}`);
 }
 
 function drift() {
