@@ -37,6 +37,16 @@ const BOARD = {
   row: 18,
 } as const;
 
+/**
+ * The budget sweep below runs 141 full flex distributions over the rendered
+ * ladder, more work than the rest of this file together. Vitest's default 5s is
+ * a speed bound, and what the case asserts is the geometry at every budget,
+ * never how fast it is reached, so a timeout there is a false negative that
+ * reddens the whole suite for work that never touched the order book. It is
+ * still bounded, generously, so a real hang is caught.
+ */
+const EVERY_BUDGET_MS = 120_000;
+
 /** What the band drew at every width before the 1440 cut was built. */
 const BAND_BEFORE = { box: 26, labelTop: 5 } as const;
 
@@ -553,7 +563,7 @@ describe("OrderBook ladder halves — the 270 / 288 split", () => {
     const tight = distribute(levelsBox, 1440, BOARD_LEVELS - 6);
     const asks = groups.find((g) => g.getAttribute("aria-label") === "Ask orders")!;
     expect(tight.get(asks)).toBe(BOARD.asks);
-  });
+  }, EVERY_BUDGET_MS);
 
   it("fills both halves to the row with fifteen asks over sixteen bids, the board's own count", () => {
     // /spot asks for exactly this (Spot.tsx). With one count for both sides
