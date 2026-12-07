@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T05:17:20.749Z",
+  "generated": "2026-12-07T09:37:43.658Z",
   "families": {
     "home/welcome > onboarding Qs": {
       "section": "home",
@@ -3498,6 +3498,26 @@
       ],
       "variants": [
         "Frame 1222 (Trades tab, 375) [Frame 1222 375x362]"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "trade/Spot > Order confirmation": {
+      "section": "trade",
+      "family": "Spot > Order confirmation",
+      "frameCount": 2,
+      "frames": [
+        "mhF3BkzlTaGiLzJ7kvpmVc:16676-78877",
+        "mhF3BkzlTaGiLzJ7kvpmVc:16677-190781"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "buy",
+        "sell"
       ],
       "citedFileCount": 0,
       "citedFiles": [],
@@ -14528,14 +14548,22 @@
     "collectibles/Collectables > Home > My cards": {
       "section": "collectibles",
       "family": "Collectables > Home > My cards",
-      "frameCount": 1,
+      "frameCount": 5,
       "frames": [
-        "kaUnLTKalFjyyNzlKxPQkX:15547-146029"
+        "kaUnLTKalFjyyNzlKxPQkX:15547-146029",
+        "kaUnLTKalFjyyNzlKxPQkX:15635-38822",
+        "kaUnLTKalFjyyNzlKxPQkX:15610-27817",
+        "kaUnLTKalFjyyNzlKxPQkX:15611-28580",
+        "kaUnLTKalFjyyNzlKxPQkX:15613-29622"
       ],
       "devices": [
         "desktop"
       ],
-      "variants": [],
+      "variants": [
+        "show claim",
+        "show claim > Claim now",
+        "show claim > Claim now > Successful claim"
+      ],
       "citedFileCount": 0,
       "citedFiles": [],
       "dirs": [],
@@ -14560,10 +14588,47 @@
     "collectibles/Collectables > Home > My cards > Favorites": {
       "section": "collectibles",
       "family": "Collectables > Home > My cards > Favorites",
-      "frameCount": 2,
+      "frameCount": 1,
       "frames": [
-        "kaUnLTKalFjyyNzlKxPQkX:15551-152418",
-        "kaUnLTKalFjyyNzlKxPQkX:15551-154002"
+        "kaUnLTKalFjyyNzlKxPQkX:15551-152418"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Shipments": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Shipments",
+      "frameCount": 4,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15551-154002",
+        "kaUnLTKalFjyyNzlKxPQkX:15630-34946",
+        "kaUnLTKalFjyyNzlKxPQkX:15634-36990",
+        "kaUnLTKalFjyyNzlKxPQkX:15632-35958"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "open",
+        "open > edit"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Shipments > Cancel": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Shipments > Cancel",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15634-37873"
       ],
       "devices": [
         "desktop"
@@ -14580,6 +14645,22 @@
       "frameCount": 1,
       "frames": [
         "kaUnLTKalFjyyNzlKxPQkX:15551-151536"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > My offer > View offer > Offer accepted": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > My offer > View offer > Offer accepted",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15592-17503"
       ],
       "devices": [
         "desktop"
@@ -14690,6 +14771,196 @@
         "desktop"
       ],
       "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15608-21361"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Deposit": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Deposit",
+      "frameCount": 6,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15613-30793",
+        "kaUnLTKalFjyyNzlKxPQkX:15615-31278",
+        "kaUnLTKalFjyyNzlKxPQkX:15629-34284",
+        "kaUnLTKalFjyyNzlKxPQkX:15626-31682",
+        "kaUnLTKalFjyyNzlKxPQkX:15626-33116",
+        "kaUnLTKalFjyyNzlKxPQkX:15626-33584"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "empty",
+        "helpful tips - step 3 > Shipment created",
+        "helpful tips",
+        "helpful tips - step 2",
+        "helpful tips - step 3"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw > shipping address": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw > shipping address",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15608-22437"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw > shipping address > added": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw > shipping address > added",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15610-24047"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw > step 2": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw > step 2",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15610-25214"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "items"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw > step 3": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw > step 3",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15610-26208"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "pricing"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Withdraw > step 4": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Withdraw > step 4",
+      "frameCount": 2,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15610-26970",
+        "kaUnLTKalFjyyNzlKxPQkX:15610-27353"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "review",
+        "review > Successful"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Transfer": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Transfer",
+      "frameCount": 2,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15639-40867",
+        "kaUnLTKalFjyyNzlKxPQkX:15641-43469"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "select user"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Transfer > step 2": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Transfer > step 2",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15639-41180"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "items"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "collectibles/Collectables > Home > My cards > Transfer > step 3": {
+      "section": "collectibles",
+      "family": "Collectables > Home > My cards > Transfer > step 3",
+      "frameCount": 3,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15641-44836",
+        "kaUnLTKalFjyyNzlKxPQkX:15641-45697",
+        "kaUnLTKalFjyyNzlKxPQkX:15641-46175"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "review",
+        "review - confirm",
+        "review - confirm > Successful"
+      ],
       "citedFileCount": 0,
       "citedFiles": [],
       "dirs": [],
