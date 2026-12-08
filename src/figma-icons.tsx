@@ -2048,6 +2048,18 @@ export const FigmaActionArrowUpIcon: React.FC<IconProps> = (props) => (
   </svg>
 );
 
+/** icons/action Type=Arrow-down (instance 10220:14954, the 16px Arrow-down
+ *  in frame 10220:14854; vector 1081:406): a filled triangle pointing down,
+ *  8 x 4 at 4, 6. White on the board. The mirror of Arrow-up. 16. */
+export const FigmaActionArrowDownIcon: React.FC<IconProps> = (props) => (
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>
+    <path
+      d="M4 6L8 10L12 6H4Z"
+      fill="currentColor"
+    />
+  </svg>
+);
+
 /** icons/action Type=Right Chevron (the instance at 314, 2 in Frame 776
  *  12261:474587, the Search winners 375 chip row's scroll hint): a chevron
  *  pointing right, one filled union 7 x 12.5. Ash #95A09F on the board.

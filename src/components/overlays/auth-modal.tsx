@@ -56,7 +56,7 @@
  */
 
 import * as React from "react";
-import { ChevronDown } from "lucide-react";
+import { FigmaActionArrowDownIcon } from "../../figma-icons";
 import { cn } from "../../lib/utils";
 import { fieldTextSize } from "../core/input";
 import { AppleIcon, GoogleBrandIcon } from "./auth-provider-icons";
@@ -111,10 +111,11 @@ const CloseIcon: React.FC<{ className?: string }> = ({ className }) => (
   </svg>
 );
 
-/** The referral row's disclosure glyph: the same lucide chevron (2px stroke) the
- *  select, accordion and nav-group draw, so it matches the rest of the site. */
+/** The referral row's disclosure glyph: icons/action Type=Arrow-down (Figma
+ *  10220:14954), the solid triangle the site's dropdown carets draw. It was a
+ *  1.5px stroked chevron, which read thin beside them. */
 const ChevronIcon: React.FC<{ className?: string; open: boolean }> = ({ className, open }) => (
-  <ChevronDown
+  <FigmaActionArrowDownIcon
     data-testid="auth-referral-chevron"
     className={cn(className, "transition-transform", open && "rotate-180")}
     aria-hidden="true"

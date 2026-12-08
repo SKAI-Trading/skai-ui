@@ -244,10 +244,16 @@ describe("modes", () => {
     expect(screen.getByLabelText(/referral code/i)).toHaveValue("ALICE");
   });
 
-  it("draws the referral chevron at the site's 2px stroke, not a thinner one of its own", () => {
+  it("draws the referral caret as Figma's filled Arrow-down, not a thin stroked chevron", () => {
     setup({ mode: "signup", referralCode: "", onReferralCodeChange: vi.fn() });
     const chevron = screen.getByTestId("auth-referral-chevron");
-    expect(chevron.getAttribute("stroke-width")).toBe("2");
+    // A filled 8 x 4 triangle (icons/action Type=Arrow-down): no stroke to be thin.
+    expect(chevron.getAttribute("viewBox")).toBe("0 0 16 16");
+    const path = chevron.querySelector("path");
+    expect(path?.getAttribute("d")).toBe("M4 6L8 10L12 6H4Z");
+    expect(path?.getAttribute("fill")).toBe("currentColor");
+    expect(chevron.getAttribute("stroke")).toBeNull();
+    expect(chevron.querySelector("[stroke]")).toBeNull();
     expect(chevron.getAttribute("class")).not.toMatch(/rotate-180/);
     fireEvent.click(screen.getByRole("button", { name: /referral code/i }));
     expect(screen.getByTestId("auth-referral-chevron").getAttribute("class")).toMatch(/rotate-180/);
