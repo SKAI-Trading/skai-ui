@@ -56,6 +56,7 @@
  */
 
 import * as React from "react";
+import { ChevronDown } from "lucide-react";
 import { cn } from "../../lib/utils";
 import { fieldTextSize } from "../core/input";
 import { AppleIcon, GoogleBrandIcon } from "./auth-provider-icons";
@@ -110,20 +111,14 @@ const CloseIcon: React.FC<{ className?: string }> = ({ className }) => (
   </svg>
 );
 
-/** icons/action chevron, 16px — the referral row's disclosure glyph. */
+/** The referral row's disclosure glyph: the same lucide chevron (2px stroke) the
+ *  select, accordion and nav-group draw, so it matches the rest of the site. */
 const ChevronIcon: React.FC<{ className?: string; open: boolean }> = ({ className, open }) => (
-  <svg
-    viewBox="0 0 16 16"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.5"
-    strokeLinecap="round"
-    strokeLinejoin="round"
+  <ChevronDown
+    data-testid="auth-referral-chevron"
     className={cn(className, "transition-transform", open && "rotate-180")}
     aria-hidden="true"
-  >
-    <path d="M4 6l4 4 4-4" />
-  </svg>
+  />
 );
 
 /** The return arrow beside ENTER in the focused email field. */

@@ -244,6 +244,15 @@ describe("modes", () => {
     expect(screen.getByLabelText(/referral code/i)).toHaveValue("ALICE");
   });
 
+  it("draws the referral chevron at the site's 2px stroke, not a thinner one of its own", () => {
+    setup({ mode: "signup", referralCode: "", onReferralCodeChange: vi.fn() });
+    const chevron = screen.getByTestId("auth-referral-chevron");
+    expect(chevron.getAttribute("stroke-width")).toBe("2");
+    expect(chevron.getAttribute("class")).not.toMatch(/rotate-180/);
+    fireEvent.click(screen.getByRole("button", { name: /referral code/i }));
+    expect(screen.getByTestId("auth-referral-chevron").getAttribute("class")).toMatch(/rotate-180/);
+  });
+
   /**
    * The frames name the row twice over: collapsed it is a bare "Referral code"
    * between two hairlines (10734:74415, 11189:4076, 11225:183094), and open it
