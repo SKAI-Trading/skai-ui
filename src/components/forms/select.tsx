@@ -28,6 +28,7 @@ import * as React from "react";
 import * as SelectPrimitive from "@radix-ui/react-select";
 import { ChevronDown, ChevronUp } from "lucide-react";
 import { cn } from "../../lib/utils";
+import { FigmaChevronDownIcon } from "../../figma-icons";
 import { menuRowType } from "../overlays/menu-row-type";
 import { panelEdge } from "../overlays/menu-panel-edge";
 
@@ -60,8 +61,12 @@ const SelectTrigger = React.forwardRef<
     {...props}
   >
     {children}
+    {/* Solid Figma caret, the same glyph as the nav and profile dropdowns. */}
     <SelectPrimitive.Icon asChild>
-      <ChevronDown className="h-4 w-4 opacity-50" />
+      <FigmaChevronDownIcon
+        data-select-caret=""
+        className="h-1 w-2 shrink-0 text-muted-foreground"
+      />
     </SelectPrimitive.Icon>
   </SelectPrimitive.Trigger>
 ));
