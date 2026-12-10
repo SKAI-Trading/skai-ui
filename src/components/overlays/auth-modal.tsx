@@ -67,6 +67,7 @@ import {
   type AuthWalletId,
 } from "./auth-wallet-icons";
 import { ModalScrim } from "./ModalScrim";
+import { ProgressiveBlur } from "./progressive-blur";
 
 export type AuthModalMode = "login" | "signup";
 
@@ -105,9 +106,10 @@ export interface AuthModalProps {
   className?: string;
 }
 
+/** icons/action Type=Close, 16px (Figma 11364:23267): a filled glyph, not a stroked X. */
 const CloseIcon: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" className={className} aria-hidden="true">
-    <path d="M2 2L14 14M14 2L2 14" />
+  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M14.3545 2.35352L8.70703 8L14.3545 13.6465L13.6465 14.3535L8 8.70703L2.35352 14.3535L1.64648 13.6465L7.29297 8L1.64648 2.35352L2.35352 1.64648L8 7.29199L13.6465 1.64648L14.3545 2.35352Z" />
   </svg>
 );
 
@@ -380,8 +382,9 @@ export function AuthModal({
         onClose={onClose}
         label={isSignup ? "Sign up" : "Login"}
         testId="auth-modal-backdrop"
-        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 backdrop-blur-[12px] sm:p-6", className)}
+        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 sm:p-6", className)}
       >
+        <ProgressiveBlur />
         <div
           /* 358 wide on a 20 radius at 375, 468 on 26 at 768, 448 on 32 at 1440;
              Green Coal 200 under a Green Coal 100 hairline, which is an inset
