@@ -17,11 +17,9 @@ export const AuthCloseIcon: React.FC<GlyphProps> = ({ className }) => (
 
 /**
  * icons/action Back, 16px: the filled glyph auth-modal's handshake sheet
- * already drew (asset bc7eb). Login ALT 10734:74595 places Back as the
- * icons/action instance 10734:74597 (16x16, left of the title; Close is
- * 10734:74599 at the right). Its vector asset could not be downloaded in the
- * run that read that node, so the path below is the bc7eb one, not a path
- * diffed against 74597.
+ * draws (asset bc7eb). Login ALT's icons/action instance 10734:74597 exports
+ * a 32x32 group at opacity 0, so that board draws no visible Back to diff
+ * against.
  */
 export const AuthBackIcon: React.FC<GlyphProps> = ({ className }) => (
   <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
