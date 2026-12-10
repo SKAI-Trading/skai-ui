@@ -14,6 +14,9 @@ describe("sign-in overlays: Figma glyphs and progressive blur", () => {
     expect(top.style.backdropFilter).toBe("blur(40px)");
     expect(foot.style.backdropFilter).toBe("blur(5px)");
     expect(top.style.maskImage).toContain("linear-gradient");
+    // A scrim with its own backdrop filter would hide the two layers' blur from them in Chromium.
+    expect(screen.getByTestId("auth-modal-backdrop").className).not.toMatch(/backdrop-blur-(?!none)/);
+    expect(screen.getByTestId("auth-modal-backdrop").className).toContain("backdrop-blur-none");
     expect(screen.getByLabelText("Close").querySelector("path")?.getAttribute("d")).toContain(CLOSE_PATH_START);
   });
 

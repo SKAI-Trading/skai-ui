@@ -12,6 +12,7 @@
 
 import * as React from "react";
 import { cn } from "../../lib/utils";
+import { AuthBackIcon, AuthCloseIcon } from "./auth-action-icons";
 import { ProgressiveBlur } from "./progressive-blur";
 
 // =============================================================================
@@ -42,20 +43,6 @@ export interface EmailVerificationModalProps {
 // =============================================================================
 // ICONS
 // =============================================================================
-
-/** icons/action Type=Close, 16px (Figma 11364:23267): a filled glyph, not a stroked X. */
-const CloseIcon: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
-    <path d="M14.3545 2.35352L8.70703 8L14.3545 13.6465L13.6465 14.3535L8 8.70703L2.35352 14.3535L1.64648 13.6465L7.29297 8L1.64648 2.35352L2.35352 1.64648L8 7.29199L13.6465 1.64648L14.3545 2.35352Z" />
-  </svg>
-);
-
-/** icons/action Back, 16px: the same filled glyph auth-modal's handshake sheet draws. */
-const BackIcon: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
-    <path d="M11.0605 2.35352L5.41406 8L11.0605 13.6465L10.3535 14.3535L4 8L10.3535 1.64648L11.0605 2.35352Z" />
-  </svg>
-);
 
 const SpinnerIcon: React.FC<{ className?: string }> = ({ className }) => (
   <svg
@@ -291,7 +278,7 @@ export function EmailVerificationModal({
             className="flex items-center gap-2 text-white transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50"
             aria-label="Back"
           >
-            <BackIcon className="h-4 w-4" />
+            <AuthBackIcon className="h-4 w-4" />
             {/* The label steps DOWN a size as the modal grows: 14/16 on the
                 Bold cut at 375 (11229:188039 and 11229:188072 set it in
                 Manrope Bold), Md/Paragraph 2 300 at 768 (12/16 Regular, 26
@@ -309,7 +296,7 @@ export function EmailVerificationModal({
             className="flex h-4 w-4 items-center justify-center text-white transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50"
             aria-label="Close modal"
           >
-            <CloseIcon className="h-4 w-4" />
+            <AuthCloseIcon className="h-4 w-4" />
           </button>
         </div>
 

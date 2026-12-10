@@ -67,6 +67,7 @@ import {
   type AuthWalletId,
 } from "./auth-wallet-icons";
 import { ModalScrim } from "./ModalScrim";
+import { AuthBackIcon, AuthCloseIcon } from "./auth-action-icons";
 import { ProgressiveBlur } from "./progressive-blur";
 
 export type AuthModalMode = "login" | "signup";
@@ -106,13 +107,6 @@ export interface AuthModalProps {
   className?: string;
 }
 
-/** icons/action Type=Close, 16px (Figma 11364:23267): a filled glyph, not a stroked X. */
-const CloseIcon: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
-    <path d="M14.3545 2.35352L8.70703 8L14.3545 13.6465L13.6465 14.3535L8 8.70703L2.35352 14.3535L1.64648 13.6465L7.29297 8L1.64648 2.35352L2.35352 1.64648L8 7.29199L13.6465 1.64648L14.3545 2.35352Z" />
-  </svg>
-);
-
 /** The referral row's disclosure glyph: icons/action Type=Arrow-down (Figma
  *  10220:14954), the solid triangle the site's dropdown carets draw. It was a
  *  1.5px stroked chevron, which read thin beside them. */
@@ -137,13 +131,6 @@ const ReturnIcon: React.FC<{ className?: string }> = ({ className }) => (
     aria-hidden="true"
   >
     <path d="M14 3v3.5a2.5 2.5 0 01-2.5 2.5H3M5.5 6.5L3 9l2.5 2.5" />
-  </svg>
-);
-
-/** icons/action back, 16px — the handshake sheet's left glyph (asset bc7eb). */
-const BackIcon: React.FC<{ className?: string }> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
-    <path d="M11.0605 2.35352L5.41406 8L11.0605 13.6465L10.3535 14.3535L4 8L10.3535 1.64648L11.0605 2.35352Z" />
   </svg>
 );
 
@@ -238,7 +225,7 @@ const HandshakeSheet: React.FC<{
             aria-label={`Stop connecting to ${label}`}
             className="no-min-size flex h-4 w-4 shrink-0 items-center justify-center text-white transition-opacity hover:opacity-70"
           >
-            <BackIcon className="h-4 w-4" />
+            <AuthBackIcon className="h-4 w-4" />
           </button>
         ) : (
           <span className="h-4 w-4 shrink-0" aria-hidden />
@@ -367,8 +354,11 @@ export function AuthModal({
      release, so that pair still closed on a drag-off.
 
      The sheet sits OUTSIDE the scrim on purpose: the scrim is a padded flex row
-     with a backdrop filter, so a child of it can neither sit flush against the
-     bottom edge nor escape that padding without cancelling it twice.
+     so a child of it can neither sit flush against the bottom edge nor escape
+     that padding without cancelling it twice. The scrim carries no backdrop
+     filter of its own (backdrop-blur-none beats ModalScrim's default): a
+     filtered parent limits what its children's backdrop filters can see, so
+     the ProgressiveBlur layers inside it would blur only the scrim's flat fill.
 
      A window shorter than the modal scrolls it. Centred in a scrim that could
      not scroll, a 650-tall Sign up in a 560-tall window lost its title and its
@@ -382,7 +372,7 @@ export function AuthModal({
         onClose={onClose}
         label={isSignup ? "Sign up" : "Login"}
         testId="auth-modal-backdrop"
-        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 sm:p-6", className)}
+        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 backdrop-blur-none sm:p-6", className)}
       >
         <ProgressiveBlur />
         <div
@@ -414,7 +404,7 @@ export function AuthModal({
               className="no-min-size absolute right-0 top-1/2 flex h-4 w-4 -translate-y-1/2 items-center justify-center text-white transition-opacity hover:opacity-70"
               aria-label="Close"
             >
-              <CloseIcon className="h-4 w-4" />
+              <AuthCloseIcon className="h-4 w-4" />
             </button>
           </div>
 
