@@ -384,7 +384,11 @@ export function EmailVerificationModal({
                   disabled={loading}
                   /* An empty cell shows a "0" in Ash on the same Mulish Light
                      face (2598:3052 at 768, 11229:188072 at 375). It is the
-                     input's placeholder, so it never counts as a digit. */
+                     input's placeholder, so it never counts as a digit. The
+                     1440 board 10734:77246 was fetched for round 196 Q2 but its
+                     metadata (116k characters) could not be opened, so whether
+                     it draws a glyph in the empty cells is unread: the "0"
+                     stays at every width until that board is read. */
                   placeholder="0"
                   /* Figma 2005:20667 — the OTP digits are the "Numbers" ramp
                      (Mulish Light), not Manrope. Manrope rendered the code in

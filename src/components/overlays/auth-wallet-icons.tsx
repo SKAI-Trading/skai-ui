@@ -7,8 +7,11 @@
  *
  * MetaMask and WalletConnect are the Figma PNG exports downscaled to 48px and
  * inlined. They sit in cells 10734:74709 and 10734:74712 of Login ALT's wallet
- * row (10734:74708), each drawn 20-24px in a 24px box. Phantom and Rainbow are
- * the Figma vector exports. Rainbow's gradients carry `useId()` ids so two marks on one page cannot collide.
+ * row (10734:74708), each drawn 20-24px in a 24px box. Round 196 asked for a
+ * re-export of those two crops; none was swapped in, because the export could
+ * not be opened in that run, so these are still the earlier exports.
+ * Phantom and Rainbow are the Figma vector exports. Rainbow's gradients carry
+ * `useId()` ids so two marks on one page cannot collide.
  */
 
 import * as React from "react";

@@ -2124,8 +2124,8 @@ export const FigmaActionInformationIcon: React.FC<IconProps> = (props) => (
 /** icons/action Type=Left Chevron (instance 11998:341647, the Explorer
  *  Holdings 375 pager; its other two, 11998:341648 and 11998:341649, export
  *  the same): a chevron pointing left, one filled union 7 x 12.5 at 4, 1.5.
- *  Ash #95A09F on the board. The auth modal's private BackIcon draws the same
- *  path; FigmaChevronLeftIcon is an older drawing on its own 5.3 x 9.5 box.
+ *  Ash #95A09F on the board. The sign-in overlays' AuthBackIcon is this icon;
+ *  FigmaChevronLeftIcon is an older drawing on its own 5.3 x 9.5 box.
  *  16. */
 export const FigmaActionLeftChevronIcon: React.FC<IconProps> = (props) => (
   <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>

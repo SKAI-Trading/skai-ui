@@ -1,4 +1,5 @@
 import * as React from "react";
+import { FigmaActionLeftChevronIcon } from "../../figma-icons";
 
 /**
  * The sign-in overlays' two action glyphs, drawn once so auth-modal and
@@ -16,13 +17,9 @@ export const AuthCloseIcon: React.FC<GlyphProps> = ({ className }) => (
 );
 
 /**
- * icons/action Back, 16px: the filled glyph auth-modal's handshake sheet
- * draws (asset bc7eb). Login ALT's icons/action instance 10734:74597 exports
- * a 32x32 group at opacity 0, so that board draws no visible Back to diff
- * against.
+ * icons/action Back, 16px: the same filled chevron as FigmaActionLeftChevronIcon,
+ * re-exported so the sign-in overlays keep one name. Login ALT's icons/action
+ * instance 10734:74597 exports a 32x32 group at opacity 0, so that board draws
+ * no visible Back to diff against.
  */
-export const AuthBackIcon: React.FC<GlyphProps> = ({ className }) => (
-  <svg viewBox="0 0 16 16" fill="currentColor" className={className} aria-hidden="true">
-    <path d="M11.0605 2.35352L5.41406 8L11.0605 13.6465L10.3535 14.3535L4 8L10.3535 1.64648L11.0605 2.35352Z" />
-  </svg>
-);
+export const AuthBackIcon = FigmaActionLeftChevronIcon;

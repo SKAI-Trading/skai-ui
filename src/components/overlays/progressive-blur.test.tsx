@@ -28,9 +28,16 @@ describe("sign-in overlays: Figma glyphs and progressive blur", () => {
     expect(screen.getByTestId("email-verification-blur-foot").style.backdropFilter).toBe("blur(5px)");
     // The scrim holding the layers must not filter its backdrop itself, or the layers would blur only its flat fill.
     const scrim = screen.getByTestId("email-verification-blur-top").parentElement as HTMLElement;
-    expect(scrim.getAttribute("style")).not.toMatch(/backdrop/);
+    // Read the property: jsdom keeps backdrop-filter only as a property, never in the style attribute, so an attribute match could never fail.
+    expect(scrim.style.backdropFilter ?? "").toBe("");
     expect(scrim.className).not.toMatch(/backdrop-blur/);
     expect(screen.getByLabelText("Close modal").querySelector("path")?.getAttribute("d")).toContain(CLOSE_PATH_START);
     expect(screen.getByLabelText("Back").querySelector("path")?.getAttribute("d")).toContain(BACK_PATH_START);
+  });
+
+  it("the scrim guard can fail: an inline backdrop filter reads back through the style property", () => {
+    const probe = document.createElement("div");
+    probe.style.backdropFilter = "blur(4px)";
+    expect(probe.style.backdropFilter).not.toBe("");
   });
 });
