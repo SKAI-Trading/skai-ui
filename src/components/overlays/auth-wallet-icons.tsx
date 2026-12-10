@@ -6,7 +6,10 @@
  * imports thirdweb — `@skai/ui` stays a pure presentation library.
  *
  * MetaMask and WalletConnect are the Figma PNG exports downscaled to 48px and
- * inlined; Phantom and Rainbow are the Figma vector exports. Rainbow's
+ * inlined. They sit in the 94x48 cells 10734:74709-74712 of Login ALT's wallet
+ * row (10734:74708). Round 196 asked for a re-export; none was made (the one
+ * read of that row returned a 520 and the Figma call budget ran out), so
+ * these are the earlier exports, not confirmed current; Phantom and Rainbow are the Figma vector exports. Rainbow's
  * gradients carry `useId()` ids so two marks on one page cannot collide.
  */
 

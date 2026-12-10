@@ -374,7 +374,7 @@ export function AuthModal({
         testId="auth-modal-backdrop"
         className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 backdrop-blur-none sm:p-6", className)}
       >
-        <ProgressiveBlur />
+        <ProgressiveBlur testIdPrefix="auth-modal-blur" />
         <div
           /* 358 wide on a 20 radius at 375, 468 on 26 at 768, 448 on 32 at 1440;
              Green Coal 200 under a Green Coal 100 hairline, which is an inset

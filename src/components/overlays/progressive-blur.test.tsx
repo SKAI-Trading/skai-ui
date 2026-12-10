@@ -9,8 +9,8 @@ const BACK_PATH_START = "M11.0605 2.35352";
 describe("sign-in overlays: Figma glyphs and progressive blur", () => {
   it("auth-modal draws two blur layers, 40 masked over 5, and the filled Close vector", () => {
     render(<AuthModal isOpen mode="login" onClose={() => {}} onEmailSubmit={() => {}} onGoogleLogin={() => {}} onAppleLogin={() => {}} />);
-    const top = screen.getByTestId("progressive-blur-top");
-    const foot = screen.getByTestId("progressive-blur-foot");
+    const top = screen.getByTestId("auth-modal-blur-top");
+    const foot = screen.getByTestId("auth-modal-blur-foot");
     expect(top.style.backdropFilter).toBe("blur(40px)");
     expect(foot.style.backdropFilter).toBe("blur(5px)");
     expect(top.style.maskImage).toContain("linear-gradient");
@@ -24,7 +24,12 @@ describe("sign-in overlays: Figma glyphs and progressive blur", () => {
     render(
       <EmailVerificationModal isOpen email="a@b.co" onClose={() => {}} onBack={() => {}} onVerify={() => {}} onResendCode={() => {}} />,
     );
-    expect(screen.getByTestId("progressive-blur-top").style.backdropFilter).toBe("blur(40px)");
+    expect(screen.getByTestId("email-verification-blur-top").style.backdropFilter).toBe("blur(40px)");
+    expect(screen.getByTestId("email-verification-blur-foot").style.backdropFilter).toBe("blur(5px)");
+    // The scrim holding the layers must not filter its backdrop itself, or the layers would blur only its flat fill.
+    const scrim = screen.getByTestId("email-verification-blur-top").parentElement as HTMLElement;
+    expect(scrim.getAttribute("style")).not.toMatch(/backdrop/);
+    expect(scrim.className).not.toMatch(/backdrop-blur/);
     expect(screen.getByLabelText("Close modal").querySelector("path")?.getAttribute("d")).toContain(CLOSE_PATH_START);
     expect(screen.getByLabelText("Back").querySelector("path")?.getAttribute("d")).toContain(BACK_PATH_START);
   });

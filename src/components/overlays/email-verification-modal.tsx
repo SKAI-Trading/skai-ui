@@ -246,7 +246,7 @@ export function EmailVerificationModal({
       style={{ background: "rgba(0, 22, 21, 0.44)" }}
       onClick={onClose}
     >
-      <ProgressiveBlur />
+      <ProgressiveBlur testIdPrefix="email-verification-blur" />
       {/* Modal Container */}
       <div
         /* Horizontal inset 8 / 16 / 24, so the six OTP boxes get the modal's
@@ -384,7 +384,12 @@ export function EmailVerificationModal({
                   disabled={loading}
                   /* An empty cell shows a "0" in Ash on the same Mulish Light
                      face (2598:3052 at 768, 11229:188072 at 375). It is the
-                     input's placeholder, so it never counts as a digit. */
+                     input's placeholder, so it never counts as a digit.
+                     Round 196 Q2 asked whether the 1440 board (10734:77246)
+                     draws a glyph in its empty cells. That read was not
+                     completed: its metadata is 116 KB and the cell ids were
+                     not recovered, so the "0" stays, the ruling's default
+                     when the 1440 board is not shown to differ. */
                   placeholder="0"
                   /* Figma 2005:20667 — the OTP digits are the "Numbers" ramp
                      (Mulish Light), not Manrope. Manrope rendered the code in
