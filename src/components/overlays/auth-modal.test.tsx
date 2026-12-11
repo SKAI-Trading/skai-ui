@@ -58,14 +58,16 @@ describe("wallet row", () => {
 
   // 16 square below lg and 24 square from it, on every mark. At 1440 the pill
   // is 94 wide on 40 of side padding, a 14px content box, so a mark that can be
-  // capped at its container's width draws 14x24 (report 24b031c0).
+  // capped at its container's width draws 14x24 (report 24b031c0). Every mark
+  // is an <svg> on the logos/others box, which nothing caps.
   it("gives all four marks one square box, and no mark a width cap", () => {
     setup();
     for (const n of ["MetaMask", "Phantom", "Rainbow", "WalletConnect"]) {
       const mark = screen.getByRole("button", { name: `Continue with ${n}` }).firstElementChild!;
       const classes = (mark.getAttribute("class") ?? "").split(/\s+/);
       expect(classes, n).toEqual(expect.arrayContaining(["h-4", "w-4", "shrink-0", "lg:h-6", "lg:w-6"]));
-      if (mark.tagName === "IMG") expect(classes, n).toContain("max-w-none");
+      expect(mark.tagName, n).toBe("svg");
+      expect(mark.getAttribute("viewBox"), n).toBe("0 0 24 24");
     }
   });
 });
@@ -108,6 +110,17 @@ describe("the handshake sheet", () => {
     const path = screen.getByRole("button", { name: "Stop connecting to Rainbow" }).querySelector("svg path");
     expect(path?.getAttribute("d")).toMatch(/^M11\.0605 2\.35352L5\.41406 8/);
     expect(path?.getAttribute("fill")).toBe("currentColor");
+  });
+
+  // 11229:192099: the mark is the logos/others box at 72 inside the 100 one,
+  // so the fox in it is 56.46 x 54 (11229:192100), not 72 across.
+  it("boxes the waiting wallet's mark at 72, on the logos/others grid", () => {
+    setup({ busyWallet: "io.metamask" });
+    const mark = screen.getByTestId("auth-wallet-handshake").querySelector("svg:has(> image)")!;
+    expect(mark.getAttribute("viewBox")).toBe("0 0 24 24");
+    expect((mark.getAttribute("class") ?? "").split(/\s+/)).toEqual(expect.arrayContaining(["h-[72px]", "w-[72px]"]));
+    const image = mark.querySelector("image")!;
+    expect(Number(image.getAttribute("width")) * 3).toBeCloseTo(56.46, 1);
   });
 });
 

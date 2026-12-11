@@ -5,17 +5,20 @@
  * thirdweb wallets. The ids happen to be thirdweb wallet ids, but nothing here
  * imports thirdweb — `@skai/ui` stays a pure presentation library.
  *
- * MetaMask and WalletConnect are the Figma PNG exports downscaled to 48px and
- * inlined. They sit in cells 10734:74709 and 10734:74712 of Login ALT's wallet
- * row (10734:74708), each drawn 20-24px in a 24px box. Round 196 asked for a
- * re-export of those two crops; none was swapped in, because the export could
- * not be opened in that run, so these are still the earlier exports.
- * Phantom and Rainbow are the Figma vector exports. Rainbow's gradients carry
- * `useId()` ids so two marks on one page cannot collide.
+ * Each mark is Figma's `logos/others` box, 24 on its viewBox, holding the
+ * brand's `icon` layer where the component places it. The caller sizes the
+ * box (16 on the 375 and 768 boards, 24 at 1440, 72 on the wallet handshake
+ * sheet) and the layer keeps its share of it: MetaMask's is 12.547 x 12 in
+ * the 16 box (2692:4543), 18.82 x 18 in the 24 (2692:4529) and 56.46 x 54 in
+ * the 72 (11229:192100).
+ *
+ * MetaMask and WalletConnect are image fills in Figma, so they are PNGs here,
+ * the `icon` layer alone at 48px across, inlined. Phantom and Rainbow are the
+ * Figma vector exports. Rainbow's gradients carry `useId()` ids so two marks
+ * on one page cannot collide.
  */
 
 import * as React from "react";
-import { cn } from "../../lib/utils";
 
 export const AUTH_WALLET_IDS = ["io.metamask", "app.phantom", "me.rainbow", "walletConnect"] as const;
 export type AuthWalletId = (typeof AUTH_WALLET_IDS)[number];
@@ -36,43 +39,40 @@ const WALLETCONNECT_PNG =
   "data:image/png;base64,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";
 
 /**
- * What the two PNG marks need to behave like the two vector ones.
+ * The two PNG marks, each at its `icon` layer's place in the 24 box.
  *
- * Preflight caps every <img> at `max-width: 100%`, and an <img> stretches to
- * whatever box it is left with. The sign-in pill at 1440 is 94 wide on 40 of
- * side padding, so its content box is 14: the cap cut both PNGs to 14 while the
- * caller's height held them at 24, and they drew 14x24 beside a 24x24 Phantom
- * and Rainbow (report 24b031c0). An <svg> has no cap and scales inside its
- * viewBox, which is why those two were never squeezed.
+ * A PNG here is the layer alone, edge to edge: the fox fills all 48 columns
+ * of its canvas and the WalletConnect disc all of its own. Drawn across the
+ * whole box they stood 24 wide, where the 1440 wallet row (10734:74708) draws
+ * the fox 18.82 x 18 and the disc 20, beside a 20 Phantom and a 20 Rainbow.
  *
- * So the PNGs drop the cap and keep the size their caller sets, and fit by
- * `contain`, so a box that is not square letterboxes the mark and cannot
- * stretch it.
+ * The box is an <svg> on the component's grid, as the two vector marks are,
+ * and the PNG an <image> in it. That also keeps what report 24b031c0 needed:
+ * preflight caps an <img> at its container's width and an <img> stretches to
+ * its box, so in a 94 pill on 40 of side padding the PNGs once drew 14 x 24.
+ * An <svg> is neither capped nor stretched while it has a viewBox.
  */
-const RASTER_MARK = "max-w-none object-contain";
 
+/**
+ * Figma `logos/others` MetaMask: the fox, 18.82 x 18, its centre 0.31 left of
+ * the box's (2692:4529). The layer is wider than tall and the canvas is
+ * square, 18.82 a side with a row clear above and below the fox, so the
+ * canvas sits at 2.28, 2.59 and the fox itself lands on 3 to 21 down the box.
+ */
 export const MetaMaskWalletIcon: React.FC<IconProps> = ({ className }) => (
-  <img
-    src={METAMASK_PNG}
-    alt=""
-    aria-hidden="true"
-    width={24}
-    height={24}
-    draggable={false}
-    className={cn(RASTER_MARK, className)}
-  />
+  <svg viewBox="0 0 24 24" width={24} height={24} className={className} aria-hidden="true">
+    <image href={METAMASK_PNG} x="2.28" y="2.59" width="18.82" height="18.82" />
+  </svg>
 );
 
+/**
+ * Figma `logos/others` WalletConnect: the disc, 20 across, its centre 0.22
+ * left of the box's (the `icon` layer of 10734:74712).
+ */
 export const WalletConnectWalletIcon: React.FC<IconProps> = ({ className }) => (
-  <img
-    src={WALLETCONNECT_PNG}
-    alt=""
-    aria-hidden="true"
-    width={24}
-    height={24}
-    draggable={false}
-    className={cn(RASTER_MARK, className)}
-  />
+  <svg viewBox="0 0 24 24" width={24} height={24} className={className} aria-hidden="true">
+    <image href={WALLETCONNECT_PNG} x="1.78" y="2" width="20" height="20" />
+  </svg>
 );
 
 /**
