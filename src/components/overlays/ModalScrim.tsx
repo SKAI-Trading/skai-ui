@@ -60,6 +60,18 @@ export interface ModalScrimProps {
   /** `data-testid` for the backdrop. */
   testId?: string;
   /**
+   * The backdrop's own blur. Pass `false` when the children draw the blur
+   * themselves (the sign-in modal's progressive blur): a backdrop that
+   * filters what is behind it is all a child's backdrop filter can then see,
+   * so the child blurs the scrim's flat fill and nothing of the page. That
+   * holds for a filter that does nothing too: under `backdrop-filter:
+   * blur(0px)` two blur layers left 16px stripes at full contrast in
+   * Chromium. So `false` leaves the class out, where a `backdrop-blur-none`
+   * passed through `className` would rest on what the Tailwind compiling it
+   * makes of that class.
+   */
+  backdropBlur?: boolean;
+  /**
    * Opt out of dismissal for a modal that must not close by accident — a
    * destructive confirm, or a step that would lose entered data. Use rarely and
    * say why at the call site; the default is dismissible because that is what
@@ -74,6 +86,7 @@ export function ModalScrim({
   children,
   className = "",
   testId,
+  backdropBlur = true,
   dismissible = true,
 }: ModalScrimProps) {
   // Escape closes. Bound on the document, not the backdrop: focus is normally
@@ -135,7 +148,9 @@ export function ModalScrim({
       aria-modal="true"
       aria-label={label}
       className={cn(
-        "fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4",
+        "fixed inset-0 z-50 flex items-center justify-center bg-black/80",
+        backdropBlur && "backdrop-blur-sm",
+        "p-4",
         className,
       )}
       onPointerDown={dismissible ? onBackdropPointerDown : undefined}

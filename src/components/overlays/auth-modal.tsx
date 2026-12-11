@@ -356,10 +356,12 @@ export function AuthModal({
 
      The sheet sits OUTSIDE the scrim on purpose: the scrim is a padded flex row
      so a child of it can neither sit flush against the bottom edge nor escape
-     that padding without cancelling it twice. The scrim carries no backdrop
-     filter of its own (backdrop-blur-none beats ModalScrim's default): a
-     filtered parent limits what its children's backdrop filters can see, so
-     the ProgressiveBlur layers inside it would blur only the scrim's flat fill.
+     that padding without cancelling it twice.
+
+     The scrim draws the frames' fill, Green Coal 300 at 44%, and no blur of
+     its own (`backdropBlur={false}`): the blur is the two ProgressiveBlur
+     layers inside it, and a scrim that filtered its backdrop would leave them
+     only its flat fill to blur.
 
      A window shorter than the modal scrolls it. Centred in a scrim that could
      not scroll, a 650-tall Sign up in a 560-tall window lost its title and its
@@ -373,7 +375,8 @@ export function AuthModal({
         onClose={onClose}
         label={isSignup ? "Sign up" : "Login"}
         testId="auth-modal-backdrop"
-        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 backdrop-blur-none sm:p-6", className)}
+        backdropBlur={false}
+        className={cn("z-[10000] overflow-y-auto bg-[rgba(0,22,21,0.44)] p-2 sm:p-6", className)}
       >
         <ProgressiveBlur testIdPrefix="auth-modal-blur" />
         <div

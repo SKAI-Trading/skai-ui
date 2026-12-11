@@ -93,6 +93,27 @@ describe("ModalScrim", () => {
     expect(cls).not.toContain("bg-black/80");
   });
 
+  it("blurs the backdrop by default and carries no blur class at all when told not to", () => {
+    // A scrim whose children draw the blur must not filter its own backdrop:
+    // measured in Chromium, two backdrop-filter layers inside a box with
+    // `backdrop-filter: blur(0px)` leave 16px stripes behind them at full
+    // contrast. So the class is left out, not overridden by another one whose
+    // value would depend on the Tailwind that compiles it.
+    const { unmount } = render(<Fixture onClose={vi.fn()} />);
+    expect(tok(screen.getByTestId("scrim"))).toContain("backdrop-blur-sm");
+    unmount();
+
+    render(
+      <ModalScrim onClose={vi.fn()} label="Own blur" testId="scrim" backdropBlur={false}>
+        <div>x</div>
+      </ModalScrim>,
+    );
+    const cls = tok(screen.getByTestId("scrim"));
+    expect(cls.filter((c) => c.includes("backdrop-"))).toEqual([]);
+    // Everything else the scrim is stays.
+    expect(cls).toEqual(expect.arrayContaining(["fixed", "inset-0", "z-50", "flex", "items-center", "justify-center", "bg-black/80", "p-4"]));
+  });
+
   it("carries the dialog semantics the hand-rolled overlays each re-declared", () => {
     render(<Fixture onClose={vi.fn()} />);
     const scrim = screen.getByTestId("scrim");
