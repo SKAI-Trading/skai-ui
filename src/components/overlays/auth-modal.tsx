@@ -354,9 +354,9 @@ export function AuthModal({
      isn't — a click's target is the nearest common ancestor of press and
      release, so that pair still closed on a drag-off.
 
-     The sheet sits OUTSIDE the scrim on purpose: the scrim is a padded flex row
-     so a child of it can neither sit flush against the bottom edge nor escape
-     that padding without cancelling it twice.
+     The sheet sits OUTSIDE the scrim on purpose: the scrim is a padded flex
+     row, so a child of it can neither sit flush against the bottom edge nor
+     escape that padding without cancelling it twice.
 
      The scrim draws the frames' fill, Green Coal 300 at 44%, and no blur of
      its own (`backdropBlur={false}`): the blur is the two ProgressiveBlur
