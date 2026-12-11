@@ -150,6 +150,32 @@ describe("email verification modal, Temporary landing boards", () => {
 });
 
 /**
+ * The 1440 Login > Verification board 10734:77246, whose modal 10734:77915
+ * was read whole on 2026-12-11: its controls row.
+ */
+describe("email verification modal, the 1440 onboarding board", () => {
+  const glyphOf = (name: string) => screen.getByRole("button", { name }).querySelector("svg path");
+
+  it("draws Back as the Type=Back arrow with its shaft and close as Type=Close, both filled and white", () => {
+    renderModal();
+    const back = glyphOf("Back");
+    const close = glyphOf("Close modal");
+    // The shaft runs out to x=15. The Left Chevron opens M11.0605 and has none.
+    expect(back?.getAttribute("d")).toMatch(/^M7\.35352 2\.35352L2\.20703 7\.5H15V8\.5/);
+    expect(close?.getAttribute("d")).toMatch(/^M14\.3545 2\.35352L8\.70703 8/);
+    for (const path of [back, close]) {
+      const svg = path!.closest("svg")!;
+      expect(svg.getAttribute("viewBox")).toBe("0 0 16 16");
+      expect(svg.querySelectorAll("path")).toHaveLength(1);
+      expect(path?.getAttribute("fill")).toBe("currentColor");
+      expect(svg.querySelector("[stroke]")).toBeNull();
+      // White and live: the board's dimmed arrow is a slip (round 196 Q3).
+      expect(classesOf(svg.closest("button"))).toContain("text-white");
+    }
+  });
+});
+
+/**
  * The Collectables sign-in boards at 1440 (Skai-Web-App-3, kaUn): 15455:41152
  * (modal 15455:42233) and 15455:44118 with the code typed, read by L247
  * (wave 90). Everything else on them matches the terms above; these are the

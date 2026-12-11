@@ -11,8 +11,8 @@
  */
 
 import * as React from "react";
+import { FigmaActionBackIcon, FigmaActionCloseIcon } from "../../figma-icons";
 import { cn } from "../../lib/utils";
-import { AuthBackIcon, AuthCloseIcon } from "./auth-action-icons";
 import { ProgressiveBlur } from "./progressive-blur";
 
 // =============================================================================
@@ -270,7 +270,13 @@ export function EmailVerificationModal({
       >
         {/* Back and Close Buttons — the frame's `controls` row carries its own
             8px inset at 375 (2005:30113), which is what keeps Back and close
-            16px off the modal edge once the modal itself drops to 8. */}
+            16px off the modal edge once the modal itself drops to 8.
+
+            Both glyphs are the filled icons/action vectors at 16: Type=Back,
+            the arrow with its shaft (10734:77918 on the 1440 modal
+            10734:77915), and Type=Close (10734:77920). The arrow is white
+            like the close. The board draws it dimmed while the label beside
+            it and the control stay live, which round 196 rules a board slip. */}
         <div className="mb-5 flex items-center justify-between px-2 md:mb-6 md:px-0">
           <button
             onClick={onBack}
@@ -278,7 +284,7 @@ export function EmailVerificationModal({
             className="flex items-center gap-2 text-white transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50"
             aria-label="Back"
           >
-            <AuthBackIcon className="h-4 w-4" />
+            <FigmaActionBackIcon className="h-4 w-4" />
             {/* The label steps DOWN a size as the modal grows: 14/16 on the
                 Bold cut at 375 (11229:188039 and 11229:188072 set it in
                 Manrope Bold), Md/Paragraph 2 300 at 768 (12/16 Regular, 26
@@ -296,7 +302,7 @@ export function EmailVerificationModal({
             className="flex h-4 w-4 items-center justify-center text-white transition-opacity hover:opacity-70 disabled:cursor-not-allowed disabled:opacity-50"
             aria-label="Close modal"
           >
-            <AuthCloseIcon className="h-4 w-4" />
+            <FigmaActionCloseIcon className="h-4 w-4" />
           </button>
         </div>
 

@@ -56,7 +56,7 @@
  */
 
 import * as React from "react";
-import { FigmaActionArrowDownIcon } from "../../figma-icons";
+import { FigmaActionArrowDownIcon, FigmaActionCloseIcon, FigmaActionLeftChevronIcon } from "../../figma-icons";
 import { cn } from "../../lib/utils";
 import { fieldTextSize } from "../core/input";
 import { AppleIcon, GoogleBrandIcon } from "./auth-provider-icons";
@@ -67,7 +67,6 @@ import {
   type AuthWalletId,
 } from "./auth-wallet-icons";
 import { ModalScrim } from "./ModalScrim";
-import { AuthBackIcon, AuthCloseIcon } from "./auth-action-icons";
 import { ProgressiveBlur } from "./progressive-blur";
 
 export type AuthModalMode = "login" | "signup";
@@ -203,7 +202,9 @@ const LINK = "text-[#56C7F3] underline-offset-2 hover:underline";
  * The title is the wallet's own name — the board titles it MetaMask, which is
  * the wallet its own instance was pressed with, so it reads from the id rather
  * than from the frame. The right-hand 16 is the frame's balancing slot and
- * holds no control (the board's glyph there sits at opacity 0).
+ * holds no control (the board's glyph there sits at opacity 0). The left 16 is
+ * icons/action Left Chevron in white (11229:192095), not the Type=Back arrow
+ * the Email verification modal draws beside its label.
  */
 const HandshakeSheet: React.FC<{
   wallet: AuthWalletId;
@@ -225,7 +226,7 @@ const HandshakeSheet: React.FC<{
             aria-label={`Stop connecting to ${label}`}
             className="no-min-size flex h-4 w-4 shrink-0 items-center justify-center text-white transition-opacity hover:opacity-70"
           >
-            <AuthBackIcon className="h-4 w-4" />
+            <FigmaActionLeftChevronIcon className="h-4 w-4" />
           </button>
         ) : (
           <span className="h-4 w-4 shrink-0" aria-hidden />
@@ -404,7 +405,7 @@ export function AuthModal({
               className="no-min-size absolute right-0 top-1/2 flex h-4 w-4 -translate-y-1/2 items-center justify-center text-white transition-opacity hover:opacity-70"
               aria-label="Close"
             >
-              <AuthCloseIcon className="h-4 w-4" />
+              <FigmaActionCloseIcon className="h-4 w-4" />
             </button>
           </div>
 

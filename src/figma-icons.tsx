@@ -2036,6 +2036,36 @@ export const FigmaActionForwardIcon: React.FC<IconProps> = (props) => (
   </svg>
 );
 
+/** icons/action Type=Back (instance 10734:77918, the Back control of the 1440
+ *  Email verification modal 10734:77915): an arrow pointing left with its
+ *  shaft, one filled shape 14.7 x 12.7 at 0.3, 1.65, which is Type=Forward
+ *  turned round. It is not the Left Chevron: the wallet handshake sheet's
+ *  back control (11229:192095) draws that one. The path is the component's
+ *  own SVG export, the one the app's Home deposit flow has drawn since
+ *  2026-09-14. 16. */
+export const FigmaActionBackIcon: React.FC<IconProps> = (props) => (
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>
+    <path
+      d="M7.35352 2.35352L2.20703 7.5H15V8.5H2.20703L7.35352 13.6465L6.64648 14.3535L0.292969 8L6.64648 1.64648L7.35352 2.35352Z"
+      fill="currentColor"
+    />
+  </svg>
+);
+
+/** icons/action Type=Close (component 11364:23267; the sign-in modals' close,
+ *  instances 10734:77920 on the 1440 Email verification modal and
+ *  11225:183088 on the 375 Sign up modal): a thin X, one filled union
+ *  12.7 x 12.7 at 1.65, 1.65. White on the boards. FigmaCloseIcon is an older
+ *  stroked drawing of the same mark. 16. */
+export const FigmaActionCloseIcon: React.FC<IconProps> = (props) => (
+  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>
+    <path
+      d="M14.3545 2.35352L8.70703 8L14.3545 13.6465L13.6465 14.3535L8 8.70703L2.35352 14.3535L1.64648 13.6465L7.29297 8L1.64648 2.35352L2.35352 1.64648L8 7.29199L13.6465 1.64648L14.3545 2.35352Z"
+      fill="currentColor"
+    />
+  </svg>
+);
+
 /** icons/action Type=Arrow-up (instance 11144:190004, the quick-bet notice's
  *  collapse control): a filled triangle pointing up, 8 x 4 at 4, 6. White on
  *  the board. 16. */
@@ -2124,9 +2154,9 @@ export const FigmaActionInformationIcon: React.FC<IconProps> = (props) => (
 /** icons/action Type=Left Chevron (instance 11998:341647, the Explorer
  *  Holdings 375 pager; its other two, 11998:341648 and 11998:341649, export
  *  the same): a chevron pointing left, one filled union 7 x 12.5 at 4, 1.5.
- *  Ash #95A09F on the board. The sign-in overlays' AuthBackIcon is this icon;
- *  FigmaChevronLeftIcon is an older drawing on its own 5.3 x 9.5 box.
- *  16. */
+ *  Ash #95A09F on the board. The wallet handshake sheet's back control
+ *  (11229:192095, white) draws it too; FigmaChevronLeftIcon is an older
+ *  drawing on its own 5.3 x 9.5 box. 16. */
 export const FigmaActionLeftChevronIcon: React.FC<IconProps> = (props) => (
   <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" {...props}>
     <path

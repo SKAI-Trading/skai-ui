@@ -100,6 +100,31 @@ describe("the handshake sheet", () => {
     setup({ onWalletLogin: undefined, busyWallet: "io.metamask" });
     expect(screen.queryByTestId("auth-wallet-handshake")).toBeNull();
   });
+
+  // The 375 sheet 11229:192093 draws its left glyph (11229:192095) as the
+  // Left Chevron. The arrow with a shaft is the Email verification modal's.
+  it("draws the way back as the Left Chevron, not the Type=Back arrow", () => {
+    setup({ busyWallet: "me.rainbow", onWalletCancel: vi.fn() });
+    const path = screen.getByRole("button", { name: "Stop connecting to Rainbow" }).querySelector("svg path");
+    expect(path?.getAttribute("d")).toMatch(/^M11\.0605 2\.35352L5\.41406 8/);
+    expect(path?.getAttribute("fill")).toBe("currentColor");
+  });
+});
+
+// icons/action Type=Close, the filled 16 glyph (11225:183088 on the 375 Sign up
+// modal 11225:183084), where a 2px stroked X used to stand.
+describe("the close glyph", () => {
+  it.each(["login", "signup"] as const)("is the filled Type=Close vector in white on %s", (mode) => {
+    setup({ mode });
+    const close = screen.getByRole("button", { name: "Close" });
+    const svg = close.querySelector("svg")!;
+    expect(svg.getAttribute("viewBox")).toBe("0 0 16 16");
+    expect(svg.querySelectorAll("path")).toHaveLength(1);
+    expect(svg.querySelector("path")?.getAttribute("d")).toMatch(/^M14\.3545 2\.35352L8\.70703 8/);
+    expect(svg.querySelector("path")?.getAttribute("fill")).toBe("currentColor");
+    expect(svg.querySelector("[stroke]")).toBeNull();
+    expect(close.className.split(/\s+/)).toContain("text-white");
+  });
 });
 
 // Report 6dbf34d9, the short-window half: centred in a scrim that could not
