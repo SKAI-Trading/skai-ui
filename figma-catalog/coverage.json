@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T09:36:06.552Z",
+  "generated": "2026-12-11T22:46:43.845Z",
   "harvestedAt": "2026-12-11",
   "rollup": {
     "pages": 40,
@@ -19,7 +19,7 @@
     "frameDefectsOut": 306,
     "genuineWithFrameDefects": 3712,
     "frameDefectUncited": [],
-    "matched": 3232,
+    "matched": 3265,
     "done": 2452,
     "verified": 2182,
     "visuallyDowngraded": 108,
@@ -44,12 +44,12 @@
       "stale": []
     },
     "partial": 627,
-    "notStarted": 2,
+    "notStarted": 35,
     "blocked": 146,
     "frameDefect": 0,
     "catalogFurniture": 5,
     "unknown": 0,
-    "liveOnly": 174,
+    "liveOnly": 141,
     "rollupOnly": 1,
     "defaultNamed": 145,
     "ambiguous": 399,
@@ -62,10 +62,10 @@
     "sayingFurniture": 27
   },
   "rows": {
-    "total": 27209,
+    "total": 27242,
     "namingNoNodeId": 339,
     "namingNoLiveNodeId": 982,
-    "unrecognisedTokens": 93364
+    "unrecognisedTokens": 93397
   },
   "statusFiles": [
     {
@@ -7815,6 +7815,12 @@
       "ids": 13
     },
     {
+      "file": "status.wave84.liveonly.tsv",
+      "rows": 33,
+      "withLiveId": 33,
+      "ids": 33
+    },
+    {
       "file": "status.wave9.games-zero-a.tsv",
       "rows": 22,
       "withLiveId": 20,
@@ -11781,7 +11787,7 @@
       "openReports": 0,
       "scope": "in-scope",
       "harvestedAt": "2026-12-11",
-      "note": "In scope from 2026-11-23 (Casey, round 184). The designer's status, 2026-11-27: the 45 new desktop screens \"technically cover the remaining parts of Collectables\", meeting that week's target: Battles (leaderboard, joining and creating battles, card acquisition to user rankings, the game lobby, all and created battles, start a battle, a pack battle), Markets (the marketplace, every filter sidebar state, a sample card with contract info, details, offers and item activity; buy, make offer, message the owner, buy with fiat, inspect), Packs (open packs, shop and save, odds, open a pack in USD or fiat) and My cards (overview with inventory and quick claim, my offers, the accept or decline dialog, favorites; Shipments carries an asterisk and has no board of its own). Harvested 2026-11-28: 44 to 134 top-level nodes, +91 (44 screen boards: Battles 9, Markets 20, My cards 5, Open packs 9, an updated Home 1; and 47 side panels, filter sidebars, menus, notes and canvas furniture) and -1 (the second Markets 1VH board, deleted upstream, recorded gone). Round 188 held the Markets lane until the designer marks it ready; the designer's 11-27 note reads as that mark but has not been ruled on. Every screen board is still 1440 wide (the designer will cycle back for other sizes) and the page name keeps the under-construction marker. Section `collectibles`.",
+      "note": "In scope from 2026-11-23 (Casey, round 184). The designer's status, 2026-11-27: the 45 new desktop screens \"technically cover the remaining parts of Collectables\", meeting that week's target: Battles (leaderboard, joining and creating battles, card acquisition to user rankings, the game lobby, all and created battles, start a battle, a pack battle), Markets (the marketplace, every filter sidebar state, a sample card with contract info, details, offers and item activity; buy, make offer, message the owner, buy with fiat, inspect), Packs (open packs, shop and save, odds, open a pack in USD or fiat) and My cards (overview with inventory and quick claim, my offers, the accept or decline dialog, favorites; Shipments carries an asterisk and has no board of its own). Harvested 2026-11-28: 44 to 134 top-level nodes, +91 (44 screen boards: Battles 9, Markets 20, My cards 5, Open packs 9, an updated Home 1; and 47 side panels, filter sidebars, menus, notes and canvas furniture) and -1 (the second Markets 1VH board, deleted upstream, recorded gone). Round 188 held the Markets lane until the designer marks it ready; ruled 2026-12-11: the designer's 11-27 note is that mark, so the lane is released and the page stays in scope. Every screen board is still 1440 wide (the designer will cycle back for other sizes) and the page name keeps the under-construction marker. Section `collectibles`.",
       "live": 179,
       "furniture": 58,
       "furnitureWhy": {
@@ -11792,14 +11798,16 @@
       "frameDefects": 0,
       "frameDefectIds": [],
       "genuine": 121,
-      "matched": 0,
+      "matched": 33,
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
       "conflicts": 0,
       "verified": 0,
       "visuallyDowngraded": 0,
-      "byStatus": {},
+      "byStatus": {
+        "not-started": 33
+      },
       "liveOnly": [
         {
           "id": "15368-72983",
@@ -12285,34 +12293,6 @@
           "h": 900
         },
         {
-          "id": "15635-38822",
-          "name": "Skai > Trade > Collectables > Home > My cards 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-27817",
-          "name": "Skai > Trade > Collectables > Home > My cards - show claim (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 1441
-        },
-        {
-          "id": "15611-28580",
-          "name": "Skai > Trade > Collectables > Home > My cards - show claim > Claim now 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15613-29622",
-          "name": "Skai > Trade > Collectables > Home > My cards - show claim > Claim now > Successful claim 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
           "id": "15550-149345",
           "name": "Skai > Trade > Collectables > Home > My cards > My offer 1VH (1440 x 900px)",
           "type": "FRAME",
@@ -12334,57 +12314,8 @@
           "h": 900
         },
         {
-          "id": "15630-34946",
-          "name": "Skai > Trade > Collectables > Home > My cards > Shipments - open 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15634-36990",
-          "name": "Skai > Trade > Collectables > Home > My cards > Shipments - open > edit 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15634-36841",
-          "name": "Order details - expanded",
-          "type": "FRAME",
-          "w": 795,
-          "h": 530
-        },
-        {
-          "id": "15632-35958",
-          "name": "Skai > Trade > Collectables > Home > My cards > Shipments 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15634-37873",
-          "name": "Skai > Trade > Collectables > Home > My cards > Shipments > Cancel 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15632-35909",
-          "name": "Tracking states",
-          "type": "SECTION",
-          "w": 995,
-          "h": 554
-        },
-        {
           "id": "15551-151536",
           "name": "Skai > Trade > Collectables > Home > My cards > My offer > View offer 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15592-17503",
-          "name": "Skai > Trade > Collectables > Home > My cards > My offer > View offer > Offer accepted 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
@@ -12493,160 +12424,6 @@
           "type": "FRAME",
           "w": 250,
           "h": 130
-        },
-        {
-          "id": "15608-21361",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15613-30793",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit - empty 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15615-31278",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15629-34284",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit - helpful tips - step 3 > Shipment created 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15626-31682",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit - helpful tips 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15626-33116",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit - helpful tips - step 2 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15626-33584",
-          "name": "Skai > Trade > Collectables > Home > My cards > Deposit - helpful tips - step 3 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15608-22437",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > shipping address 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-23719",
-          "name": "Right menu - add address",
-          "type": "FRAME",
-          "w": 442,
-          "h": 1136
-        },
-        {
-          "id": "15610-24047",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > shipping address > added 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-25214",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > step 2 - items 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-26208",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > step 3 - pricing 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-26970",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > step 4 - review 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-27353",
-          "name": "Skai > Trade > Collectables > Home > My cards > Withdraw > step 4 - review > Successful 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15610-26107",
-          "name": "My withdrawal - empty",
-          "type": "FRAME",
-          "w": 331,
-          "h": 396
-        },
-        {
-          "id": "15630-35427",
-          "name": "dropdown-shipments",
-          "type": "FRAME",
-          "w": 163,
-          "h": 122
-        },
-        {
-          "id": "15639-40867",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15641-43469",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer - select user 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15639-41180",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer > step 2 - items 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15641-44836",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer > step 3 - review 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15641-45697",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer > step 3 - review - confirm 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15641-46175",
-          "name": "Skai > Trade > Collectables > Home > My cards > Transfer > step 3 - review - confirm > Successful 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
         }
       ]
     },
@@ -47752,6 +47529,270 @@
       "status": "done",
       "claimed": "done",
       "verdict": "match"
+    },
+    {
+      "id": "15635-38822",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-27817",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15611-28580",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15613-29622",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15630-34946",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15634-36990",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15634-36841",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15632-35958",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15634-37873",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15632-35909",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15592-17503",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15608-21361",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15613-30793",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15615-31278",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15629-34284",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15626-31682",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15626-33116",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15626-33584",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15608-22437",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-23719",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-24047",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-25214",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-26208",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-26970",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-27353",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15610-26107",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15630-35427",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15639-40867",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15641-43469",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15639-41180",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15641-44836",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15641-45697",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15641-46175",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
     },
     {
       "id": "5110-187509",
