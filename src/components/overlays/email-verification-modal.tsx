@@ -389,12 +389,14 @@ export function EmailVerificationModal({
                   onPaste={index === 0 ? handlePaste : undefined}
                   disabled={loading}
                   /* An empty cell shows a "0" in Ash on the same Mulish Light
-                     face (2598:3052 at 768, 11229:188072 at 375). It is the
-                     input's placeholder, so it never counts as a digit. The
-                     1440 board 10734:77246 was fetched for round 196 Q2 but its
-                     metadata (116k characters) could not be opened, so whether
-                     it draws a glyph in the empty cells is unread: the "0"
-                     stays at every width until that board is read. */
+                     face at 768 and 375 (2598:3052, 11229:188072). It is the
+                     input's placeholder, so it never counts as a digit.
+
+                     At 1440 an empty cell is empty. Each of the six cells of
+                     the onboarding modal 10734:77915 (10734:77927 to
+                     10734:77932) holds a content row with nothing in it, and
+                     round 196 Q2 rules that the newest board governs at its
+                     own width, so from lg the placeholder is transparent. */
                   placeholder="0"
                   /* Figma 2005:20667 — the OTP digits are the "Numbers" ramp
                      (Mulish Light), not Manrope. Manrope rendered the code in
@@ -402,7 +404,7 @@ export function EmailVerificationModal({
                      half of report 8658d6a4. Sizes are 20 / 24 / 32 at -4%
                      tracking (2005:30129, 2005:19937, 2005:11474); the desktop
                      step was rendering 28. */
-                  className="font-mulish h-full w-full border-none bg-transparent text-center text-[20px] font-light leading-none tracking-[-0.8px] text-white placeholder:text-ash focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-[24px] md:tracking-[-0.96px] lg:text-[32px] lg:tracking-[-1.28px]"
+                  className="font-mulish h-full w-full border-none bg-transparent text-center text-[20px] font-light leading-none tracking-[-0.8px] text-white placeholder:text-ash focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-[24px] md:tracking-[-0.96px] lg:text-[32px] lg:tracking-[-1.28px] lg:placeholder:text-transparent"
                   aria-label={`Digit ${index + 1}`}
                 />
               </div>

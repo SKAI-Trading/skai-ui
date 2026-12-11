@@ -151,7 +151,7 @@ describe("email verification modal, Temporary landing boards", () => {
 
 /**
  * The 1440 Login > Verification board 10734:77246, whose modal 10734:77915
- * was read whole on 2026-12-11: its controls row.
+ * was read whole on 2026-12-11: its controls row and its six empty cells.
  */
 describe("email verification modal, the 1440 onboarding board", () => {
   const glyphOf = (name: string) => screen.getByRole("button", { name }).querySelector("svg path");
@@ -171,6 +171,23 @@ describe("email verification modal, the 1440 onboarding board", () => {
       expect(svg.querySelector("[stroke]")).toBeNull();
       // White and live: the board's dimmed arrow is a slip (round 196 Q3).
       expect(classesOf(svg.closest("button"))).toContain("text-white");
+    }
+  });
+
+  // Each of the cells 10734:77927 to 10734:77932 holds an empty content row:
+  // this board draws no glyph in an empty cell, where the 768 and 375 boards
+  // draw the Ash 0. The newest board governs at its own width (round 196 Q2).
+  it("draws no glyph in an empty cell from lg, and keeps the Ash 0 below it", () => {
+    renderModal();
+    for (let i = 1; i <= 6; i += 1) {
+      const input = screen.getByLabelText(`Digit ${i}`);
+      const classes = classesOf(input);
+      expect(input).toHaveAttribute("placeholder", "0");
+      expect(classes).toContain("placeholder:text-ash");
+      expect(classes).toContain("lg:placeholder:text-transparent");
+      // Only the placeholder goes: a typed digit stays white at every width.
+      expect(classes).toContain("text-white");
+      expect(classes.filter((c) => /(^|:)text-transparent$/.test(c))).toEqual(["lg:placeholder:text-transparent"]);
     }
   });
 });
