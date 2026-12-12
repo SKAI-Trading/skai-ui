@@ -1,0 +1,489 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "5529:49245",
+ "page": "✅ Governance and Utilities",
+ "name": "main",
+ "hash": "cd01bcfbe353247b",
+ "syncedAt": "2026-12-12T21:02:14.588Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:5529:49244",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"5529:49245","t":"FRAME","n":"main","b":[58,56,1382,1739],"c":[
+   {"id":"5529:49246","t":"FRAME","n":"Frame 631","b":[32,24,1318,1518],"l":{"m":"V","g":"s-16","p":["s-0",0,"s-0",0],"ai":"CENTER","sy":"HUG"},"c":[
+    {"id":"5529:49247","t":"FRAME","n":"Frame 927","b":[58,0,1202,1518],"l":{"m":"V","g":32,"sy":"HUG"},"c":[
+     {"id":"5529:49248","t":"FRAME","n":"Frame 629","b":[0,0,1202,36],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"5529:49249","t":"FRAME","n":"Frame 450","b":[0,0,1202,36],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+       {"id":"5529:49250","t":"FRAME","n":"Frame 345","b":[0,0,1202,36],"l":{"m":"H","g":10,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5529:49251","t":"INSTANCE","n":"icons/action","b":[0,6,24,24],"clip":true,"ci":{"k":"42b2a82e6074ce522e79df6894df976966fbb767","n":"Size=16px, Type=Left Chevron","set":"icons/action","props":{"Size":"16px","Type":"Left Chevron"}},"c":[
+         {"id":"I5529:49251;1470:590","t":"BOOLEAN_OPERATION","n":"icon","b":[6,2.5,10.5,19],"f":["Core/White"]}
+        ]},
+        {"id":"5529:49252","t":"TEXT","n":"Account settings","b":[34,0,230,36],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Account settings","st":"Lg/Super-headline 4 300"}},
+        {"id":"5529:72562","t":"TEXT","n":"Changes saved...","b":[274,10,116,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Changes saved...","st":"Lg/Label 1 300","ta":"CENTER"}}
+       ]},
+       {"id":"5529:49253","t":"TEXT","n":"Deposit sUSDC to the on-chain vaults that back every Skai product.","b":[0,44,1010,22],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Deposit sUSDC to the on-chain vaults that back every Skai product. ","st":"Lg/Paragraph 1 300"}}
+      ]}
+     ]},
+     {"id":"5529:49254","t":"FRAME","n":"Frame 715","b":[0,68,1202,1450],"l":{"m":"H","g":"s-10","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"5529:49255","t":"FRAME","n":"Frame 776","b":[0,0,367,270],"l":{"m":"V","g":"s-0","sy":"HUG"},"c":[
+       {"id":"5529:49256","t":"FRAME","n":"Frame 775","b":[0,0,367,54],"l":{"m":"V","g":"s-12","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+        {"id":"5529:49257","t":"FRAME","n":"Frame 355","b":[16,16,335,22],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49258","t":"FRAME","n":"Frame 334","b":[0,0,335,22],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49259","t":"FRAME","n":"Frame 333","b":[0,0,71,22],"l":{"m":"V","g":10,"sx":"HUG","sy":"HUG"},"c":[
+           {"id":"5529:49260","t":"FRAME","n":"Frame 290","b":[0,0,71,22],"l":{"m":"H","g":"s-2,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+            {"id":"5529:49261","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"clip":true,"ci":{"k":"7f6053715fb248c617e4a46f912fe32a9230c132","n":"Size=16px, Type=User","set":"icons/action","props":{"Size":"16px","Type":"User"}},"c":[
+             {"id":"I5529:49261;1680:1179","t":"BOOLEAN_OPERATION","n":"icon","b":[2,2,12,12],"s":["Core/White"],"sw":1,"sa":"CENTER"}
+            ]},
+            {"id":"5529:49262","t":"TEXT","n":"Profile","b":[26,0,45,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Profile","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]},
+          {"id":"5529:49263","t":"INSTANCE","n":"icons/graphical","b":[311,0,24,24],"vis":false,"clip":true,"ci":{"k":"b3d34420dee23ae40d8acb1927b9f8521f8ae531","n":"Size=24px, Type=Settings","set":"icons/graphical","props":{"Size":"24px","Type":"Settings"}},"c":[
+           {"id":"I5529:49263;1087:487","t":"VECTOR","n":"icon","b":[3,4,18,16.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]},
+       {"id":"5529:49264","t":"FRAME","n":"Frame 629","b":[0,54,367,54],"l":{"m":"V","g":"s-12","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+        {"id":"5529:49265","t":"FRAME","n":"Frame 355","b":[16,16,335,22],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49266","t":"FRAME","n":"Frame 334","b":[0,0,335,22],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49267","t":"FRAME","n":"Frame 333","b":[0,0,84,22],"l":{"m":"V","g":10,"sx":"HUG","sy":"HUG"},"c":[
+           {"id":"5529:49268","t":"FRAME","n":"Frame 290","b":[0,0,84,22],"l":{"m":"H","g":"s-2,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+            {"id":"5529:49269","t":"FRAME","n":"icons/graphical","b":[0,3,16,16],"clip":true,"c":[
+             {"id":"5529:49270","t":"VECTOR","n":"icon","b":[1.5,0,12.5,15.5],"f":["Primary/Sky Blue 300"]}
+            ]},
+            {"id":"5529:49271","t":"TEXT","n":"Security","b":[26,0,58,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"Security","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]},
+          {"id":"5529:49272","t":"INSTANCE","n":"icons/graphical","b":[311,0,24,24],"vis":false,"clip":true,"ci":{"k":"b3d34420dee23ae40d8acb1927b9f8521f8ae531","n":"Size=24px, Type=Settings","set":"icons/graphical","props":{"Size":"24px","Type":"Settings"}},"c":[
+           {"id":"I5529:49272;1087:487","t":"VECTOR","n":"icon","b":[3,4,18,16.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]},
+       {"id":"5529:49273","t":"FRAME","n":"Frame 776","b":[0,108,367,54],"l":{"m":"V","g":"s-12","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+        {"id":"5529:49274","t":"FRAME","n":"Frame 355","b":[16,16,335,22],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49275","t":"FRAME","n":"Frame 334","b":[0,0,335,22],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49276","t":"FRAME","n":"Frame 333","b":[0,0,68,22],"l":{"m":"V","g":10,"sx":"HUG","sy":"HUG"},"c":[
+           {"id":"5529:49277","t":"FRAME","n":"Frame 290","b":[0,0,68,22],"l":{"m":"H","g":"s-2,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+            {"id":"5529:49278","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"clip":true,"ci":{"k":"25c75d60e9b5d0f30d59d3e5785f19767550a4ea","n":"Size=16px, Type=Trend","set":"icons/action","props":{"Size":"16px","Type":"Trend"}},"c":[
+             {"id":"I5529:49278;1559:1578","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,3.5,15,9],"f":["Core/White"]}
+            ]},
+            {"id":"5529:49279","t":"TEXT","n":"Token","b":[26,0,42,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Token","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]},
+          {"id":"5529:49280","t":"INSTANCE","n":"icons/graphical","b":[311,0,24,24],"vis":false,"clip":true,"ci":{"k":"b3d34420dee23ae40d8acb1927b9f8521f8ae531","n":"Size=24px, Type=Settings","set":"icons/graphical","props":{"Size":"24px","Type":"Settings"}},"c":[
+           {"id":"I5529:49280;1087:487","t":"VECTOR","n":"icon","b":[3,4,18,16.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]},
+       {"id":"5529:49587","t":"FRAME","n":"Frame 778","b":[0,162,367,54],"l":{"m":"V","g":"s-12","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+        {"id":"5529:49588","t":"FRAME","n":"Frame 355","b":[16,16,335,22],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49589","t":"FRAME","n":"Frame 334","b":[0,0,335,22],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49590","t":"FRAME","n":"Frame 333","b":[0,0,110,22],"l":{"m":"V","g":10,"sx":"HUG","sy":"HUG"},"c":[
+           {"id":"5529:49591","t":"FRAME","n":"Frame 290","b":[0,0,110,22],"l":{"m":"H","g":"s-2,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+            {"id":"5529:49592","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"clip":true,"ci":{"k":"1ed6acc44a11b55b650b30f608f2977e9d5c0973","n":"Size=16px, Type=Filter","set":"icons/action","props":{"Size":"16px","Type":"Filter"}},"c":[
+             {"id":"I5529:49592;1600:2412","t":"BOOLEAN_OPERATION","n":"icon","b":[2,1.5,12.5,12.5],"f":["Core/White"]}
+            ]},
+            {"id":"5529:49593","t":"TEXT","n":"Preferences","b":[26,0,84,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Preferences","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]},
+          {"id":"5529:49594","t":"INSTANCE","n":"icons/graphical","b":[311,0,24,24],"vis":false,"clip":true,"ci":{"k":"b3d34420dee23ae40d8acb1927b9f8521f8ae531","n":"Size=24px, Type=Settings","set":"icons/graphical","props":{"Size":"24px","Type":"Settings"}},"c":[
+           {"id":"I5529:49594;1087:487","t":"VECTOR","n":"icon","b":[3,4,18,16.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]},
+       {"id":"5529:49281","t":"FRAME","n":"Frame 777","b":[0,216,367,54],"l":{"m":"V","g":"s-12","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+        {"id":"5529:49282","t":"FRAME","n":"Frame 355","b":[16,16,335,22],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49283","t":"FRAME","n":"Frame 334","b":[0,0,335,22],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49284","t":"FRAME","n":"Frame 333","b":[0,0,100,22],"l":{"m":"V","g":10,"sx":"HUG","sy":"HUG"},"c":[
+           {"id":"5529:49285","t":"FRAME","n":"Frame 290","b":[0,0,100,22],"l":{"m":"H","g":"s-2,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+            {"id":"5529:49286","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"clip":true,"ci":{"k":"8a6c4125dad3789d75413a9cf9d400bb5b3b0483","n":"Size=16px, Type=Sell","set":"icons/action","props":{"Size":"16px","Type":"Sell"}},"c":[
+             {"id":"I5529:49286;1603:2469","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["White"]}
+            ]},
+            {"id":"5529:49287","t":"TEXT","n":"Private key","b":[26,0,74,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Private key","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]},
+          {"id":"5529:49288","t":"INSTANCE","n":"icons/graphical","b":[311,0,24,24],"vis":false,"clip":true,"ci":{"k":"b3d34420dee23ae40d8acb1927b9f8521f8ae531","n":"Size=24px, Type=Settings","set":"icons/graphical","props":{"Size":"24px","Type":"Settings"}},"c":[
+           {"id":"I5529:49288;1087:487","t":"VECTOR","n":"icon","b":[3,4,18,16.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"5529:49289","t":"FRAME","n":"Frame 628","b":[407,0,795,1450],"l":{"m":"V","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"5529:73579","t":"FRAME","n":"Frame 951","b":[0,0,795,28],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5529:73580","t":"FRAME","n":"content","b":[0,0,795,28],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:73581","t":"TEXT","n":"Security","b":[0,0,795,28],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Security","st":"Lg/Sub-headline 1 300"}},
+         {"id":"5529:73582","t":"FRAME","n":"content","b":[0,32,394,16],"vis":false,"l":{"m":"V","g":27,"sy":"HUG"},"c":[
+          {"id":"5529:73583","t":"TEXT","n":"Show or hide your balance from public view.","b":[0,0,394,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Show or hide your balance from public view.","st":"Lg/Paragraph 3 300"}},
+          {"id":"5529:73584","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+         ]}
+        ]}
+       ]},
+       {"id":"5529:73586","t":"FRAME","n":"Frame 957","b":[0,44,795,1406],"l":{"m":"V","g":40,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5529:49290","t":"FRAME","n":"Frame 686","b":[0,0,795,148],"l":{"m":"V","g":"s-10","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49300","t":"FRAME","n":"Background","b":[0,0,795,148],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49301","t":"FRAME","n":"Frame 200","b":[0,0,795,48],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:49302","t":"FRAME","n":"content","b":[0,0,795,48],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"5529:49303","t":"TEXT","n":"Two-factor authentication","b":[0,0,795,24],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Two-factor authentication","st":"Lg/Sub-headline 2 300"}},
+            {"id":"5529:49304","t":"FRAME","n":"content","b":[0,32,795,16],"l":{"m":"V","g":27,"sx":"FILL","sy":"HUG"},"c":[
+             {"id":"5529:49305","t":"TEXT","n":"Earn the 2FA Guardian badge and 100 SKAI points when you enable two-factor authentication!","b":[0,0,795,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Earn the 2FA Guardian badge and 100 SKAI points when you enable two-factor authentication!","st":"Lg/Paragraph 3 300"}},
+             {"id":"5529:49306","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+            ]}
+           ]}
+          ]},
+          {"id":"5529:60675","t":"FRAME","n":"input/primary-inputs","b":[0,72,795,76],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:60676","t":"FRAME","n":"label","b":[0,0,795,18],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:60677","t":"TEXT","n":"Username","b":[0,0,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Username","st":"Lg/Paragraph 2 300"}}
+           ]},
+           {"id":"5529:60678","t":"FRAME","n":"field","b":[0,0,795,76],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+            {"id":"5529:60687","t":"FRAME","n":"Frame 172","b":[20,20,755,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+             {"id":"5529:60688","t":"FRAME","n":"Frame 401","b":[0,0,678,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:60689","t":"FRAME","n":"Frame 330","b":[0,0,678,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"11267:125046","t":"FRAME","n":"Frame 1000003837","b":[0,0,333,18],"l":{"m":"H","g":10,"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+                {"id":"5529:60690","t":"TEXT","n":"Enable Two-factor authentication (2FA)","b":[0,0,235,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Enable Two-factor authentication (2FA)","st":"Lg/Paragraph 2 300"}},
+                {"id":"11267:125047","t":"INSTANCE","n":"labels/tag","b":[245,0,88,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","s":["Primary/Sky Blue 300"],"sw":1,"sa":"INSIDE","ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Recommended","Type":"Fill"}},"c":[
+                 {"id":"I11267:125047;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+                 {"id":"I11267:125047;786:171","t":"TEXT","n":"Label","b":[8,2,72,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"Recommended","st":"Lg/Label 2 300"}},
+                 {"id":"I11267:125047;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+                  {"id":"I11267:125047;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+                 ]}
+                ]}
+               ]},
+               {"id":"5529:60691","t":"TEXT","n":"Add an extra layer of security to your account using an authenticator app","b":[0,20,678,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Add an extra layer of security to your account using an authenticator app","st":"Lg/Paragraph 3 300"}}
+              ]}
+             ]},
+             {"id":"5529:60692","t":"INSTANCE","n":"input/toggle","b":[694,0,61,36],"l":{"m":"V","g":10,"p":["s-0,5","s-0,5","s-0,5","s-0,5"],"sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 300"],"ci":{"k":"58f00c090c92574618a61185276d4d97d30abeb7","n":"State=On","set":"input/toggle","props":{"State":"On"}}}
+            ]}
+           ]},
+           {"id":"5529:60684","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:60685","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+           ]}
+          ]}
+         ]}
+        ]},
+        {"id":"5529:72128","t":"FRAME","n":"Frame 688","b":[0,188,795,148],"l":{"m":"V","g":"s-10","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:72129","t":"FRAME","n":"Background","b":[0,0,795,148],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:72130","t":"FRAME","n":"Frame 200","b":[0,0,795,48],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72131","t":"FRAME","n":"content","b":[0,0,795,48],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"5529:72132","t":"TEXT","n":"Passkey authentication","b":[0,0,795,24],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Passkey authentication","st":"Lg/Sub-headline 2 300"}},
+            {"id":"5529:72133","t":"FRAME","n":"content","b":[0,32,795,16],"l":{"m":"V","g":27,"sx":"FILL","sy":"HUG"},"c":[
+             {"id":"5529:72134","t":"TEXT","n":"Earn the Passkey Protector badge and 150 SKAI points for enhanced security!","b":[0,0,795,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Earn the Passkey Protector badge and 150 SKAI points for enhanced security!","st":"Lg/Paragraph 3 300"}},
+             {"id":"5529:72135","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+            ]}
+           ]}
+          ]},
+          {"id":"5529:72136","t":"FRAME","n":"input/primary-inputs","b":[0,72,795,76],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72137","t":"FRAME","n":"label","b":[0,0,795,18],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72138","t":"TEXT","n":"Username","b":[0,0,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Username","st":"Lg/Paragraph 2 300"}}
+           ]},
+           {"id":"5529:72139","t":"FRAME","n":"field","b":[0,0,795,76],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+            {"id":"5529:72140","t":"FRAME","n":"Frame 172","b":[20,20,755,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+             {"id":"5529:72141","t":"FRAME","n":"Frame 401","b":[0,0,678,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:72142","t":"FRAME","n":"Frame 330","b":[0,0,678,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"5529:72143","t":"TEXT","n":"Passkey authentication","b":[0,0,141,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Passkey authentication","st":"Lg/Paragraph 2 300"}},
+               {"id":"5529:72144","t":"TEXT","n":"Use biometrics for phishing-resistant authentication","b":[0,20,678,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Use biometrics for phishing-resistant authentication","st":"Lg/Paragraph 3 300"}}
+              ]}
+             ]},
+             {"id":"5529:72145","t":"INSTANCE","n":"input/toggle","b":[694,0,61,36],"l":{"m":"V","g":10,"p":["s-0,5","s-0,5","s-0,5","s-0,5"],"sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 300"],"ci":{"k":"425c79c4546aa4025144ee9bbc329b4cae0d4b16","n":"State=Off","set":"input/toggle","props":{"State":"Off"}}}
+            ]}
+           ]},
+           {"id":"5529:72146","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72147","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+           ]}
+          ]}
+         ]}
+        ]},
+        {"id":"5529:49321","t":"FRAME","n":"Background","b":[0,376,795,380],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:49322","t":"FRAME","n":"Frame 200","b":[0,0,795,24],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:49323","t":"FRAME","n":"content","b":[0,0,795,24],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72395","t":"FRAME","n":"Frame 952","b":[0,0,795,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"5529:49324","t":"TEXT","n":"Connected wallets","b":[0,0,666,24],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Connected wallets","st":"Lg/Sub-headline 2 300"}},
+            {"id":"5529:72412","t":"TEXT","n":"Goto wallet app","b":[676,3,93,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"Goto wallet app","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+            {"id":"5529:72396","t":"INSTANCE","n":"icons/action","b":[779,4,16,16],"clip":true,"ci":{"k":"cad2bab314a34c3570dca5fc8d24f366b8453550","n":"Size=16px, Type=Link out","set":"icons/action","props":{"Size":"16px","Type":"Link out"}},"c":[
+             {"id":"I5529:72396;1457:1871","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1.5,13,13],"f":["Primary/Sky Blue 300"]}
+            ]}
+           ]},
+           {"id":"5529:49325","t":"FRAME","n":"content","b":[0,32,394,16],"vis":false,"l":{"m":"V","g":27,"sy":"HUG"},"c":[
+            {"id":"5529:49326","t":"TEXT","n":"Show or hide your balance from public view.","b":[0,0,394,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Show or hide your balance from public view.","st":"Lg/Paragraph 3 300"}},
+            {"id":"5529:49327","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]}
+         ]},
+         {"id":"5529:72286","t":"FRAME","n":"Frame 345","b":[0,48,795,56],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:72300","t":"FRAME","n":"Frame 464","b":[0,0,795,56],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72301","t":"FRAME","n":"card","b":[0,0,651,56],"l":{"m":"V","g":"s-6","p":["s-5","s-4","s-5","s-4"],"ai":"MAX","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true,"c":[
+            {"id":"5529:72302","t":"FRAME","n":"signals","b":[16,20,619,16],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+             {"id":"5529:72303","t":"FRAME","n":"Frame 277","b":[0,0,619,16],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:72304","t":"FRAME","n":"Sell","b":[0,0,619,16],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"5529:72305","t":"FRAME","n":"swap","b":[0,0,619,16],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+                {"id":"5529:72306","t":"FRAME","n":"Frame 667","b":[0,0,188,16],"l":{"m":"H","g":"s-1","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+                 {"id":"5529:72307","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"op":0.44,"clip":true,"ci":{"k":"5b6bc478c0bc16e5dfa2ab450837c3db5bbb78da","n":"Size=16px, Type=Search","set":"icons/action","props":{"Size":"16px","Type":"Search"}},"c":[
+                  {"id":"I5529:72307;1083:406","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Core/White"]}
+                 ]},
+                 {"id":"5529:72308","t":"TEXT","n":"Search wallet accounts...","b":[20,0,168,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Search wallet accounts...","st":"Lg/Label 1 300","ta":"CENTER"}},
+                 {"id":"5529:72309","t":"INSTANCE","n":"icons/action","b":[81,1,16,16],"vis":false,"clip":true,"ci":{"k":"f651b7925b3242611cfd7d9d04aecc831358d97f","n":"Size=16px, Type=Check-enclosed","set":"icons/action","props":{"Size":"16px","Type":"Check-enclosed"}},"c":[
+                  {"id":"I5529:72309;778:177","t":"GROUP","n":"Group","b":[0,0,16,16],"c":[
+                   {"id":"I5529:72309;778:178","t":"VECTOR","n":"frame","b":[0,0,16,16],"f":["Primary/Sky Blue 300"]},
+                   {"id":"I5529:72309;778:179","t":"VECTOR","n":"icon","b":[4.5,5.5,7,5.5],"s":["Primary/Green Coal 300"],"sw":0.89,"sa":"CENTER"}
+                  ]}
+                 ]}
+                ]}
+               ]}
+              ]}
+             ]}
+            ]}
+           ]},
+           {"id":"5529:72330","t":"INSTANCE","n":"CTA/button","b":[659,6,136,44],"l":{"m":"H","g":"s-0,5","p":["s-2,5","s-6","s-2,5","s-6"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Sky Blue 300"],"sw":1.5,"sa":"INSIDE","ci":{"k":"b8f513085ae13cfe8a0e3b030d314e4239bea7b5","n":"Size=Large, Type=Secondary","set":"CTA/button","props":{"Has label":false,"Has left icon":true,"Has right icon":false,"Size":"Large","Text":"Add wallet","Type":"Secondary"}},"c":[
+            {"id":"I5529:72330;786:567","t":"INSTANCE","n":"icons/action","b":[24,10,24,24],"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+             {"id":"I5529:72330;786:567;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[5,5,14,14],"f":["Core/White"]}
+            ]},
+            {"id":"I5529:72330;786:568","t":"TEXT","n":"Button","b":[50,13,62,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Add wallet","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+            {"id":"I5529:72330;801:743","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 200"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+            {"id":"I5529:72330;786:569","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"vis":false,"clip":true,"ci":{"k":"9bf6f7fbb8d674513e65a25ff0b83e12d2db0c83","n":"Size=16px, Type=Forward","set":"icons/action","props":{"Size":"16px","Type":"Forward"}}}
+           ]}
+          ]}
+         ]},
+         {"id":"5529:72206","t":"FRAME","n":"Frame 950","b":[0,128,795,252],"l":{"m":"V","g":"s-3","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:72155","t":"FRAME","n":"input/primary-inputs","b":[0,0,795,76],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72156","t":"FRAME","n":"label","b":[0,0,795,18],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72157","t":"TEXT","n":"Username","b":[0,0,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Username","st":"Lg/Paragraph 2 300"}}
+           ]},
+           {"id":"5529:72158","t":"FRAME","n":"field","b":[0,0,795,76],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["App/Green 300"],"sw":2,"sa":"INSIDE","c":[
+            {"id":"5529:72159","t":"FRAME","n":"Frame 172","b":[20,20,755,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+             {"id":"5529:72182","t":"INSTANCE","n":"images/circle","b":[0,2,32,32],"ci":{"k":"f1d76a26e4517625636f2a72b8940aa12177c085","n":"Size=Small","set":"images/circle","props":{"Size":"Small"}},"c":[
+              {"id":"I5529:72182;1084:995","t":"ELLIPSE","n":"circle","b":[0,0,32,32],"f":["#FFFFFF",{"img":"99482e1b05a274a6cc3c8a3292a2a9a78b9e9a3e","scale":"FILL"}],"s":["App/Ash 300"],"sw":1,"sa":"CENTER"}
+             ]},
+             {"id":"5529:72160","t":"FRAME","n":"Frame 401","b":[48,0,574,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:72161","t":"FRAME","n":"Frame 330","b":[0,0,574,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"5529:72162","t":"TEXT","n":"Timeless wallet","b":[0,0,92,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Timeless wallet","st":"Lg/Paragraph 2 300"}},
+               {"id":"5529:72163","t":"TEXT","n":"0x47CF...B292","b":[0,20,574,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"0x47CF...B292","st":"Lg/Numbers 5 300"}}
+              ]}
+             ]},
+             {"id":"5529:72177","t":"INSTANCE","n":"labels/tag","b":[638,9,85,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["#56C7F3@0.24"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Primary wallet","Type":"Fill"}},"c":[
+              {"id":"I5529:72177;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+              {"id":"I5529:72177;786:171","t":"TEXT","n":"Label","b":[8,2,69,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"Primary wallet","st":"Lg/Label 2 300"}},
+              {"id":"I5529:72177;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+               {"id":"I5529:72177;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+              ]}
+             ]},
+             {"id":"5529:72171","t":"INSTANCE","n":"icons/action","b":[739,10,16,16],"clip":true,"ci":{"k":"cad2bab314a34c3570dca5fc8d24f366b8453550","n":"Size=16px, Type=Link out","set":"icons/action","props":{"Size":"16px","Type":"Link out"}},"c":[
+              {"id":"I5529:72171;1457:1871","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1.5,13,13],"f":["Primary/Sky Blue 300"]}
+             ]},
+             {"id":"11301:128577","t":"FRAME","n":"chain","b":[22,0,12,12],"l":{"m":"H","g":6,"p":[1.2,1.2,1.2,1.2],"ai":"CENTER","sx":"HUG","sy":"HUG","abs":true},"r":5999.4,"f":["Primary/Green Coal 300"],"c":[
+              {"id":"11301:128578","t":"RECTANGLE","n":"Base","b":[1,1,9.5,9.5],"f":[{"img":"97213ae6954d949e8519595cc338e3e81dccd2df","scale":"FILL"}]}
+             ]}
+            ]}
+           ]},
+           {"id":"5529:72165","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72166","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+           ]}
+          ]},
+          {"id":"5529:72185","t":"FRAME","n":"input/primary-inputs","b":[0,88,795,76],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72186","t":"FRAME","n":"label","b":[0,0,795,18],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72187","t":"TEXT","n":"Username","b":[0,0,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Username","st":"Lg/Paragraph 2 300"}}
+           ]},
+           {"id":"5529:72188","t":"FRAME","n":"field","b":[0,0,795,76],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+            {"id":"5529:72189","t":"FRAME","n":"Frame 172","b":[20,20,755,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+             {"id":"5529:72190","t":"INSTANCE","n":"images/circle","b":[0,2,32,32],"ci":{"k":"f1d76a26e4517625636f2a72b8940aa12177c085","n":"Size=Small","set":"images/circle","props":{"Size":"Small"}},"c":[
+              {"id":"I5529:72190;1084:995","t":"ELLIPSE","n":"circle","b":[0,0,32,32],"f":["#ECEC61",{"img":"99482e1b05a274a6cc3c8a3292a2a9a78b9e9a3e","scale":"FILL"}]}
+             ]},
+             {"id":"11301:128580","t":"FRAME","n":"chain","b":[22,0,12,12],"l":{"m":"H","g":6,"p":[1.2,1.2,1.2,1.2],"ai":"CENTER","sx":"HUG","sy":"HUG","abs":true},"r":5999.4,"f":["Primary/Green Coal 300"],"c":[
+              {"id":"11301:128581","t":"RECTANGLE","n":"Base","b":[1,1,9.5,9.5],"f":[{"img":"5b890dd2c609da38b4d592b58d4c2cdc94776f81","scale":"FILL"}]}
+             ]},
+             {"id":"5529:72191","t":"FRAME","n":"Frame 401","b":[48,0,675,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:72192","t":"FRAME","n":"Frame 330","b":[0,0,675,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"5529:72193","t":"TEXT","n":"BSC Returns","b":[0,0,77,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"BSC Returns","st":"Lg/Paragraph 2 300"}},
+               {"id":"5529:72194","t":"TEXT","n":"0x47CF...B292","b":[0,20,675,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"0x47CF...B292","st":"Lg/Numbers 5 300"}}
+              ]}
+             ]},
+             {"id":"5529:72196","t":"INSTANCE","n":"icons/action","b":[739,10,16,16],"clip":true,"ci":{"k":"cad2bab314a34c3570dca5fc8d24f366b8453550","n":"Size=16px, Type=Link out","set":"icons/action","props":{"Size":"16px","Type":"Link out"}},"c":[
+              {"id":"I5529:72196;1457:1871","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1.5,13,13],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]},
+           {"id":"5529:72197","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72198","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+           ]}
+          ]},
+          {"id":"5529:72339","t":"FRAME","n":"input/primary-inputs","b":[0,176,795,76],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72340","t":"FRAME","n":"label","b":[0,0,795,18],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72341","t":"TEXT","n":"Username","b":[0,0,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Username","st":"Lg/Paragraph 2 300"}}
+           ]},
+           {"id":"5529:72342","t":"FRAME","n":"field","b":[0,0,795,76],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+            {"id":"5529:72343","t":"FRAME","n":"Frame 172","b":[20,20,755,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+             {"id":"5529:72344","t":"INSTANCE","n":"images/circle","b":[0,2,32,32],"ci":{"k":"f1d76a26e4517625636f2a72b8940aa12177c085","n":"Size=Small","set":"images/circle","props":{"Size":"Small"}},"c":[
+              {"id":"I5529:72344;1084:995","t":"ELLIPSE","n":"circle","b":[0,0,32,32],"f":["#FFFFFF",{"img":"99482e1b05a274a6cc3c8a3292a2a9a78b9e9a3e","scale":"FILL"}]}
+             ]},
+             {"id":"11301:128583","t":"FRAME","n":"chain","b":[22,0,12,12],"l":{"m":"H","g":6,"p":[1.2,1.2,1.2,1.2],"ai":"CENTER","sx":"HUG","sy":"HUG","abs":true},"r":5999.4,"f":["Primary/Green Coal 300"],"c":[
+              {"id":"11301:128584","t":"RECTANGLE","n":"Base","b":[1,1,9.5,9.5],"f":[{"img":"5b890dd2c609da38b4d592b58d4c2cdc94776f81","scale":"FILL"}]}
+             ]},
+             {"id":"5529:72345","t":"FRAME","n":"Frame 401","b":[48,0,675,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"5529:72346","t":"FRAME","n":"Frame 330","b":[0,0,675,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"5529:72356","t":"FRAME","n":"Frame 951","b":[0,0,152,18],"l":{"m":"H","g":10,"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+                {"id":"5529:72347","t":"TEXT","n":"WanChain XD","b":[0,0,82,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"WanChain XD","st":"Lg/Paragraph 2 300"}},
+                {"id":"5529:72357","t":"INSTANCE","n":"labels/tag","b":[92,0,60,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 200"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Imported","Type":"Fill"}},"c":[
+                 {"id":"I5529:72357;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+                 {"id":"I5529:72357;786:171","t":"TEXT","n":"Label","b":[8,2,44,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Imported","st":"Lg/Label 2 300"}},
+                 {"id":"I5529:72357;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+                  {"id":"I5529:72357;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+                 ]}
+                ]}
+               ]},
+               {"id":"5529:72348","t":"TEXT","n":"0x47CF...B292","b":[0,20,675,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"0x47CF...B292","st":"Lg/Numbers 5 300"}}
+              ]}
+             ]},
+             {"id":"5529:72349","t":"INSTANCE","n":"icons/action","b":[739,10,16,16],"clip":true,"ci":{"k":"cad2bab314a34c3570dca5fc8d24f366b8453550","n":"Size=16px, Type=Link out","set":"icons/action","props":{"Size":"16px","Type":"Link out"}},"c":[
+              {"id":"I5529:72349;1457:1871","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1.5,13,13],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]},
+           {"id":"5529:72350","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+            {"id":"5529:72351","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+           ]}
+          ]}
+         ]}
+        ]},
+        {"id":"5529:72421","t":"FRAME","n":"Background","b":[0,796,795,384],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:72512","t":"FRAME","n":"Frame 951","b":[0,0,795,48],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:72513","t":"FRAME","n":"content","b":[0,0,795,48],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:72514","t":"TEXT","n":"Password","b":[0,0,795,24],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Password","st":"Lg/Sub-headline 2 300"}},
+           {"id":"5529:72515","t":"FRAME","n":"content","b":[0,32,795,16],"l":{"m":"V","g":27,"sx":"FILL","sy":"HUG"},"c":[
+            {"id":"5529:72516","t":"TEXT","n":"Forgot your password?","b":[0,0,795,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"Forgot your password?","st":"Lg/Paragraph 3 300"}},
+            {"id":"5529:72517","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+           ]}
+          ]}
+         ]},
+         {"id":"5529:72528","t":"INSTANCE","n":"input/primary-inputs","b":[0,72,795,88],"l":{"m":"V","g":8,"sx":"FILL"},"ci":{"k":"5fbf668557434600688c644b97f8b291e45a1b9d","n":"Mode=Dark, Size=Large, State=Normal","set":"input/primary-inputs","props":{"Label":"Current password","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Enter current password","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Large","State":"Normal"}},"c":[
+          {"id":"I5529:72528;976:355","t":"FRAME","n":"label","b":[0,0,795,18],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"I5529:72528;976:356","t":"TEXT","n":"Email address","b":[0,0,108,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Current password","st":"Lg/Paragraph 2 300"}}
+          ]},
+          {"id":"I5529:72528;976:357","t":"FRAME","n":"field","b":[0,26,795,62],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+           {"id":"I5529:72528;976:358","t":"FRAME","n":"content","b":[20,20,755,22],"l":{"m":"H","g":8,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"I5529:72528;976:359","t":"TEXT","n":"example@skai.com","b":[0,0,159,22],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Enter current password","st":"Lg/Paragraph 1 300"}},
+            {"id":"I5529:72528;976:360","t":"FRAME","n":"action","b":[739,3,16,16],"l":{"m":"H","g":8,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"I5529:72528;976:361","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"c4518cf92131bd8dbf5941c38cc7a60098ef7084","n":"Size=16px, Type=Invisible alternate","set":"icons/action","props":{"Size":"16px","Type":"Invisible alternate"}},"c":[
+              {"id":"I5529:72528;976:361;1705:1389","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15.5,14.5],"f":["Core/White"]}
+             ]},
+             {"id":"I5529:72528;976:362","t":"TEXT","n":"ENTER","b":[24,0,47,22],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Lg/Paragraph 1 300"}}
+            ]}
+           ]}
+          ]},
+          {"id":"I5529:72528;976:435","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+           {"id":"I5529:72528;976:436","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,36],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+          ]}
+         ]},
+         {"id":"5529:72553","t":"INSTANCE","n":"input/primary-inputs","b":[0,184,795,88],"l":{"m":"V","g":8,"sx":"FILL"},"ci":{"k":"5fbf668557434600688c644b97f8b291e45a1b9d","n":"Mode=Dark, Size=Large, State=Normal","set":"input/primary-inputs","props":{"Label":"New password","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Enter new password","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Large","State":"Normal"}},"c":[
+          {"id":"I5529:72553;976:355","t":"FRAME","n":"label","b":[0,0,795,18],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"I5529:72553;976:356","t":"TEXT","n":"Email address","b":[0,0,88,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"New password","st":"Lg/Paragraph 2 300"}}
+          ]},
+          {"id":"I5529:72553;976:357","t":"FRAME","n":"field","b":[0,26,795,62],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+           {"id":"I5529:72553;976:358","t":"FRAME","n":"content","b":[20,20,755,22],"l":{"m":"H","g":8,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"I5529:72553;976:359","t":"TEXT","n":"example@skai.com","b":[0,0,138,22],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Enter new password","st":"Lg/Paragraph 1 300"}},
+            {"id":"I5529:72553;976:360","t":"FRAME","n":"action","b":[739,3,16,16],"l":{"m":"H","g":8,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"I5529:72553;976:361","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"c4518cf92131bd8dbf5941c38cc7a60098ef7084","n":"Size=16px, Type=Invisible alternate","set":"icons/action","props":{"Size":"16px","Type":"Invisible alternate"}},"c":[
+              {"id":"I5529:72553;976:361;1705:1389","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15.5,14.5],"f":["Core/White"]}
+             ]},
+             {"id":"I5529:72553;976:362","t":"TEXT","n":"ENTER","b":[24,0,47,22],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Lg/Paragraph 1 300"}}
+            ]}
+           ]}
+          ]},
+          {"id":"I5529:72553;976:435","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+           {"id":"I5529:72553;976:436","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,36],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+          ]}
+         ]},
+         {"id":"5529:72544","t":"INSTANCE","n":"input/primary-inputs","b":[0,296,795,88],"l":{"m":"V","g":8,"sx":"FILL"},"ci":{"k":"5fbf668557434600688c644b97f8b291e45a1b9d","n":"Mode=Dark, Size=Large, State=Normal","set":"input/primary-inputs","props":{"Label":"Confirm password","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Confirm password","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Large","State":"Normal"}},"c":[
+          {"id":"I5529:72544;976:355","t":"FRAME","n":"label","b":[0,0,795,18],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"I5529:72544;976:356","t":"TEXT","n":"Email address","b":[0,0,110,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Confirm password","st":"Lg/Paragraph 2 300"}}
+          ]},
+          {"id":"I5529:72544;976:357","t":"FRAME","n":"field","b":[0,26,795,62],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+           {"id":"I5529:72544;976:358","t":"FRAME","n":"content","b":[20,20,755,22],"l":{"m":"H","g":8,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"I5529:72544;976:359","t":"TEXT","n":"example@skai.com","b":[0,0,126,22],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Confirm password","st":"Lg/Paragraph 1 300"}},
+            {"id":"I5529:72544;976:360","t":"FRAME","n":"action","b":[739,3,16,16],"l":{"m":"H","g":8,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"I5529:72544;976:361","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"c4518cf92131bd8dbf5941c38cc7a60098ef7084","n":"Size=16px, Type=Invisible alternate","set":"icons/action","props":{"Size":"16px","Type":"Invisible alternate"}},"c":[
+              {"id":"I5529:72544;976:361;1705:1389","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15.5,14.5],"f":["Core/White"]}
+             ]},
+             {"id":"I5529:72544;976:362","t":"TEXT","n":"ENTER","b":[24,0,47,22],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Lg/Paragraph 1 300"}}
+            ]}
+           ]}
+          ]},
+          {"id":"I5529:72544;976:435","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+           {"id":"I5529:72544;976:436","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,360,36],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+          ]}
+         ]}
+        ]},
+        {"id":"5529:60697","t":"FRAME","n":"Frame 687","b":[0,1220,795,186],"l":{"m":"V","g":"s-10","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5529:60698","t":"FRAME","n":"Background","b":[0,0,795,186],"l":{"m":"V","g":"s-6","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5529:60699","t":"FRAME","n":"Frame 200","b":[0,0,795,100],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5529:60700","t":"FRAME","n":"content","b":[0,0,795,100],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+            {"id":"5529:60701","t":"TEXT","n":"Delete account","b":[0,0,795,24],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Delete account","st":"Lg/Sub-headline 2 300"}},
+            {"id":"5529:60702","t":"FRAME","n":"content","b":[0,32,394,16],"vis":false,"l":{"m":"V","g":27,"sy":"HUG"},"c":[
+             {"id":"5529:60703","t":"TEXT","n":"Show or hide your balance from public view.","b":[0,0,394,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Show or hide your balance from public view.","st":"Lg/Paragraph 3 300"}},
+             {"id":"5529:60704","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+            ]},
+            {"id":"11302:129523","t":"FRAME","n":"card","b":[0,32,795,68],"l":{"m":"H","g":"s-4","p":["s-3","s-5","s-3","s-4"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["#FB3324@0.16"],"clip":true,"c":[
+             {"id":"11302:129524","t":"FRAME","n":"Frame 177","b":[16,12,759,44],"l":{"m":"V","g":"s-1","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+              {"id":"11302:129525","t":"FRAME","n":"Frame 290","b":[0,0,88,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+               {"id":"11302:129526","t":"INSTANCE","n":"icons/warnings","b":[0,3,16,16],"clip":true,"ci":{"k":"5a42fe81a41cf7683755b48ff68d69035ba9668a","n":"Size=16px, Type=Warning","set":"icons/warnings","props":{"Size":"16px","Type":"Warning"}},"c":[
+                {"id":"I11302:129526;1339:2558","t":"BOOLEAN_OPERATION","n":"icon","b":[0,0,16,15],"f":["App/Red 300"]}
+               ]},
+               {"id":"11302:129527","t":"TEXT","n":"Warning:","b":[22,0,66,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Warning:","st":"Lg/Paragraph 1 600"}}
+              ]},
+              {"id":"11302:129528","t":"FRAME","n":"Frame 190","b":[0,26,759,18],"l":{"m":"H","g":"s-1","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+               {"id":"11302:129529","t":"TEXT","n":"Permanently delete your account. This action cannot be undone at a later date.","b":[0,0,759,18],"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Permanently delete your account. This action cannot be undone at a later date.","st":"Lg/Paragraph 2 300"}}
+              ]}
+             ]}
+            ]}
+           ]}
+          ]},
+          {"id":"5529:72093","t":"INSTANCE","n":"CTA/button","b":[0,124,211,62],"l":{"m":"H","g":"s-2,5","p":["s-5","s-10","s-5","s-10"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["#FB3324@0.14"],"ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Delete account","Type":"Primary"}},"c":[
+           {"id":"I5529:72093;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+           {"id":"I5529:72093;780:133","t":"TEXT","n":"Button","b":[40,20,105,22],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Delete account","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+           {"id":"I5529:72093;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+           {"id":"I5529:72093;786:561","t":"INSTANCE","n":"icons/action","b":[155,23,16,16],"clip":true,"ci":{"k":"0d165edbe47ad984c69dbba8448795ad5fa7e6c2","n":"Size=16px, Type=Delete","set":"icons/action","props":{"Size":"16px","Type":"Delete"}},"c":[
+            {"id":"I5529:72093;786:561;1470:586","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1,13,14.5],"f":["App/Red 300"]}
+           ]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"5529:49331","t":"FRAME","n":"Frame 642","b":[32,1625,1260,82],"l":{"m":"V","g":32,"sy":"HUG"},"c":[
+    {"id":"5529:49332","t":"INSTANCE","n":"logos/skai-short","b":[0,0,77,32],"l":{"m":"V","g":5,"sx":"HUG","sy":"HUG"},"ci":{"k":"0aaccc64881718eeacf689281441e6e27b7fbf36","n":"Mode=White, Size=Large","set":"logos/skai-short","props":{"Mode":"White","Size":"Large"}}},
+    {"id":"5529:49333","t":"FRAME","n":"Frame 417","b":[0,64,1260,18],"l":{"m":"H","g":928,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"5529:49334","t":"FRAME","n":"nav","b":[0,0,225,18],"l":{"m":"H","g":32,"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"5529:49335","t":"TEXT","n":"Home","b":[0,0,37,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Home","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"5529:49336","t":"TEXT","n":"Help","b":[69,0,28,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Help","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"5529:49337","t":"TEXT","n":"Terms","b":[129,0,38,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Terms","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"5529:49338","t":"TEXT","n":"Privacy","b":[199,0,43,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Privacy","st":"Lg/Paragraph 2 300","ta":"CENTER"}}
+     ]},
+     {"id":"5529:49339","t":"FRAME","n":"nav","b":[1153,0,107,16],"l":{"m":"H","g":32,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+      {"id":"5529:49340","t":"FRAME","n":"icon16/discord","b":[-5,0,16,16],"clip":true,"c":[
+       {"id":"5529:49341","t":"VECTOR","n":"Vector","b":[1,2.5,14,10.5],"f":["Core/White"]}
+      ]},
+      {"id":"5529:49342","t":"FRAME","n":"icon16/instagram","b":[43,0,16,16],"clip":true,"c":[
+       {"id":"5529:49343","t":"VECTOR","n":"Vector","b":[1.5,1.5,13.5,13.5],"f":["Core/White"]}
+      ]},
+      {"id":"5529:49344","t":"FRAME","n":"icon16/twitter","b":[91,0,16,16],"clip":true,"c":[
+       {"id":"5529:49345","t":"GROUP","n":"Group","b":[0,0,16,16],"c":[
+        {"id":"5529:49346","t":"GROUP","n":"Clip path group","b":[0,0,16,16],"c":[
+         {"id":"5529:49347","t":"GROUP","n":"SVGG1Ot4cAD","b":[0,0,16,16],"c":[
+          {"id":"5529:49348","t":"VECTOR","n":"Vector","b":[0,0,16,16],"f":["#000000"]}
+         ]},
+         {"id":"5529:49349","t":"GROUP","n":"Group","b":[1,1.5,14,12.5],"c":[
+          {"id":"5529:49350","t":"VECTOR","n":"Vector","b":[0,0,14,12.5],"f":["Core/White"]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]}
+   ]}
+  ]}
+}

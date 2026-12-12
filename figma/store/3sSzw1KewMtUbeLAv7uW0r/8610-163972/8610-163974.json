@@ -1,0 +1,264 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "8610:163974",
+ "page": "✅ Predict",
+ "name": "main",
+ "hash": "13b38b574a19e5be",
+ "syncedAt": "2026-12-12T20:53:39.421Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:8610:163972",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"8610:163974","t":"FRAME","n":"main","b":[58,92,1382,2734],"c":[
+   {"ref":"8610:163975","h":"98cf19fe5c3d15cb"},
+   {"id":"8610:164129","t":"FRAME","n":"Frame 418","b":[860,32,432,490],"l":{"m":"V","g":"s-4","sy":"HUG"},"c":[
+    {"id":"8610:164130","t":"FRAME","n":"Frame 400","b":[0,0,432,210],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"8610:164131","t":"FRAME","n":"content","b":[0,0,432,24],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"8610:164132","t":"FRAME","n":"Frame 230","b":[0,0,432,24],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"8610:164133","t":"FRAME","n":"Frame 238","b":[0,0,135,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"8610:164134","t":"TEXT","n":"Breaking news","b":[0,0,111,24],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Breaking news","st":"Lg/Sub-headline 2 300"}},
+        {"id":"8610:164135","t":"FRAME","n":"Tag","b":[119,3,25,18],"vis":false,"l":{"m":"H","g":10,"p":["s-0,5","s-1,5","s-0,5","s-1,5"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","f":["Primary/Sky Blue 300"],"clip":true,"c":[
+         {"id":"8610:164136","t":"TEXT","n":"40","b":[6,2,13,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Green Coal 300"],"tx":{"c":"40","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"8610:164137","t":"INSTANCE","n":"icons/action","b":[119,4,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+         {"id":"I8610:164137;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+        ]}
+       ]},
+       {"id":"8610:164138","t":"FRAME","n":"tags","b":[353,3,79,18],"vis":false,"l":{"m":"H","g":6,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"8610:164139","t":"INSTANCE","n":"labels/tag","b":[0,0,97,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","s":["Primary/Sky Blue 300"],"sw":1,"sa":"INSIDE","ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Platform Favorite","Type":"Fill"}},"c":[
+         {"id":"I8610:164139;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}},"c":[
+          {"id":"I8610:164139;786:204;786:188","t":"ELLIPSE","n":"dot","b":[3,3,4,4],"f":["App/Green 300"]}
+         ]},
+         {"id":"I8610:164139;786:171","t":"TEXT","n":"Label","b":[22,2,27,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Platform Favorite","st":"Lg/Label 2 300"}},
+         {"id":"I8610:164139;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+          {"id":"I8610:164139;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+         ]}
+        ]},
+        {"id":"8610:164140","t":"INSTANCE","n":"labels/tag","b":[0,0,79,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","s":["Accents/Coral 300"],"sw":1,"sa":"INSIDE","ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":false,"Size":"Large","Text":"Streaming","Type":"Fill"}},"c":[
+         {"id":"I8610:164140;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}},"c":[
+          {"id":"I8610:164140;786:204;786:188","t":"ELLIPSE","n":"dot","b":[3,3,4,4],"f":["Accents/Coral 300"]}
+         ]},
+         {"id":"I8610:164140;786:171","t":"TEXT","n":"Label","b":[22,2,27,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Streaming","st":"Lg/Label 2 300"}},
+         {"id":"I8610:164140;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+          {"id":"I8610:164140;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]},
+     {"id":"8610:164141","t":"FRAME","n":"new groups","b":[0,40,432,170],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"8610:164142","t":"FRAME","n":"content","b":[0,0,432,54],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+       {"id":"8610:164143","t":"FRAME","n":"Frame 239","b":[12,6,408,42],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164144","t":"TEXT","n":"1","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"1","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164145","t":"FRAME","n":"Frame 235","b":[23,0,385,42],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164146","t":"FRAME","n":"description","b":[0,0,300,32],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164147","t":"TEXT","n":"Will Crude Oil (CL) hit (HIGH) $100 by March 20?","b":[0,0,300,32],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will Crude Oil (CL) hit (HIGH) $100 by March 20?","st":"Lg/Label 1 300"}},
+          {"id":"8610:164148","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164149","t":"FRAME","n":"Frame 401","b":[308,0,77,42],"l":{"m":"V","g":"s-0","ai":"MAX","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"8610:164150","t":"TEXT","n":"99%","b":[0,0,77,26],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"99%","st":"Lg/Numbers 3 300","ta":"RIGHT"}},
+          {"id":"8610:164151","t":"TEXT","n":"-1%","b":[0,26,77,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-1%","st":"Lg/Numbers 5 300","ta":"RIGHT"}}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164152","t":"FRAME","n":"content","b":[0,58,432,54],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","c":[
+       {"id":"8610:164153","t":"FRAME","n":"Frame 239","b":[12,6,408,42],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164154","t":"TEXT","n":"2","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"2","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164155","t":"FRAME","n":"Frame 235","b":[23,0,385,42],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164156","t":"FRAME","n":"description","b":[0,0,300,32],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164157","t":"TEXT","n":"Will Israel launch a major ground offensive in Lebanon by March 31?","b":[0,0,300,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will Israel launch a major ground offensive in Lebanon by March 31?","st":"Lg/Label 1 300"}},
+          {"id":"8610:164158","t":"TEXT","n":"Large holders are accumulating AVAX. Sentiment: NEUTRAL. Mixed signals (53% confidence)","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Large holders are accumulating AVAX. Sentiment: NEUTRAL. Mixed signals (53% confidence)","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164159","t":"FRAME","n":"Frame 401","b":[308,0,77,42],"l":{"m":"V","g":"s-0","ai":"MAX","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"8610:164160","t":"TEXT","n":"27%","b":[0,0,77,26],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"27%","st":"Lg/Numbers 3 300","ta":"RIGHT"}},
+          {"id":"8610:164161","t":"TEXT","n":"+2%","b":[0,26,77,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+2%","st":"Lg/Numbers 5 300","ta":"RIGHT"}}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164162","t":"FRAME","n":"content","b":[0,116,432,54],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","c":[
+       {"id":"8610:164163","t":"FRAME","n":"Frame 239","b":[12,6,408,42],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164164","t":"TEXT","n":"3","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"3","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164165","t":"FRAME","n":"Frame 235","b":[23,0,385,42],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164166","t":"FRAME","n":"description","b":[0,0,300,16],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164167","t":"TEXT","n":"Will the U.S. invade Cuba in 2026?","b":[0,0,300,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will the U.S. invade Cuba in 2026?","st":"Lg/Label 1 300"}},
+          {"id":"8610:164168","t":"TEXT","n":"Large holders are accumulating AVAX. Sentiment: NEUTRAL. Mixed signals (53% confidence)","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Large holders are accumulating AVAX. Sentiment: NEUTRAL. Mixed signals (53% confidence)","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164169","t":"FRAME","n":"Frame 401","b":[308,0,77,42],"l":{"m":"V","g":"s-0","ai":"MAX","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"8610:164170","t":"TEXT","n":"56%","b":[0,0,77,26],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"56%","st":"Lg/Numbers 3 300","ta":"RIGHT"}},
+          {"id":"8610:164171","t":"TEXT","n":"+5%","b":[0,26,77,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+5%","st":"Lg/Numbers 5 300","ta":"RIGHT"}}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]},
+    {"id":"8610:164172","t":"FRAME","n":"Frame 401","b":[0,226,432,206],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"8610:164173","t":"FRAME","n":"content","b":[0,0,432,24],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"8610:164174","t":"FRAME","n":"Frame 230","b":[0,0,432,24],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"8610:164175","t":"FRAME","n":"Frame 238","b":[0,0,128,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"8610:164176","t":"INSTANCE","n":"icons/action","b":[0,4,16,16],"clip":true,"ci":{"k":"1cc9913e362cd79a3f9974835e55d73691a7db2b","n":"Size=16px, Type=Hot","set":"icons/action","props":{"Size":"16px","Type":"Hot"}},"c":[
+         {"id":"I8610:164176;778:163","t":"VECTOR","n":"icon","b":[2.5,1,11,14],"f":["Accents/Coral 300"]}
+        ]},
+        {"id":"8610:164177","t":"TEXT","n":"Hot topics","b":[24,0,80,24],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Hot topics","st":"Lg/Sub-headline 2 300"}},
+        {"id":"8610:164178","t":"FRAME","n":"Tag","b":[119,3,25,18],"vis":false,"l":{"m":"H","g":10,"p":["s-0,5","s-1,5","s-0,5","s-1,5"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","f":["Primary/Sky Blue 300"],"clip":true,"c":[
+         {"id":"8610:164179","t":"TEXT","n":"40","b":[6,2,13,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Green Coal 300"],"tx":{"c":"40","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"8610:164180","t":"INSTANCE","n":"icons/action","b":[112,4,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+         {"id":"I8610:164180;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+        ]}
+       ]},
+       {"id":"8610:164181","t":"FRAME","n":"tags","b":[353,3,79,18],"vis":false,"l":{"m":"H","g":6,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"8610:164182","t":"INSTANCE","n":"labels/tag","b":[0,0,97,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","s":["Primary/Sky Blue 300"],"sw":1,"sa":"INSIDE","ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Platform Favorite","Type":"Fill"}},"c":[
+         {"id":"I8610:164182;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}},"c":[
+          {"id":"I8610:164182;786:204;786:188","t":"ELLIPSE","n":"dot","b":[3,3,4,4],"f":["App/Green 300"]}
+         ]},
+         {"id":"I8610:164182;786:171","t":"TEXT","n":"Label","b":[22,2,27,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Platform Favorite","st":"Lg/Label 2 300"}},
+         {"id":"I8610:164182;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+          {"id":"I8610:164182;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+         ]}
+        ]},
+        {"id":"8610:164183","t":"INSTANCE","n":"labels/tag","b":[0,0,79,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","s":["Accents/Coral 300"],"sw":1,"sa":"INSIDE","ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":false,"Size":"Large","Text":"Streaming","Type":"Fill"}},"c":[
+         {"id":"I8610:164183;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}},"c":[
+          {"id":"I8610:164183;786:204;786:188","t":"ELLIPSE","n":"dot","b":[3,3,4,4],"f":["Accents/Coral 300"]}
+         ]},
+         {"id":"I8610:164183;786:171","t":"TEXT","n":"Label","b":[22,2,27,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Streaming","st":"Lg/Label 2 300"}},
+         {"id":"I8610:164183;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+          {"id":"I8610:164183;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]},
+     {"id":"8610:164184","t":"FRAME","n":"new groups","b":[0,40,432,166],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"8610:164185","t":"FRAME","n":"content","b":[0,0,432,30],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+       {"id":"8610:164186","t":"FRAME","n":"Frame 239","b":[12,6,408,18],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164187","t":"TEXT","n":"1","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"1","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164188","t":"FRAME","n":"Frame 235","b":[23,0,385,18],"l":{"m":"H","g":8,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164189","t":"FRAME","n":"description","b":[0,0,250,18],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164190","t":"TEXT","n":"Fedchair","b":[0,0,300,18],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"Fedchair","st":"Lg/Paragraph 2 300"}},
+          {"id":"8610:164191","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164192","t":"FRAME","n":"Frame 401","b":[292,0,93,18],"l":{"m":"H","g":"s-1","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"8610:164193","t":"TEXT","n":"$88M today","b":[0,0,73,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"$88M today","st":"Lg/Numbers 4 300"}},
+          {"id":"8610:164194","t":"INSTANCE","n":"icons/action","b":[77,1,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+           {"id":"I8610:164194;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164195","t":"FRAME","n":"content","b":[0,34,432,30],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+       {"id":"8610:164196","t":"FRAME","n":"Frame 239","b":[12,6,408,18],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164197","t":"TEXT","n":"2","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"2","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164198","t":"FRAME","n":"Frame 235","b":[23,0,385,18],"l":{"m":"H","g":8,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164199","t":"FRAME","n":"description","b":[0,0,250,18],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164200","t":"TEXT","n":"Save","b":[0,0,300,18],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"Save","st":"Lg/Paragraph 2 300"}},
+          {"id":"8610:164201","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164202","t":"FRAME","n":"Frame 401","b":[284,0,101,18],"l":{"m":"H","g":"s-1","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"8610:164203","t":"TEXT","n":"$83.3K today","b":[0,0,81,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"$83.3K today","st":"Lg/Numbers 4 300"}},
+          {"id":"8610:164204","t":"INSTANCE","n":"icons/action","b":[85,1,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+           {"id":"I8610:164204;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["App/Ash 300"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164205","t":"FRAME","n":"content","b":[0,68,432,30],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+       {"id":"8610:164206","t":"FRAME","n":"Frame 239","b":[12,6,408,18],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164207","t":"TEXT","n":"3","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"3","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164208","t":"FRAME","n":"Frame 235","b":[23,0,385,18],"l":{"m":"H","g":8,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164209","t":"FRAME","n":"description","b":[0,0,250,18],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164210","t":"TEXT","n":"Illinois","b":[0,0,300,18],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"Illinois","st":"Lg/Paragraph 2 300"}},
+          {"id":"8610:164211","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164212","t":"FRAME","n":"Frame 401","b":[300,0,85,18],"l":{"m":"H","g":"s-1","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"8610:164213","t":"TEXT","n":"$7M today","b":[0,0,65,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"$7M today","st":"Lg/Numbers 4 300"}},
+          {"id":"8610:164214","t":"INSTANCE","n":"icons/action","b":[69,1,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+           {"id":"I8610:164214;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["App/Ash 300"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164215","t":"FRAME","n":"content","b":[0,102,432,30],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+       {"id":"8610:164216","t":"FRAME","n":"Frame 239","b":[12,6,408,18],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164217","t":"TEXT","n":"4","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"4","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164218","t":"FRAME","n":"Frame 235","b":[23,0,385,18],"l":{"m":"H","g":8,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164219","t":"FRAME","n":"description","b":[0,0,250,18],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164220","t":"TEXT","n":"FOMC","b":[0,0,300,18],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"FOMC","st":"Lg/Paragraph 2 300"}},
+          {"id":"8610:164221","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164222","t":"FRAME","n":"Frame 401","b":[292,0,93,18],"l":{"m":"H","g":"s-1","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"8610:164223","t":"TEXT","n":"$4.2K today","b":[0,0,73,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"$4.2K today","st":"Lg/Numbers 4 300"}},
+          {"id":"8610:164224","t":"INSTANCE","n":"icons/action","b":[77,1,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+           {"id":"I8610:164224;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["App/Ash 300"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]},
+      {"id":"8610:164225","t":"FRAME","n":"content","b":[0,136,432,30],"l":{"m":"V","g":"s-3,5","p":["s-1,5","s-3","s-1,5","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+       {"id":"8610:164226","t":"FRAME","n":"Frame 239","b":[12,6,408,18],"l":{"m":"H","g":14,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"8610:164227","t":"TEXT","n":"5","b":[0,0,9,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"5","st":"Lg/Numbers 4 300","ta":"RIGHT"}},
+        {"id":"8610:164228","t":"FRAME","n":"Frame 235","b":[23,0,385,18],"l":{"m":"H","g":8,"jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"8610:164229","t":"FRAME","n":"description","b":[0,0,250,18],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+          {"id":"8610:164230","t":"TEXT","n":"Iran","b":[0,0,300,18],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"Iran","st":"Lg/Paragraph 2 300"}},
+          {"id":"8610:164231","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"8610:164232","t":"FRAME","n":"Frame 401","b":[292,0,93,18],"l":{"m":"H","g":"s-1","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"8610:164233","t":"TEXT","n":"$18M today","b":[0,0,73,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"$18M today","st":"Lg/Numbers 4 300"}},
+          {"id":"8610:164234","t":"INSTANCE","n":"icons/action","b":[77,1,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+           {"id":"I8610:164234;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["App/Ash 300"]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]},
+    {"id":"8610:164235","t":"INSTANCE","n":"CTA/button","b":[0,448,432,42],"l":{"m":"H","g":"s-2","p":["s-3","s-10","s-3","s-10"],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Sky Blue 300"],"sw":1.5,"sa":"INSIDE","ci":{"k":"b8f513085ae13cfe8a0e3b030d314e4239bea7b5","n":"Size=Large, Type=Secondary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Explore all","Type":"Secondary"}},"c":[
+     {"id":"I8610:164235;786:567","t":"INSTANCE","n":"icons/wallet","b":[40,20,24,24],"vis":false,"ci":{"k":"7c7ae07bb199fbe38a6e4b3f253f11a7a4b0209b","n":"Size=24px, Type=Chart","set":"icons/wallet","props":{"Size":"24px","Type":"Chart"}},"c":[
+      {"id":"I8610:164235;786:567;1556:789","t":"BOOLEAN_OPERATION","n":"icon","b":[6,3,12,18],"f":["Core/White"]}
+     ]},
+     {"id":"I8610:164235;786:568","t":"TEXT","n":"Button","b":[174,12,60,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Explore all","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+     {"id":"I8610:164235;801:743","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 200"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+     {"id":"I8610:164235;786:569","t":"INSTANCE","n":"icons/action","b":[242,13,16,16],"clip":true,"ci":{"k":"cad2bab314a34c3570dca5fc8d24f366b8453550","n":"Size=16px, Type=Link out","set":"icons/action","props":{"Size":"16px","Type":"Link out"}},"c":[
+      {"id":"I8610:164235;786:569;1457:1871","t":"BOOLEAN_OPERATION","n":"icon","b":[1.5,1.5,13,13],"f":["Core/White"]}
+     ]}
+    ]}
+   ]},
+   {"ref":"8610:164236","h":"4de69cfd2485e4a6"},
+   {"id":"8610:164925","t":"FRAME","n":"Frame 417","b":[90,2686,1202,18],"l":{"m":"H","g":928,"jc":"SPACE_BETWEEN","sy":"HUG"},"c":[
+    {"id":"8610:164926","t":"FRAME","n":"nav","b":[0,0,225,18],"l":{"m":"H","g":32,"ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"8610:164927","t":"TEXT","n":"Home","b":[0,0,37,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Home","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+     {"id":"8610:164928","t":"TEXT","n":"Help","b":[69,0,28,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Help","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+     {"id":"8610:164929","t":"TEXT","n":"Terms","b":[129,0,38,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Terms","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+     {"id":"8610:164930","t":"TEXT","n":"Privacy","b":[199,0,43,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Privacy","st":"Lg/Paragraph 2 300","ta":"CENTER"}}
+    ]},
+    {"id":"8610:164931","t":"FRAME","n":"nav","b":[1095,0,107,16],"l":{"m":"H","g":32,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"8610:164932","t":"FRAME","n":"icon16/discord","b":[-5,0,16,16],"clip":true,"c":[
+      {"id":"8610:164933","t":"VECTOR","n":"Vector","b":[1,2.5,14,10.5],"f":["Core/White"]}
+     ]},
+     {"id":"8610:164934","t":"FRAME","n":"icon16/instagram","b":[43,0,16,16],"clip":true,"c":[
+      {"id":"8610:164935","t":"VECTOR","n":"Vector","b":[1.5,1.5,13.5,13.5],"f":["Core/White"]}
+     ]},
+     {"id":"8610:164936","t":"FRAME","n":"icon16/twitter","b":[91,0,16,16],"clip":true,"c":[
+      {"id":"8610:164937","t":"GROUP","n":"Group","b":[0,0,16,16],"c":[
+       {"id":"8610:164938","t":"GROUP","n":"Clip path group","b":[0,0,16,16],"c":[
+        {"id":"8610:164939","t":"GROUP","n":"SVGG1Ot4cAD","b":[0,0,16,16],"c":[
+         {"id":"8610:164940","t":"VECTOR","n":"Vector","b":[0,0,16,16],"f":["#000000"]}
+        ]},
+        {"id":"8610:164941","t":"GROUP","n":"Group","b":[1,1.5,14,12.5],"c":[
+         {"id":"8610:164942","t":"VECTOR","n":"Vector","b":[0,0,14,12.5],"f":["Core/White"]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]}
+   ]}
+  ]}
+}

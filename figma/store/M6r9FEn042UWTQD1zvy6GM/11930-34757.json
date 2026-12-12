@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "fileKey": "M6r9FEn042UWTQD1zvy6GM",
+ "node": "11930:34757",
+ "page": "✅ Vegas fortune - Skai originals",
+ "name": "Load screen - mobile",
+ "hash": "2b119c6aeebf3bc0",
+ "syncedAt": "2026-12-12T21:15:52.465Z",
+ "src": "rest",
+ "lastModified": "2026-11-26T02:28:38Z",
+ "tree":
+  {"id":"11930:34757","t":"FRAME","n":"Load screen - mobile","b":[0,0,375,500],"f":["#080707"],"s":["#FFFFFF@0.1"],"sw":0.36,"sa":"INSIDE","clip":true,"c":[
+   {"id":"11930:34758","t":"FRAME","n":"Vegas background","b":[-59,-1,492.5,501],"clip":true},
+   {"id":"11930:34759","t":"FRAME","n":"Overlay","b":[0,0,375,500],"f":["#001615@0.44"],"fx":[{"t":"BACKGROUND_BLUR","r":2.45}],"clip":true,"c":[
+    {"id":"11930:34760","t":"RECTANGLE","n":"Vegas fortune characters 1","b":[-151,100,597,400],"f":[{"img":"b1fcb53ccc647ebf933acef7e2f5681709f8db61","scale":"FILL","op":0.6}]},
+    {"id":"11930:34761","t":"RECTANGLE","n":"Vegas fortune logo 1","b":[87.5,206.5,200,87],"f":[{"img":"e24a0de110d6dca7f9d531c6529e717d11018958","scale":"FILL"}],"fx":[{"t":"DROP_SHADOW","c":"#15090B@0.44","o":[0,2.67],"r":8},{"t":"DROP_SHADOW","c":"#15090B","o":[0,12],"r":4}]},
+    {"id":"11930:34762","t":"TEXT","n":"Skai Gaming Presents","b":[109.5,134,157,28],"f":["#E4CFAF"],"fx":[{"t":"DROP_SHADOW","c":"#15090B","o":[0,2],"r":3}],"tx":{"c":"Skai Gaming Presents","ff":"Kanit","fw":500,"fs":16,"lh":28,"ls":0,"ta":"CENTER"}},
+    {"id":"11930:34763","t":"RECTANGLE","n":"Loading guns 1","b":[117,297,141.5,91],"f":[{"img":"ca1c47a7dea6e455ea8591081825e74b18de6919","scale":"FILL"}],"fx":[{"t":"DROP_SHADOW","c":"#15090B@0.44","o":[0,4.9],"r":6.54},{"t":"DROP_SHADOW","c":"#15090B","o":[0,3.27],"r":3.27}]},
+    {"id":"11930:34764","t":"VECTOR","n":"loading bar back","b":[134.5,366,109,10],"f":["#26160D"],"fx":[{"t":"INNER_SHADOW","c":"#000000@0.44","o":[0,3.28],"r":3.28}]},
+    {"id":"11930:34765","t":"BOOLEAN_OPERATION","n":"loading bar back - active area","b":[135,366,41,8],"f":["#960A00"],"fx":[{"t":"DROP_SHADOW","c":"#411B10@0.44","o":[0,3.28],"r":0},{"t":"INNER_SHADOW","c":"#C44319","o":[0,4.92],"r":0}]},
+    {"id":"11930:34768","t":"TEXT","n":"Loading...","b":[158.5,343,60,16],"f":["#DECCC9"],"fx":[{"t":"DROP_SHADOW","c":"#15090B","o":[0,0.82],"r":1.64}],"tx":{"c":"Loading...","ff":"Kanit","fw":500,"fs":14,"lh":16,"ls":0,"ta":"CENTER"}}
+   ]}
+  ]}
+}

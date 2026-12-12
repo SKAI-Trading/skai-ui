@@ -1,0 +1,538 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "12137:442678",
+ "page": "✅ Governance and Utilities",
+ "name": "Frame 357",
+ "hash": "3f1ca7124e47297b",
+ "syncedAt": "2026-12-12T21:03:36.919Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:11998:329996",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"12137:442678","t":"FRAME","n":"Frame 357","b":[12,36,720,608],"l":{"m":"V","g":"s-2","sx":"HUG","sy":"HUG"},"c":[
+   {"id":"12137:442679","t":"FRAME","n":"content","b":[0,0,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442680","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442681","t":"INSTANCE","n":"labels/tag","b":[0,0,34,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Buy","Type":"Fill"}},"c":[
+      {"id":"I12137:442681;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442681;786:162","t":"TEXT","n":"Label","b":[8,2,18,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442681;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442681;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442682","t":"TEXT","n":"$987,654,321","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$987,654,321","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442683","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442684","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442685","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442685;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"97213ae6954d949e8519595cc338e3e81dccd2df","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442686","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442686;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442687","t":"TEXT","n":"SKAIUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"SKAIUSDC","seg":[{"c":"SKAI","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442688","t":"TEXT","n":"5,774,375","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"5,774,375","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442689","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442690","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442690;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442691","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442692","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442693","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442694","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442695","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442696","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442696;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442697","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442698","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442699","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,35,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442700","t":"RECTANGLE","n":"Rectangle 34624568","b":[37,0,63,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442701","t":"TEXT","n":"63 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"63 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442702","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442702;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442703","t":"VECTOR","n":"line","b":[0,44,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442704","t":"FRAME","n":"content","b":[0,52,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442705","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442706","t":"INSTANCE","n":"labels/tag","b":[0,0,32,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Sell","Type":"Fill"}},"c":[
+      {"id":"I12137:442706;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442706;786:162","t":"TEXT","n":"Label","b":[8,2,16,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442706;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442706;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442707","t":"TEXT","n":"$789,012,345","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$789,012,345","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442708","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442709","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442710","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442710;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"abc6d31a1b53f5442e415481ec1e732770717722","scale":"FILL"},{"img":"f50ce17d816fdb935d72258580c10d62be44b628","scale":"CROP"}]}
+      ]},
+      {"id":"12137:442711","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442711;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442712","t":"TEXT","n":"BTCUSDT","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"BTCUSDT","seg":[{"c":"BTC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDT","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442713","t":"TEXT","n":"4,568","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"4,568","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442714","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442715","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442715;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442716","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442717","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442718","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442719","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442720","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442721","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442721;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442722","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442723","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442724","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,71,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442725","t":"RECTANGLE","n":"Rectangle 34624568","b":[73,0,27,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442726","t":"TEXT","n":"20 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"20 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442727","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442727;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442728","t":"VECTOR","n":"line","b":[0,96,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442729","t":"FRAME","n":"content","b":[0,104,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442730","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442731","t":"INSTANCE","n":"labels/tag","b":[0,0,34,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Buy","Type":"Fill"}},"c":[
+      {"id":"I12137:442731;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442731;786:162","t":"TEXT","n":"Label","b":[8,2,18,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442731;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442731;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442732","t":"TEXT","n":"$456,789,012","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$456,789,012","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442733","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442734","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442735","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442735;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"041ace1558a4686a338c91196f2127ff3a1b0033","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442736","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442736;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442737","t":"TEXT","n":"PEPEUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"PEPEUSDC","seg":[{"c":"PEPE","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442738","t":"TEXT","n":"3,457","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"3,457","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442739","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442740","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442740;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442741","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442742","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442743","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442744","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442745","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442746","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442746;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442747","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442748","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442749","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,47,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442750","t":"RECTANGLE","n":"Rectangle 34624568","b":[49,0,51,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442751","t":"TEXT","n":"57 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"57 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442752","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442752;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442753","t":"VECTOR","n":"line","b":[0,148,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442754","t":"FRAME","n":"content","b":[0,156,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442755","t":"FRAME","n":"Frame 638","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442756","t":"INSTANCE","n":"labels/tag","b":[0,0,32,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Sell","Type":"Fill"}},"c":[
+      {"id":"I12137:442756;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442756;786:162","t":"TEXT","n":"Label","b":[8,2,16,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442756;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442756;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442757","t":"TEXT","n":"$2,223,334,445","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$2,223,334,445","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442758","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442759","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442760","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442760;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"1c91079b7f856d1150e9e64c38be7d2876d8834c","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442761","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442761;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442762","t":"TEXT","n":"ZECUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"ZECUSDC","seg":[{"c":"ZEC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442763","t":"TEXT","n":"23,456","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"23,456","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442764","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442765","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442765;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442766","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442767","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442768","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442769","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442770","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442771","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442771;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442772","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442773","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442774","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,31,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442775","t":"RECTANGLE","n":"Rectangle 34624568","b":[33,0,67,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442776","t":"TEXT","n":"65 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"65 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442777","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442777;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442778","t":"VECTOR","n":"line","b":[0,200,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"ref":"12137:442779","h":"1be2a8b45f63efdd"},
+   {"id":"12137:442803","t":"VECTOR","n":"line","b":[0,252,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442804","t":"FRAME","n":"content","b":[0,260,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442805","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442806","t":"INSTANCE","n":"labels/tag","b":[0,0,34,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Buy","Type":"Fill"}},"c":[
+      {"id":"I12137:442806;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442806;786:162","t":"TEXT","n":"Label","b":[8,2,18,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442806;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442806;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442807","t":"TEXT","n":"$3,334,445,556","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$3,334,445,556","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442808","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442809","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442810","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442810;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"6f3a45978ee9f4a7311b28be3fea117d31e4cce4","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442811","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442811;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442812","t":"TEXT","n":"DAIUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"DAIUSDC","seg":[{"c":"DAI","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442813","t":"TEXT","n":"67,890","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"67,890","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442814","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442815","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442815;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442816","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442817","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442818","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442819","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442820","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442821","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442821;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442822","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442823","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442824","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,13,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442825","t":"RECTANGLE","n":"Rectangle 34624568","b":[15,0,85,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442826","t":"TEXT","n":"17 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"17 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442827","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442827;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442828","t":"VECTOR","n":"line","b":[0,304,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442829","t":"FRAME","n":"content","b":[0,312,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442830","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442831","t":"INSTANCE","n":"labels/tag","b":[0,0,34,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Buy","Type":"Fill"}},"c":[
+      {"id":"I12137:442831;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442831;786:162","t":"TEXT","n":"Label","b":[8,2,18,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442831;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442831;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442832","t":"TEXT","n":"$4,445,556,667","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$4,445,556,667","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442833","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442834","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442835","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442835;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"041ace1558a4686a338c91196f2127ff3a1b0033","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442836","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442836;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442837","t":"TEXT","n":"PEPEUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"PEPEUSDC","seg":[{"c":"PEPE","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442838","t":"TEXT","n":"123,456","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"123,456","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442839","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442840","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442840;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442841","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442842","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442843","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442844","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442845","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442846","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442846;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442847","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442848","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442849","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,23,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442850","t":"RECTANGLE","n":"Rectangle 34624568","b":[25,0,75,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442851","t":"TEXT","n":"71 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"71 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442852","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442852;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442853","t":"VECTOR","n":"line","b":[0,356,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442854","t":"FRAME","n":"content","b":[0,364,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442855","t":"FRAME","n":"Frame 638","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442856","t":"INSTANCE","n":"labels/tag","b":[0,0,32,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Sell","Type":"Fill"}},"c":[
+      {"id":"I12137:442856;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442856;786:162","t":"TEXT","n":"Label","b":[8,2,16,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442856;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442856;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442857","t":"TEXT","n":"$5,556,667,778","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$5,556,667,778","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442858","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442859","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442860","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442860;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"1c91079b7f856d1150e9e64c38be7d2876d8834c","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442861","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442861;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442862","t":"TEXT","n":"ZECUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"ZECUSDC","seg":[{"c":"ZEC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442863","t":"TEXT","n":"456,789","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"456,789","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442864","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442865","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442865;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442866","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442867","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442868","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442869","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442870","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442871","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442871;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442872","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442873","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442874","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,71,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442875","t":"RECTANGLE","n":"Rectangle 34624568","b":[73,0,27,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442876","t":"TEXT","n":"22 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"22 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442877","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442877;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442878","t":"VECTOR","n":"line","b":[0,408,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442879","t":"FRAME","n":"content","b":[0,416,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442880","t":"FRAME","n":"Frame 638","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442881","t":"INSTANCE","n":"labels/tag","b":[0,0,32,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Sell","Type":"Fill"}},"c":[
+      {"id":"I12137:442881;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442881;786:162","t":"TEXT","n":"Label","b":[8,2,16,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442881;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442881;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442882","t":"TEXT","n":"$6,667,778,889","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$6,667,778,889","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442883","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442884","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442885","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442885;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"abc6d31a1b53f5442e415481ec1e732770717722","scale":"FILL"},{"img":"526b6f3835cb20ae323bb774a68afa73cb0a36b8","scale":"CROP"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442886","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442886;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442887","t":"TEXT","n":"SOLUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"SOLUSDC","seg":[{"c":"SOL","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442888","t":"TEXT","n":"987,654","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"987,654","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442889","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442890","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442890;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442891","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442892","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442893","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442894","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442895","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442896","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442896;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442897","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442898","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442899","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,38,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442900","t":"RECTANGLE","n":"Rectangle 34624568","b":[40,0,60,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442901","t":"TEXT","n":"1 hour left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"1 hour left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442902","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442902;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442903","t":"VECTOR","n":"line","b":[0,460,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442904","t":"FRAME","n":"content","b":[0,468,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442905","t":"FRAME","n":"Frame 316","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442906","t":"INSTANCE","n":"labels/tag","b":[0,0,34,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Buy","Type":"Fill"}},"c":[
+      {"id":"I12137:442906;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442906;786:162","t":"TEXT","n":"Label","b":[8,2,18,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442906;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442906;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442907","t":"TEXT","n":"$7,778,889,990","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$7,778,889,990","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442908","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442909","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442910","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442910;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"6f3a45978ee9f4a7311b28be3fea117d31e4cce4","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442911","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442911;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442912","t":"TEXT","n":"DAIUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"DAIUSDC","seg":[{"c":"DAI","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442913","t":"TEXT","n":"1,234,567","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"1,234,567","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442914","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442915","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442915;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442916","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442917","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442918","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442919","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442920","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442921","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442921;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442922","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442923","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442924","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,9,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442925","t":"RECTANGLE","n":"Rectangle 34624568","b":[11,0,89,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442926","t":"TEXT","n":"9 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"9 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442927","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442927;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442928","t":"VECTOR","n":"line","b":[0,512,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"id":"12137:442929","t":"FRAME","n":"content","b":[0,520,720,36],"l":{"m":"H","p":["s-1,5","s-0","s-1,5","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"12137:442930","t":"FRAME","n":"Frame 638","b":[0,9,90,18],"l":{"m":"V","g":10,"sy":"HUG"},"c":[
+     {"id":"12137:442931","t":"INSTANCE","n":"labels/tag","b":[0,0,32,18],"l":{"m":"H","g":"s-0,5","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"b1e554836e87790e0e60b075f050a9523834e7a7","n":"Size=Small, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Small","Text":"Sell","Type":"Fill"}},"c":[
+      {"id":"I12137:442931;786:264","t":"INSTANCE","n":"icons/action","b":[4,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+      {"id":"I12137:442931;786:162","t":"TEXT","n":"Label","b":[8,2,16,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Sm/Label 2 300"}},
+      {"id":"I12137:442931;786:265","t":"FRAME","n":"icons/action","b":[42,4,10,10],"vis":false,"clip":true,"c":[
+       {"id":"I12137:442931;786:266","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442932","t":"TEXT","n":"$8,889,990,001","b":[90,11,130,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"$8,889,990,001","st":"Sm/Numbers 4 300"}},
+    {"id":"12137:442933","t":"FRAME","n":"Frame 634","b":[220,6,140,24],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442934","t":"FRAME","n":"Frame 985","b":[0,0,44,24],"l":{"m":"H","g":-4,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442935","t":"INSTANCE","n":"images/circle","b":[0,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442935;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"1c91079b7f856d1150e9e64c38be7d2876d8834c","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]},
+      {"id":"12137:442936","t":"INSTANCE","n":"images/circle","b":[20,0,24,24],"ci":{"k":"c412677fc077b2c5d9a74fa30af2b499a876ff64","n":"Size=Large","set":"images/circle","props":{"Size":"Large"}},"c":[
+       {"id":"I12137:442936;1084:991","t":"ELLIPSE","n":"circle","b":[0,0,24,24],"f":[{"img":"2654d0ea7067f6da4d09a20d5d807a46ea193b8e","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+      ]}
+     ]},
+     {"id":"12137:442937","t":"TEXT","n":"ZECUSDC","b":[52,5,120,14],"l":{"sy":"HUG"},"tx":{"c":"ZECUSDC","seg":[{"c":"ZEC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["Core/White"]},{"c":"USDC","ff":"Mulish","fw":400,"fs":12,"lh":14,"ls":-0.48,"f":["#95A09F"]}]}}
+    ]},
+    {"id":"12137:442938","t":"TEXT","n":"2,345,678","b":[360,11,80,14],"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"2,345,678","st":"Sm/Numbers 4 300","ta":"RIGHT"}},
+    {"id":"12137:442939","t":"FRAME","n":"list","b":[440,7,140,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+     {"id":"12137:442940","t":"INSTANCE","n":"icons/platform","b":[0,1,16,16],"vis":false,"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+      {"id":"I12137:442940;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Accents/Coral 300"]}
+     ]},
+     {"id":"12137:442941","t":"FRAME","n":"Frame 289","b":[27,0,86,22],"l":{"m":"H","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-lg","f":["#002E2C@0.8"],"c":[
+      {"id":"12137:442942","t":"FRAME","n":"Frame 351","b":[0,0,86,22],"l":{"m":"H","g":"s-2","p":["s-1","s-3","s-1","s-3"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","c":[
+       {"id":"12137:442943","t":"TEXT","n":"0xAd4...323","b":[12,4,62,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"0xAd4...323","st":"Sm/Numbers 4 300","ta":"CENTER"}}
+      ]}
+     ]}
+    ]},
+    {"id":"12137:442944","t":"FRAME","n":"Frame 637","b":[580,6,140,24],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sy":"HUG"},"c":[
+     {"id":"12137:442945","t":"FRAME","n":"action","b":[16,0,124,24],"l":{"m":"H","g":"s-2","ai":"CENTER","jc":"MAX","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"12137:442946","t":"INSTANCE","n":"icons/action","b":[0,3,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}},"c":[
+       {"id":"I12137:442946;1442:1846","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]},
+      {"id":"12137:442947","t":"FRAME","n":"Frame 640","b":[0,0,100,24],"l":{"m":"V","g":"s-1,5","ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"12137:442948","t":"FRAME","n":"Frame 506","b":[0,0,100,4],"l":{"m":"H","g":"s-0,5","sy":"HUG"},"c":[
+        {"id":"12137:442949","t":"RECTANGLE","n":"Rectangle 34624567","b":[0,0,71,4],"l":{"sx":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Sky Blue 300"]},
+        {"id":"12137:442950","t":"RECTANGLE","n":"Rectangle 34624568","b":[73,0,27,4],"r":"border-radius/rounded-sm","f":["Primary/Green Coal 100"]}
+       ]},
+       {"id":"12137:442951","t":"TEXT","n":"44 minutes left","b":[0,10,100,14],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"44 minutes left","st":"Sm/Label 2 300","ta":"CENTER"}}
+      ]},
+      {"id":"12137:442952","t":"INSTANCE","n":"icons/action","b":[108,4,16,16],"clip":true,"ci":{"k":"faf362a66d3b6bf7ce63908622de1bfd43d6410b","n":"Size=16px, Type=Tridot","set":"icons/action","props":{"Size":"16px","Type":"Tridot"}},"c":[
+       {"id":"I12137:442952;1452:1803","t":"BOOLEAN_OPERATION","n":"icon","b":[7,2,2,12],"f":["Core/White"]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"id":"12137:442953","t":"VECTOR","n":"line","b":[0,564,720,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+   {"ref":"12137:442954","h":"53b51c69a88f8388"}
+  ]}
+}

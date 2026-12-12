@@ -1,0 +1,390 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "10539:45273",
+ "page": "✅ Predict",
+ "name": "Frame 445",
+ "hash": "d85c815cdb5fc90a",
+ "syncedAt": "2026-12-12T20:54:52.324Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:10539:46305",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"10539:45273","t":"FRAME","n":"Frame 445","b":[0,144,343,912],"l":{"m":"V","g":"s-16","sx":"FILL","sy":"HUG"},"c":[
+   {"id":"10539:45274","t":"FRAME","n":"Frame 1140","b":[0,0,343,912],"l":{"m":"V","g":24,"sx":"FILL","sy":"HUG"},"c":[
+    {"id":"10539:45275","t":"FRAME","n":"nav","b":[0,0,343,18],"l":{"m":"H","g":"s-6","ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+     {"id":"10539:45276","t":"INSTANCE","n":"CTA/button","b":[0,0,14,22],"vis":false,"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-2xl","ci":{"k":"78379447d99f7c6479e44b91465956a8e9a4ee67","n":"Size=Massive, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Massive","Text":"AI","Type":"Link"}},"c":[
+      {"id":"I10539:45276;801:986","t":"TEXT","n":"Button","b":[0,0,14,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Sky Blue 300"],"tx":{"c":"AI","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+      {"id":"I10539:45276;801:1043","t":"INSTANCE","n":"icons/action","b":[58,15,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45276;801:1043;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Primary/Sky Blue 300"]}
+      ]}
+     ]},
+     {"id":"10539:45277","t":"FRAME","n":"Frame 404","b":[0,0,29,18],"l":{"m":"V","g":10,"p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded","f":["Primary/Green Coal 100"],"c":[
+      {"id":"10539:45278","t":"INSTANCE","n":"CTA/button","b":[8,2,13,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"All","Type":"Link"}},"c":[
+       {"id":"I10539:45278;801:996","t":"TEXT","n":"Button","b":[0,0,13,14],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"All","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+       {"id":"I10539:45278;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"5a225d26315c680e527f985bbf9fc5e35172bcc4","n":"Size=16px, Type=More","set":"icons/action","props":{"Size":"16px","Type":"More"}},"c":[
+        {"id":"I10539:45278;801:998;1448:586","t":"BOOLEAN_OPERATION","n":"icon","b":[3,3,10,10],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45279","t":"INSTANCE","n":"CTA/button","b":[53,2,38,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Politics","Type":"Link"}},"c":[
+      {"id":"I10539:45279;801:996","t":"TEXT","n":"Button","b":[0,0,38,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Politics","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45279;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45279;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45280","t":"INSTANCE","n":"CTA/button","b":[115,2,30,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"World","Type":"Link"}},"c":[
+      {"id":"I10539:45280;801:996","t":"TEXT","n":"Button","b":[0,0,30,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"World","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45280;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45280;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45281","t":"INSTANCE","n":"CTA/button","b":[169,2,35,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Sports","Type":"Link"}},"c":[
+      {"id":"I10539:45281;801:996","t":"TEXT","n":"Button","b":[0,0,35,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Sports","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45281;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45281;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45282","t":"INSTANCE","n":"CTA/button","b":[228,2,36,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Crypto","Type":"Link"}},"c":[
+      {"id":"I10539:45282;801:996","t":"TEXT","n":"Button","b":[0,0,36,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Crypto","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45282;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45282;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45283","t":"INSTANCE","n":"CTA/button","b":[288,2,41,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Finance","Type":"Link"}},"c":[
+      {"id":"I10539:45283;801:996","t":"TEXT","n":"Button","b":[0,0,41,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Finance","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45283;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45283;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45284","t":"INSTANCE","n":"CTA/button","b":[353,2,26,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Tech","Type":"Link"}},"c":[
+      {"id":"I10539:45284;801:996","t":"TEXT","n":"Button","b":[0,0,26,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Tech","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45284;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45284;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:45285","t":"INSTANCE","n":"CTA/button","b":[403,2,39,14],"l":{"m":"H","g":"s-0","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","ci":{"k":"1f6a808d4359f6951835b77724b8b8f6fd50dd66","n":"Size=Small, Type=Link","set":"CTA/button","props":{"Has label":true,"Has left icon":true,"Has right icon":false,"Size":"Small","Text":"Culture","Type":"Link"}},"c":[
+      {"id":"I10539:45285;801:996","t":"TEXT","n":"Button","b":[0,0,39,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Culture","st":"Sm/Paragraph 2 300","ta":"CENTER"}},
+      {"id":"I10539:45285;801:998","t":"INSTANCE","n":"icons/action","b":[54,8,16,16],"vis":false,"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+       {"id":"I10539:45285;801:998;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"10539:46299","t":"RECTANGLE","n":"Rectangle 158","b":[267,1,76,18],"l":{"abs":true},"f":[{"grad":"LINEAR","stops":[[0,"#001615"],[1,"#001615@0"]],"angle":0}]},
+     {"id":"10539:46300","t":"INSTANCE","n":"icons/action","b":[327,1,16,16],"l":{"abs":true},"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+      {"id":"I10539:46300;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["App/Ash 300"]}
+     ]}
+    ]},
+    {"id":"10539:45286","t":"FRAME","n":"new groups","b":[0,42,343,870],"l":{"m":"V","g":"s-1","sy":"HUG"},"c":[
+     {"id":"10539:45287","t":"VECTOR","n":"Vector 20","b":[0,0,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45288","t":"FRAME","n":"content","b":[0,4,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+      {"id":"10539:45289","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45290","t":"TEXT","n":"1","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"1","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45291","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#EE1C25",{"img":"e5c020791c89fece10f093de1d1f923ee87ef7b4","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45292","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45293","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45294","t":"TEXT","n":"Will China launch a token by March 31, 2026?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will China launch a token by March 31, 2026?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45295","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45296","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45297","t":"TEXT","n":"12%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"12%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45298","t":"TEXT","n":"-1%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-1%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45302","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45302;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45303","t":"VECTOR","n":"Vector 19","b":[0,58,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45304","t":"FRAME","n":"content","b":[0,62,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45305","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45306","t":"TEXT","n":"2","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"2","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45307","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"dd390761abab116868b271daab483afd015a5b7a","scale":"CROP"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45308","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45309","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45310","t":"TEXT","n":"Will Harvey Weinstein be sentenced to no prison time?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will Harvey Weinstein be sentenced to no prison time?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45311","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45312","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45313","t":"TEXT","n":"12%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"12%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45314","t":"TEXT","n":"-1%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-1%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45318","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45318;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45319","t":"VECTOR","n":"Vector 18","b":[0,116,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45320","t":"FRAME","n":"content","b":[0,120,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45321","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45322","t":"TEXT","n":"3","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"3","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45323","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#FFFFFF",{"img":"ec5cec8919a5187b63b555b95ecb8ade6b090ecf","scale":"CROP"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45324","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45325","t":"FRAME","n":"Frame 1141","b":[0,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45326","t":"FRAME","n":"description","b":[0,9,182,16],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"10539:45327","t":"TEXT","n":"Anduril IPO before 2027?","b":[0,0,182,16],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Anduril IPO before 2027?","st":"Sm/Paragraph 1 300"}},
+          {"id":"10539:45328","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,26,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"10539:45329","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"10539:45330","t":"TEXT","n":"12%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"12%","st":"Sm/Numbers 3 300"}},
+          {"id":"10539:45331","t":"TEXT","n":"-1%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-1%","st":"Sm/Numbers 4 300"}}
+         ]}
+        ]}
+       ]},
+       {"id":"10539:45335","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45335;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45336","t":"VECTOR","n":"Vector 17","b":[0,174,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45337","t":"FRAME","n":"content","b":[0,178,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45338","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45339","t":"TEXT","n":"4","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"4","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45340","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"f9109c896910429de8ed7cbed03f934a81c1ba36","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45341","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45342","t":"FRAME","n":"Frame 1142","b":[0,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45343","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"10539:45344","t":"TEXT","n":"Will AI-generated art dominate the market by 2025?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will AI-generated art dominate the market by 2025?","st":"Sm/Paragraph 1 300"}},
+          {"id":"10539:45345","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,26,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"10539:45346","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"10539:45347","t":"TEXT","n":"15%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"15%","st":"Sm/Numbers 3 300","ta":"RIGHT"}},
+          {"id":"10539:45348","t":"TEXT","n":"+2%","b":[4,20,25,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+2%","st":"Sm/Numbers 4 300","ta":"RIGHT"}}
+         ]}
+        ]}
+       ]},
+       {"id":"10539:45352","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45352;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45353","t":"VECTOR","n":"Vector 16","b":[0,232,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45354","t":"FRAME","n":"content","b":[0,236,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45355","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45356","t":"TEXT","n":"5","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"5","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45357","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"bed454316194a19f5c41bfa2949585f615ea7581","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45358","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45359","t":"FRAME","n":"Frame 1143","b":[0,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45360","t":"FRAME","n":"description","b":[0,1,179,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"10539:45361","t":"TEXT","n":"Is climate change legislation likely to pass in 2024?","b":[0,0,179,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Is climate change legislation likely to pass in 2024?","st":"Sm/Paragraph 1 300"}},
+          {"id":"10539:45362","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,26,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"10539:45363","t":"FRAME","n":"Frame 401","b":[195,0,32,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"10539:45364","t":"TEXT","n":"25%","b":[3,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"25%","st":"Sm/Numbers 3 300","ta":"RIGHT"}},
+          {"id":"10539:45365","t":"TEXT","n":"+12%","b":[0,20,32,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+12%","st":"Sm/Numbers 4 300","ta":"RIGHT"}}
+         ]}
+        ]}
+       ]},
+       {"id":"10539:45369","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45369;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45370","t":"VECTOR","n":"Vector 15","b":[0,290,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45371","t":"FRAME","n":"content","b":[0,294,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45372","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45373","t":"TEXT","n":"6","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"6","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45374","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"246ede8d96c3abf52e3c16e3014ff5261c7a9a81","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45375","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45376","t":"FRAME","n":"Frame 1144","b":[0,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45377","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"10539:45378","t":"TEXT","n":"Will electric vehicles outsell gas cars by 2030?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will electric vehicles outsell gas cars by 2030?","st":"Sm/Paragraph 1 300"}},
+          {"id":"10539:45379","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+         ]},
+         {"id":"10539:45380","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+          {"id":"10539:45381","t":"TEXT","n":"20%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"20%","st":"Sm/Numbers 3 300"}},
+          {"id":"10539:45382","t":"TEXT","n":"+3%","b":[4,20,25,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+3%","st":"Sm/Numbers 4 300"}}
+         ]}
+        ]}
+       ]},
+       {"id":"10539:45386","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45386;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45387","t":"VECTOR","n":"Vector 14","b":[0,348,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45388","t":"FRAME","n":"content","b":[0,352,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45389","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45390","t":"TEXT","n":"7","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"7","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45391","t":"FRAME","n":"Frame 415","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"ef44a828a4974ccfe51c785a42d0f026a2837b76","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45392","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45393","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45394","t":"TEXT","n":"Is remote work here to stay post-pandemic?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Is remote work here to stay post-pandemic?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45395","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45396","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45397","t":"TEXT","n":"30%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"30%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45398","t":"TEXT","n":"+8%","b":[4,20,25,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+8%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45402","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45402;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45403","t":"VECTOR","n":"Vector 13","b":[0,406,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45404","t":"FRAME","n":"content","b":[0,410,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45405","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45406","t":"TEXT","n":"8","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"8","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45407","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"7e551f7ea8ac27026479d7cdf2d6c9e938a8e60d","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45408","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45409","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45410","t":"TEXT","n":"Will virtual reality become mainstream in education by 2026?","b":[0,0,182,32],"l":{"sx":"FILL"},"f":["Core/White"],"tx":{"c":"Will virtual reality become mainstream in education by 2026?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45411","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45412","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45413","t":"TEXT","n":"30%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"30%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45414","t":"TEXT","n":"-2%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-2%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45418","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45418;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45419","t":"VECTOR","n":"Vector 12","b":[0,464,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45420","t":"FRAME","n":"content","b":[0,468,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45421","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45422","t":"TEXT","n":"9","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"9","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45423","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"bd7bdcc844bacd669251a6f11924aab71a898364","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45424","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45425","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45426","t":"TEXT","n":"Will virtual reality become mainstream in education by 2026?","b":[0,0,182,32],"l":{"sx":"FILL"},"f":["Core/White"],"tx":{"c":"Will virtual reality become mainstream in education by 2026?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45427","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45428","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45429","t":"TEXT","n":"18%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"18%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45430","t":"TEXT","n":"+4%","b":[4,20,25,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+4%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45434","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45434;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45435","t":"VECTOR","n":"Vector 11","b":[0,522,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45436","t":"FRAME","n":"content","b":[0,526,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45437","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45438","t":"TEXT","n":"10","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"10","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45439","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"3ce5b537e72b88ea86b22bdc77ba16e41185931c","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45440","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45441","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45442","t":"TEXT","n":"Can renewable energy sources meet global demand by 2035?","b":[0,0,182,32],"l":{"sx":"FILL"},"f":["Core/White"],"tx":{"c":"Can renewable energy sources meet global demand by 2035?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45443","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45444","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45445","t":"TEXT","n":"28%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"28%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45446","t":"TEXT","n":"+6%","b":[4,20,25,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+6%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45450","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45450;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45451","t":"VECTOR","n":"Vector 10","b":[0,580,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45452","t":"FRAME","n":"content","b":[0,584,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45453","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45454","t":"TEXT","n":"11","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"11","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45455","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"35550e595312a748fb83cfa0055c77a58580a4d6","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45456","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45457","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45458","t":"TEXT","n":"Will blockchain technology revolutionize banking by 2024?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will blockchain technology revolutionize banking by 2024?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45459","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45460","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45461","t":"TEXT","n":"19%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"19%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45462","t":"TEXT","n":"-1%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-1%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45466","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45466;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45467","t":"VECTOR","n":"Vector 9","b":[0,638,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45468","t":"FRAME","n":"content","b":[0,642,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45469","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45470","t":"TEXT","n":"12","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"12","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45471","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#2081E2",{"img":"11c8f2f0bb8af88a748bd971af511f2cabfdbf82","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45472","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45473","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45474","t":"TEXT","n":"Will OpenSea launch a token by December 31, 2026?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Will OpenSea launch a token by December 31, 2026?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45475","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45476","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45477","t":"TEXT","n":"35%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"35%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45478","t":"TEXT","n":"-5%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-5%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45482","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45482;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45483","t":"VECTOR","n":"Vector 8","b":[0,696,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45484","t":"FRAME","n":"content","b":[0,700,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45485","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45486","t":"TEXT","n":"13","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"13","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45487","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#FFC95B",{"img":"64d7acf27419177655b4e10b038245576503a94d","scale":"CROP"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45488","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45489","t":"FRAME","n":"description","b":[0,1,182,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45490","t":"TEXT","n":"Is the metaverse expected to grow in user base by 2026?","b":[0,0,182,32],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Is the metaverse expected to grow in user base by 2026?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45491","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45492","t":"FRAME","n":"Frame 401","b":[198,0,29,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45493","t":"TEXT","n":"27%","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"27%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45494","t":"TEXT","n":"-9%","b":[6,20,23,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"-9%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45498","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45498;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45499","t":"VECTOR","n":"Vector 7","b":[0,754,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45500","t":"FRAME","n":"content","b":[0,758,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45501","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45502","t":"TEXT","n":"14","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"14","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45503","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"0d4a2cb3fcc61dbe772830ba1ac3903e92bbd471","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45504","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45505","t":"FRAME","n":"description","b":[0,1,179,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45506","t":"TEXT","n":"Will mental health awareness increase in workplaces by 2025?","b":[0,0,179,32],"l":{"sx":"FILL"},"f":["Core/White"],"tx":{"c":"Will mental health awareness increase in workplaces by 2025?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45507","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45508","t":"FRAME","n":"Frame 401","b":[195,0,32,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45509","t":"TEXT","n":"40%","b":[3,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"40%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45510","t":"TEXT","n":"+11%","b":[0,20,32,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+11%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45514","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45514;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45515","t":"VECTOR","n":"Vector 6","b":[0,812,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"10539:45516","t":"FRAME","n":"content","b":[0,816,343,50],"l":{"m":"V","g":"s-3,5","p":["s-2","s-3","s-2","s-3"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","c":[
+      {"id":"10539:45517","t":"FRAME","n":"Frame 239","b":[12,8,319,34],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"10539:45518","t":"TEXT","n":"15","b":[0,10,20,14],"op":0.64,"l":{"sy":"HUG"},"f":["Core/White"],"tx":{"c":"15","st":"Sm/Numbers 4 300"}},
+       {"id":"10539:45519","t":"FRAME","n":"Frame 416","b":[28,1,32,32],"r":"border-radius/rounded","f":["#000000",{"img":"35550e595312a748fb83cfa0055c77a58580a4d6","scale":"FILL"}],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","clip":true},
+       {"id":"10539:45520","t":"FRAME","n":"Frame 235","b":[68,0,227,34],"l":{"m":"H","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"10539:45521","t":"FRAME","n":"description","b":[0,1,179,32],"l":{"m":"V","g":"s-1","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"10539:45522","t":"TEXT","n":"Will blockchain technology revolutionize banking by 2024?","b":[0,0,179,32],"l":{"sx":"FILL"},"f":["Core/White"],"tx":{"c":"Will blockchain technology revolutionize banking by 2024?","st":"Sm/Paragraph 1 300"}},
+         {"id":"10539:45523","t":"TEXT","n":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","b":[0,18,257,28],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Market sentiment for BTC is low. Score: 12%. Mixed signals (53% confidence) - Wait for clearer","st":"Lg/Label 2 300"}}
+        ]},
+        {"id":"10539:45524","t":"FRAME","n":"Frame 401","b":[195,0,32,34],"l":{"m":"V","g":4,"ai":"MAX","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"10539:45525","t":"TEXT","n":"40%","b":[3,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"40%","st":"Sm/Numbers 3 300"}},
+         {"id":"10539:45526","t":"TEXT","n":"+11%","b":[0,20,32,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"+11%","st":"Sm/Numbers 4 300"}}
+        ]}
+       ]},
+       {"id":"10539:45530","t":"INSTANCE","n":"icons/action","b":[303,9,16,16],"clip":true,"ci":{"k":"afc6ff08ef191b6f517ee4702db4b2acf716661f","n":"Size=16px, Type=Right Chevron","set":"icons/action","props":{"Size":"16px","Type":"Right Chevron"}},"c":[
+        {"id":"I10539:45530;1471:1169","t":"BOOLEAN_OPERATION","n":"icon","b":[4.5,1.5,7,12.5],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"10539:45531","t":"VECTOR","n":"Vector 5","b":[0,870,343,0],"l":{"sx":"FILL"},"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"}
+    ]}
+   ]}
+  ]}
+}

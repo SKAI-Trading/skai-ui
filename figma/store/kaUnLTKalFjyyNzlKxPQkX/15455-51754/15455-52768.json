@@ -1,0 +1,182 @@
+{
+ "v": 1,
+ "fileKey": "kaUnLTKalFjyyNzlKxPQkX",
+ "node": "15455:52768",
+ "page": "🚧 Collectables",
+ "name": "sidebar",
+ "hash": "f70c9111225752e3",
+ "syncedAt": "2026-12-12T21:17:07.808Z",
+ "partOf": "kaUnLTKalFjyyNzlKxPQkX:15455:51754",
+ "src": "rest",
+ "lastModified": "2026-12-12T14:38:10Z",
+ "tree":
+  {"id":"15455:52768","t":"FRAME","n":"sidebar","b":[0,56,58,844],"l":{"m":"H","g":10,"p":[12,11,12,11],"ai":"CENTER","sx":"HUG"},"s":["Primary/Green Coal 100"],"sw":[0,1,0,0],"sa":"CENTER","clip":true,"c":[
+   {"id":"15455:52769","t":"FRAME","n":"Frame 195","b":[11,12,36,820],"l":{"m":"V","g":194,"jc":"SPACE_BETWEEN","sy":"FILL"},"c":[
+    {"id":"15455:52770","t":"FRAME","n":"toolbar top","b":[0,0,36,388],"l":{"m":"V","g":"s-6","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"15455:52771","t":"FRAME","n":"top","b":[0,0,36,388],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+      {"id":"15455:52772","t":"INSTANCE","n":"CTA/button","b":[0,0,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded-lg","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52772;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52772;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52772;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52772;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"5f275ac13b23fb3df7271fe46eb1954e5e48ad31","n":"Size=16px, Type=Compose","set":"icons/action","props":{"Size":"16px","Type":"Compose"}},"c":[
+        {"id":"I15455:52772;786:561;1440:1830","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52773","t":"INSTANCE","n":"CTA/button","b":[0,44,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52773;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52773;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52773;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52773;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"a52430e3be2b0d8ae6961be74dec7b41b29a69d2","n":"Size=16px, Type=Perps","set":"icons/action","props":{"Size":"16px","Type":"Perps"}},"c":[
+        {"id":"I15455:52773;786:561;1788:2024","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52774","t":"INSTANCE","n":"CTA/button","b":[0,88,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded-lg","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52774;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52774;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52774;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52774;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"07949622a78f11b8f1a2b608b6bac40d53884379","n":"Size=16px, Type=Spot","set":"icons/action","props":{"Size":"16px","Type":"Spot"}},"c":[
+        {"id":"I15455:52774;786:561;1788:2028","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52775","t":"INSTANCE","n":"CTA/button","b":[0,132,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52775;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52775;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52775;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52775;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"26a954b1dbd2e9d0fd42d38da97c2e3e0d77a89a","n":"Size=16px, Type=Swaps","set":"icons/action","props":{"Size":"16px","Type":"Swaps"}},"c":[
+        {"id":"I15455:52775;786:561;1788:2033","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52776","t":"INSTANCE","n":"CTA/button","b":[0,176,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52776;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52776;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52776;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52776;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"c626e9e4103e1dff21b907a696cc78c408c5d56a","n":"Size=16px, Type=Trench","set":"icons/action","props":{"Size":"16px","Type":"Trench"}},"c":[
+        {"id":"I15455:52776;786:561;1788:2037","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52777","t":"INSTANCE","n":"CTA/button","b":[0,220,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52777;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52777;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52777;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52777;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"a1c4daa7cce4c702dff1f683fe067801f19e8501","n":"Size=16px, Type=Launch","set":"icons/action","props":{"Size":"16px","Type":"Launch"}},"c":[
+        {"id":"I15455:52777;786:561;1788:2041","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52778","t":"FRAME","n":"CTA/button","b":[0,264,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded-lg","f":["Primary/Green Coal 200"],"c":[
+       {"id":"15455:52779","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"15455:52780","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"15455:52781","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"15455:52782","t":"FRAME","n":"icons/action","b":[10,10,16,16],"clip":true,"c":[
+        {"id":"15455:52783","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Primary/Sky Blue 300"]}
+       ]}
+      ]},
+      {"id":"15455:52787","t":"INSTANCE","n":"CTA/button","b":[0,308,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER","sx":"FILL"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+       {"id":"I15455:52787;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"I15455:52787;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"I15455:52787;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"I15455:52787;786:561","t":"INSTANCE","n":"icons/action","b":[10,10,16,16],"clip":true,"ci":{"k":"81dffe4c9df8029492f7de9f5c5ba1e0c09fb984","n":"Size=16px, Type=Dashboard","set":"icons/action","props":{"Size":"16px","Type":"Dashboard"}},"c":[
+        {"id":"I15455:52787;786:561;1559:1565","t":"BOOLEAN_OPERATION","n":"icon","b":[2,2,12,12],"f":["Core/White"]}
+       ]}
+      ]},
+      {"id":"15455:52788","t":"FRAME","n":"CTA/button","b":[0,352,36,36],"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER"},"r":"border-radius/rounded","c":[
+       {"id":"15455:52789","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+       {"id":"15455:52790","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+       {"id":"15455:52791","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+       {"id":"15455:52792","t":"FRAME","n":"icons/action","b":[10,10,16,16],"clip":true,"c":[
+        {"id":"15455:52793","t":"BOOLEAN_OPERATION","n":"icon","b":[0.5,0.5,15,15],"f":["Core/White"]}
+       ]}
+      ]}
+     ]},
+     {"id":"15455:52796","t":"FRAME","n":"TV tools","b":[6,104,24,330],"vis":false,"l":{"m":"V","g":"s-2,5","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"15455:52797","t":"INSTANCE","n":"icons/graphical","b":[0,0,24,24],"clip":true,"ci":{"k":"fce81c2a15ae0a4a3c1fb1273858ef6eb927a309","n":"Size=24px, Type=Crosshair","set":"icons/graphical","props":{"Size":"24px","Type":"Crosshair"}},"c":[
+       {"id":"I15455:52797;1088:522","t":"VECTOR","n":"icon","b":[2.5,2.5,19.5,19.5],"f":["Primary/Sky Blue 300"]}
+      ]},
+      {"id":"15455:52798","t":"INSTANCE","n":"icons/graphical","b":[0,34,24,24],"clip":true,"ci":{"k":"91425f3ac34436d901a9be5a2740eea071544449","n":"Size=24px, Type=Trendline","set":"icons/graphical","props":{"Size":"24px","Type":"Trendline"}},"c":[
+       {"id":"I15455:52798;1088:523","t":"VECTOR","n":"icon","b":[2.5,2.5,19,19],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52799","t":"INSTANCE","n":"icons/graphical","b":[0,68,24,24],"clip":true,"ci":{"k":"723535f9959e43882a70c086326775b5f30dbb02","n":"Size=24px, Type=Fib Retracement","set":"icons/graphical","props":{"Size":"24px","Type":"Fib Retracement"}},"c":[
+       {"id":"I15455:52799;1088:524","t":"VECTOR","n":"icon","b":[1,3.5,22.5,18],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52800","t":"INSTANCE","n":"icons/graphical","b":[0,102,24,24],"clip":true,"ci":{"k":"ee022fb0bf52bbe6e65727ac182262789171372b","n":"Size=24px, Type=XABCD-pattern","set":"icons/graphical","props":{"Size":"24px","Type":"XABCD-pattern"}},"c":[
+       {"id":"I15455:52800;1088:525","t":"VECTOR","n":"icon","b":[2.5,2.5,19.5,19],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52801","t":"INSTANCE","n":"icons/graphical","b":[0,136,24,24],"clip":true,"ci":{"k":"42b48a34f0d2ec255a2e96afd58bb9a87aa45dce","n":"Size=24px, Type=Long position","set":"icons/graphical","props":{"Size":"24px","Type":"Long position"}},"c":[
+       {"id":"I15455:52801;1088:526","t":"VECTOR","n":"icon","b":[1.5,3.5,19.5,18],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52802","t":"INSTANCE","n":"icons/graphical","b":[0,170,24,24],"clip":true,"ci":{"k":"61b6a38d6ebf8a2a5ee544a0163a5ece481741ca","n":"Size=24px, Type=Brush","set":"icons/graphical","props":{"Size":"24px","Type":"Brush"}},"c":[
+       {"id":"I15455:52802;1088:527","t":"VECTOR","n":"icon","b":[1.5,5,22,14.5],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52803","t":"INSTANCE","n":"icons/graphical","b":[0,204,24,24],"clip":true,"ci":{"k":"0d0e93dfa39f3f7983eb2312bc3dd41b86dd7aec","n":"Size=24px, Type=Text","set":"icons/graphical","props":{"Size":"24px","Type":"Text"}},"c":[
+       {"id":"I15455:52803;1088:491","t":"VECTOR","n":"icon","b":[7,4.5,11,15.5],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52804","t":"INSTANCE","n":"icons/graphical","b":[0,238,24,24],"clip":true,"ci":{"k":"08ea9c79cddfa927a36502ce5bdd51191487721d","n":"Size=24px, Type=Magnet mode","set":"icons/graphical","props":{"Size":"24px","Type":"Magnet mode"}},"c":[
+       {"id":"I15455:52804;1088:528","t":"VECTOR","n":"icon","b":[5,3.5,13.5,16.5],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52805","t":"INSTANCE","n":"icons/graphical","b":[0,272,24,24],"clip":true,"ci":{"k":"e4fb54df3cb4ae2c5a527b7f69b831b05544707b","n":"Size=24px, Type=Measure","set":"icons/graphical","props":{"Size":"24px","Type":"Measure"}},"c":[
+       {"id":"I15455:52805;1088:529","t":"VECTOR","n":"icon","b":[2,2,20.5,20.5],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52806","t":"INSTANCE","n":"icons/graphical","b":[0,306,24,24],"clip":true,"ci":{"k":"79ac29183057dad525462e607200b74da85e10f5","n":"Size=24px, Type=Zoom in","set":"icons/graphical","props":{"Size":"24px","Type":"Zoom in"}},"c":[
+       {"id":"I15455:52806;1088:530","t":"VECTOR","n":"icon","b":[3.5,3.5,15.5,15.5],"s":["Core/White"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52807","t":"FRAME","n":"Icons/Tool","b":[0,320,24,24],"vis":false,"clip":true,"c":[
+       {"id":"15455:52808","t":"GROUP","n":"Group","b":[2.5,2,18,18.5],"c":[
+        {"id":"15455:52809","t":"VECTOR","n":"Vector","b":[10.5,12.5,7.5,6],"s":["#000000"],"sw":2.81,"sa":"INSIDE"},
+        {"id":"15455:52810","t":"VECTOR","n":"Vector","b":[13.5,15,1,1.5],"s":["#000000"],"sw":2.81,"sa":"INSIDE"},
+        {"id":"15455:52811","t":"VECTOR","n":"Vector","b":[12,8,4.5,4.5],"s":["#000000"],"sw":2.81,"sa":"INSIDE"},
+        {"id":"15455:52812","t":"GROUP","n":"Group","b":[0,0,14,14],"c":[
+         {"id":"15455:52813","t":"VECTOR","n":"Vector","b":[0,0,14,14],"s":["#000000"],"sw":2.81,"sa":"INSIDE"},
+         {"id":"15455:52814","t":"VECTOR","n":"Vector","b":[1,1.5,11.5,11.5],"s":["#000000"],"sw":2.81,"sa":"INSIDE"},
+         {"id":"15455:52815","t":"VECTOR","n":"Vector","b":[2.5,3,8.5,8.5],"s":["#000000"],"sw":2.81,"sa":"INSIDE"}
+        ]}
+       ]}
+      ]},
+      {"id":"15455:52816","t":"FRAME","n":"Icons/Tool","b":[0,759,24,24],"vis":false,"clip":true,"c":[
+       {"id":"15455:52817","t":"VECTOR","n":"Vector","b":[5,4.5,13.5,16.5],"s":["#000000"],"sw":2.81,"sa":"INSIDE"}
+      ]},
+      {"id":"15455:52818","t":"FRAME","n":"Icons/Tool","b":[0,828,24,24],"vis":false,"clip":true,"c":[
+       {"id":"15455:52819","t":"VECTOR","n":"Vector","b":[3,2.5,19,19],"s":["#000000"],"sw":2.81,"sa":"INSIDE"}
+      ]}
+     ]},
+     {"id":"15455:52820","t":"INSTANCE","n":"CTA/button","b":[0,132,36,36],"vis":false,"l":{"m":"H","g":"s-2","p":["s-2,5","s-2,5","s-2,5","s-2,5"],"ai":"CENTER","jc":"CENTER"},"r":"border-radius/rounded","ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Connect wallet","Type":"Primary"}},"c":[
+      {"id":"I15455:52820;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+      {"id":"I15455:52820;780:133","t":"TEXT","n":"Button","b":[46,21,104,22],"vis":false,"f":["Primary/Green Coal 300"],"tx":{"c":"Connect wallet","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+      {"id":"I15455:52820;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+      {"id":"I15455:52820;786:561","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"clip":true,"ci":{"k":"4e97575e6658a81c546ee949f2d7b60861a41c8f","n":"Size=16px, Type=Agent","set":"icons/action","props":{"Size":"16px","Type":"Agent"}},"c":[
+       {"id":"I15455:52820;786:561;1440:1844","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,14,14],"f":["Core/White"]}
+      ]}
+     ]}
+    ]},
+    {"id":"15455:52821","t":"FRAME","n":"Frame 196","b":[0,644,36,176],"l":{"m":"V","g":"s-4","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"15455:52822","t":"FRAME","n":"toolbar","b":[0,0,36,108],"vis":false,"l":{"m":"V","g":"s-5","p":["s-2,5",0,"s-2,5",0],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"c":[
+      {"id":"15455:52823","t":"INSTANCE","n":"logos/social","b":[10,10,16,16],"clip":true,"ci":{"k":"d0f532cc386dc44be3900c795da5c05dd178ed28","n":"Type=Discord","set":"logos/social","props":{"Type":"Discord"}},"c":[
+       {"id":"I15455:52823;778:202","t":"VECTOR","n":"icon","b":[1,2.5,14,10.5],"f":["Core/White"]}
+      ]},
+      {"id":"15455:52824","t":"INSTANCE","n":"logos/social","b":[10,46,16,16],"clip":true,"ci":{"k":"16fdef4ffd2c08674abff631edc774f44e65e77e","n":"Type=X","set":"logos/social","props":{"Type":"X"}},"c":[
+       {"id":"I15455:52824;778:211","t":"VECTOR","n":"icon","b":[1,1.5,14,12.5],"f":["Core/White"]}
+      ]},
+      {"id":"15455:52825","t":"INSTANCE","n":"logos/social","b":[10,82,16,16],"clip":true,"ci":{"k":"076040ddbe96372b771c3eb32f3778d7ac90f2fc","n":"Type=Instagram","set":"logos/social","props":{"Type":"Instagram"}},"c":[
+       {"id":"I15455:52825;778:204","t":"VECTOR","n":"icon","b":[1.5,1.5,13.5,13.5],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"15455:52826","t":"VECTOR","n":"line","b":[9,0,18,0],"vis":false,"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"15455:52827","t":"FRAME","n":"toolbar","b":[0,0,36,108],"l":{"m":"V","g":"s-5","p":["s-2,5",0,"s-2,5",0],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"15455:52828","t":"INSTANCE","n":"icons/platform","b":[10,10,16,16],"clip":true,"ci":{"k":"00ca78ed5fe4cf96c355b1383cfb37103dd965ef","n":"Size=16px, Type=Chat","set":"icons/platform","props":{"Size":"16px","Type":"Chat"}},"c":[
+       {"id":"I15455:52828;1090:513","t":"BOOLEAN_OPERATION","n":"icon","b":[2,2,12.5,12.5],"f":["Core/White"]}
+      ]},
+      {"id":"15455:52829","t":"INSTANCE","n":"icons/platform","b":[10,46,16,16],"clip":true,"ci":{"k":"b39d8348d13dc4d6c6d79fe713265b2910b9f1d4","n":"Size=16px, Type=Games","set":"icons/platform","props":{"Size":"16px","Type":"Games"}},"c":[
+       {"id":"I15455:52829;1090:520","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Core/White"]}
+      ]},
+      {"id":"15455:52830","t":"INSTANCE","n":"icons/platform","b":[10,82,16,16],"clip":true,"ci":{"k":"7da5169c44a254f282502c4a4ce8eec24342375c","n":"Size=16px, Type=Wallet","set":"icons/platform","props":{"Size":"16px","Type":"Wallet"}},"c":[
+       {"id":"I15455:52830;1090:504","t":"VECTOR","n":"icon","b":[2,2,12,12],"f":["Core/White"]}
+      ]}
+     ]},
+     {"id":"15455:52831","t":"VECTOR","n":"line","b":[9,124,18,0],"s":["Primary/Green Coal 100"],"sw":1,"sa":"CENTER"},
+     {"id":"15455:52832","t":"FRAME","n":"toolbar","b":[0,140,36,36],"l":{"m":"V","g":"s-5","p":["s-2,5",0,"s-2,5",0],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"15455:52833","t":"INSTANCE","n":"icons/platform","b":[10,10,16,16],"clip":true,"ci":{"k":"c76c40ccf69ab5aa286ce3075f922c03b5551b01","n":"Size=16px, Type=Skai AI","set":"icons/platform","props":{"Size":"16px","Type":"Skai AI"}},"c":[
+       {"id":"I15455:52833;1091:529","t":"BOOLEAN_OPERATION","n":"icon","b":[3,2,13,12],"f":["Primary/Sky Blue 300"]}
+      ]}
+     ]}
+    ]}
+   ]}
+  ]}
+}

@@ -1,0 +1,455 @@
+{
+ "v": 1,
+ "fileKey": "mhF3BkzlTaGiLzJ7kvpmVc",
+ "node": "13006:185626",
+ "page": "✅ Trade 2",
+ "name": "Frame 560",
+ "hash": "cc1522e5f7d474c5",
+ "syncedAt": "2026-12-12T21:11:51.830Z",
+ "partOf": "mhF3BkzlTaGiLzJ7kvpmVc:13006:185586",
+ "src": "rest",
+ "lastModified": "2026-12-01T19:21:20Z",
+ "tree":
+  {"id":"13006:185626","t":"FRAME","n":"Frame 560","b":[0,34,335,930],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+   {"id":"13006:185627","t":"FRAME","n":"Frame 581","b":[0,0,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185628","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Recent visitors","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185628;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185628;976:698","t":"TEXT","n":"Email address","b":[0,0,76,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Recent visitors","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185628;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185628;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185628;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185628;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185628;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185628;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185628;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185628;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185628;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185629","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185629;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185629;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185629;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185629;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185629;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185629;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185629;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185629;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185629;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185629;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185629;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185630","t":"FRAME","n":"Frame 574","b":[0,86,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185631","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185631;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185631;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185631;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185631;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185631;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185631;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185631;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185631;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185631;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185631;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185631;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185632","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185632;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185632;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185632;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185632;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185632;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185632;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185632;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185632;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185632;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185632;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185632;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185633","t":"FRAME","n":"Frame 575","b":[0,172,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185634","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Top 10 holders (%)","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185634;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185634;976:698","t":"TEXT","n":"Email address","b":[0,0,95,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Top 10 holders (%)","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185634;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185634;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185634;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185634;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185634;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185634;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185634;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185634;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185634;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185635","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185635;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185635;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185635;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185635;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185635;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185635;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185635;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185635;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185635;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185635;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185635;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185636","t":"FRAME","n":"Frame 576","b":[0,258,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185637","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Insider holding (%)","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185637;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185637;976:698","t":"TEXT","n":"Email address","b":[0,0,96,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Insider holding (%)","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185637;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185637;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185637;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185637;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185637;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185637;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185637;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185637;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185637;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185638","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185638;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185638;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185638;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185638;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185638;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185638;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185638;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185638;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185638;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185638;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185638;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185639","t":"FRAME","n":"Frame 584","b":[0,344,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185640","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Snipers (%)","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185640;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185640;976:698","t":"TEXT","n":"Email address","b":[0,0,61,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Snipers (%)","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185640;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185640;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185640;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185640;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185640;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185640;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185640;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185640;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185640;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185641","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185641;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185641;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185641;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185641;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185641;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185641;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185641;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185641;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185641;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185641;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185641;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185642","t":"FRAME","n":"Frame 577","b":[0,430,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185643","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Bundlers (%)","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185643;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185643;976:698","t":"TEXT","n":"Email address","b":[0,0,68,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Bundlers (%)","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185643;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185643;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185643;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185643;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185643;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185643;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185643;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185643;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185643;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185644","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185644;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185644;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185644;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185644;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185644;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185644;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185644;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185644;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185644;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185644;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185644;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185645","t":"FRAME","n":"Frame 578","b":[0,516,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185646","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Dev holdings (%)","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185646;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185646;976:698","t":"TEXT","n":"Email address","b":[0,0,88,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Dev holdings (%)","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185646;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185646;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185646;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185646;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185646;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185646;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185646;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185646;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185646;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185647","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185647;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185647;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185647;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185647;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185647;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185647;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185647;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185647;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185647;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185647;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185647;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185648","t":"FRAME","n":"Frame 579","b":[0,602,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185649","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Holders count ","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185649;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185649;976:698","t":"TEXT","n":"Email address","b":[0,0,72,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Holders count ","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185649;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185649;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185649;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185649;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185649;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185649;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185649;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185649;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185649;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185650","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185650;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185650;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185650;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185650;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185650;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185650;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185650;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185650;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185650;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185650;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185650;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185651","t":"FRAME","n":"Frame 580","b":[0,688,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185652","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Pro-traders  count","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185652;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185652;976:698","t":"TEXT","n":"Email address","b":[0,0,93,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Pro-traders  count","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185652;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185652;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185652;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185652;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185652;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185652;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185652;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185652;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185652;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185653","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185653;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185653;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185653;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185653;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185653;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185653;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185653;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185653;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185653;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185653;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185653;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185654","t":"FRAME","n":"Frame 582","b":[0,774,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185655","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Dev migrations","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185655;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185655;976:698","t":"TEXT","n":"Email address","b":[0,0,77,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Dev migrations","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185655;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185655;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185655;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185655;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185655;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185655;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185655;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185655;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185655;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185656","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185656;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185656;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185656;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185656;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185656;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185656;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185656;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185656;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185656;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185656;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185656;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"13006:185657","t":"FRAME","n":"Frame 583","b":[0,860,335,70],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"13006:185658","t":"INSTANCE","n":"input/primary-inputs","b":[0,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Dev pairs created","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Min.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185658;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185658;976:698","t":"TEXT","n":"Email address","b":[0,0,89,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Dev pairs created","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185658;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185658;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185658;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,26,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Min.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185658;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185658;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185658;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185658;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185658;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185658;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]},
+    {"id":"13006:185659","t":"INSTANCE","n":"input/primary-inputs","b":[171.5,0,163.5,70],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"7cd9113d78bacd7dc9ab5abc24a59084100d946d","n":"Mode=Dark, Size=Small, State=Normal","set":"input/primary-inputs","props":{"Label":"Age","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Max.","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Small","State":"Normal"}},"c":[
+     {"id":"I13006:185659;976:697","t":"FRAME","n":"label","b":[0,0,163.5,14],"op":0,"l":{"m":"H","g":10,"p":[0,"s-0",0,"s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I13006:185659;976:698","t":"TEXT","n":"Email address","b":[0,0,21,14],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Age","st":"Sm/Paragraph 2 300"}}
+     ]},
+     {"id":"I13006:185659;976:699","t":"FRAME","n":"field","b":[0,22,163.5,48],"l":{"m":"V","g":"s-2","p":["s-4","s-4","s-4","s-4"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"I13006:185659;976:700","t":"FRAME","n":"content","b":[16,16,131.5,16],"l":{"m":"H","g":24,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"I13006:185659;976:701","t":"TEXT","n":"example@skai.com","b":[0,0,29,16],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Max.","st":"Sm/Paragraph 1 300"}},
+       {"id":"I13006:185659;976:702","t":"FRAME","n":"action","b":[115.5,0,16,16],"op":0,"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+        {"id":"I13006:185659;976:703","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+         {"id":"I13006:185659;976:703;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+        ]},
+        {"id":"I13006:185659;976:704","t":"TEXT","n":"ENTER","b":[24,0,42,16],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Sm/Paragraph 1 600"}}
+       ]}
+      ]}
+     ]},
+     {"id":"I13006:185659;976:705","t":"FRAME","n":"message","b":[0,78,400,14],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-3,5",0,"s-3,5"],"ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"I13006:185659;976:706","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[14,0,360,32],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Sm/Paragraph 2 300"}}
+     ]}
+    ]}
+   ]}
+  ]}
+}

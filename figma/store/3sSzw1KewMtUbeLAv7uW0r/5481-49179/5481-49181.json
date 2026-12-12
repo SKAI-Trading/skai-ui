@@ -1,0 +1,164 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "5481:49181",
+ "page": "✅ Governance and Utilities",
+ "name": "Frame 631",
+ "hash": "afa64e6aba474411",
+ "syncedAt": "2026-12-12T21:01:22.887Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:5481:49179",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"5481:49181","t":"FRAME","n":"Frame 631","b":[32,24,1318,1549],"l":{"m":"V","g":"s-16","p":["s-8",0,"s-0",0],"ai":"CENTER","sy":"HUG"},"c":[
+   {"id":"5481:51849","t":"FRAME","n":"Frame 927","b":[0,32,1318,851],"l":{"m":"V","g":32,"sx":"FILL","sy":"HUG"},"c":[
+    {"id":"5481:49182","t":"FRAME","n":"Frame 879","b":[0,0,1318,82],"l":{"m":"V","g":10,"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"5487:53873","t":"TEXT","n":"$SKAI airdrop","b":[0,0,1318,48],"l":{"sx":"FILL","sy":"HUG"},"tx":{"c":"$SKAI airdrop","seg":[{"c":"$","ff":"Mulish","fw":300,"fs":42,"lh":48,"ls":-1.68,"f":["#56C7F3"]},{"c":"SKAI airdrop","st":"Lg/Super-headline 3 300","f":["Core/White"]}],"ta":"CENTER"}},
+     {"id":"5481:49184","t":"TEXT","n":"Claim your share of SKAI tokens from the Merkle airdrop.","b":[427,58,464,24],"l":{"sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Claim your share of SKAI tokens from the Merkle airdrop.","st":"Lg/Sub-headline 2 300","ta":"CENTER"}}
+    ]},
+    {"id":"5481:49185","t":"FRAME","n":"Frame 604","b":[0,114,1318,141],"l":{"m":"H","g":"s-0","sx":"FILL","sy":"HUG"},"fx":"Input hint (dark)","c":[
+     {"id":"5481:49186","t":"FRAME","n":"card","b":[0,0,659,141],"l":{"m":"V","g":"s-4","p":["s-4","s-4","s-4","s-4"],"ai":"CENTER","sx":"FILL","sy":"FILL"},"r":["border-radius/rounded-3xl","border-radius/rounded-none","border-radius/rounded-none","border-radius/rounded-3xl"],"f":[{"img":"19c779441dedf424cf12ddc2ebdfbafd723be0ad","scale":"CROP"},{"img":"1863dc2b72809979a1cea6902c044091709a570d","scale":"CROP"},{"grad":"LINEAR","stops":[[0,"#073D48"],[1,"#073D48@0"]],"angle":180}],"fx":[{"t":"BACKGROUND_BLUR","r":5.46}],"clip":true},
+     {"id":"5481:49187","t":"FRAME","n":"card","b":[659,0,659,141],"l":{"m":"V","g":"s-4","p":["s-8","s-8","s-8","s-8"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":["border-radius/rounded-none","border-radius/rounded-3xl","border-radius/rounded-3xl","border-radius/rounded-none"],"f":["#073D48"],"fx":[{"t":"BACKGROUND_BLUR","r":5.46}],"clip":true,"c":[
+      {"id":"5481:49188","t":"FRAME","n":"Title","b":[32,32,475,77],"l":{"m":"V","g":"s-6","sy":"HUG"},"c":[
+       {"id":"5481:49189","t":"FRAME","n":"content","b":[0,0,475,77],"l":{"m":"V","g":13,"sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5481:49190","t":"TEXT","n":"You’re ready! Claim now","b":[0,0,475,28],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"You’re ready! Claim now","seg":[{"c":"You’re ready! ","st":"Lg/Sub-headline 1 300","f":["Core/White"]},{"c":"Claim now","ff":"Manrope","fw":400,"fs":24,"lh":28,"ls":-0.96,"f":["Core/White"],"td":"UNDERLINE"}]}},
+        {"id":"5481:49191","t":"TEXT","n":"SKAI is the utility and governance token of Skai. It coordinates the parameters trade, predict and play become possible.","b":[0,41,475,36],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"SKAI is the utility and governance token of Skai. It coordinates the  parameters trade, predict and play become possible.","st":"Lg/Paragraph 2 300"}}
+       ]},
+       {"id":"5481:49192","t":"INSTANCE","n":"CTA/button","b":[0,101,214,50],"vis":false,"l":{"m":"H","g":"s-2","p":["s-4","s-10","s-4","s-10"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Core/White"],"ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":true,"Size":"Large","Text":"Play random game","Type":"Primary"}},"c":[
+        {"id":"I5481:49192;786:557","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+        {"id":"I5481:49192;780:133","t":"TEXT","n":"Button","b":[40,16,110,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Green Coal 300"],"tx":{"c":"Play random game","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+        {"id":"I5481:49192;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+        {"id":"I5481:49192;786:561","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"clip":true,"ci":{"k":"b3e7ea1395361d03984867f176d6050cac8944ce","n":"Size=16px, Type=Rerun","set":"icons/action","props":{"Size":"16px","Type":"Rerun"}}}
+       ]}
+      ]}
+     ]}
+    ]},
+    {"id":"5481:50306","t":"FRAME","n":"Frame 280","b":[0,287,1318,300],"l":{"m":"V","g":16,"p":["s-6","s-4","s-6","s-4"],"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL"},"r":"border-radius/rounded-xl","f":["#122524@0.44"],"c":[
+     {"id":"5481:50307","t":"FRAME","n":"Frame 296","b":[137,24,1044,16],"l":{"m":"H","g":"s-2","ai":"CENTER","sy":"HUG"},"c":[
+      {"id":"5481:50308","t":"TEXT","n":"Projected earnings","b":[0,0,120,18],"vis":false,"f":["Core/White"],"tx":{"c":"Projected earnings","st":"Lg/Paragraph 2 600"}}
+     ]},
+     {"id":"5481:50309","t":"FRAME","n":"middle","b":[494,62,330,176],"l":{"m":"V","g":"s-6","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+      {"id":"5481:50310","t":"FRAME","n":"description","b":[0,0,330,44],"l":{"m":"V","g":"s-1","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"5481:50311","t":"TEXT","n":"Your allocation is ready!","b":[76,0,178,24],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Your allocation is ready!","st":"Lg/Sub-headline 2 300"}},
+       {"id":"5481:50312","t":"TEXT","n":"Click the button below to claim rewards for:","b":[0,28,330,16],"l":{"sx":"FILL","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Click the button below to claim rewards for: ","st":"Lg/Paragraph 3 300","ta":"CENTER"}}
+      ]},
+      {"id":"5481:50324","t":"FRAME","n":"Frame 639","b":[40,68,250,50],"l":{"m":"H","g":16,"p":["s-4","s-4","s-4","s-4"],"ai":"CENTER","jc":"SPACE_BETWEEN","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 200"],"fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+       {"id":"5481:50325","t":"FRAME","n":"Frame 235","b":[16,16,202,18],"l":{"m":"H","g":10,"ai":"CENTER","sx":"FILL","sy":"FILL"},"c":[
+        {"id":"5481:50326","t":"TEXT","n":"Your wallet:","b":[0,0,69,18],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Your wallet:","st":"Lg/Numbers 4 300"}},
+        {"id":"11206:98469","t":"FRAME","n":"Frame 1000003831","b":[79,0,107,18],"l":{"m":"H","g":"s-1","ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+         {"id":"11206:98470","t":"TEXT","n":"0x1603...408b","b":[0,0,87,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"0x1603...408b","st":"Lg/Numbers 4 300"}},
+         {"id":"11206:98471","t":"INSTANCE","n":"icons/action","b":[91,1,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+          {"id":"I11206:98471;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+         ]}
+        ]}
+       ]},
+       {"id":"5481:50327","t":"INSTANCE","n":"icons/action","b":[218,17,16,16],"clip":true,"ci":{"k":"12b368634ea2dec601464936fb4d48703f044b24","n":"Size=16px, Type=Copy","set":"icons/action","props":{"Size":"16px","Type":"Copy"}},"c":[
+        {"id":"I5481:50327;976:1137","t":"VECTOR","n":"icon","b":[1.5,1.5,13,13],"f":["App/Ash 300"]}
+       ]}
+      ]},
+      {"id":"5481:50313","t":"FRAME","n":"Frame 242","b":[0,142,330,34],"l":{"m":"H","g":"s-2","jc":"CENTER","sy":"HUG"},"c":[
+       {"id":"5481:50314","t":"INSTANCE","n":"CTA/button","b":[0,0,161,34],"vis":false,"l":{"m":"H","g":"s-2","p":["s-2","s-10","s-2","s-10"],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-lg","f":["Primary/Green Coal 300"],"s":["Primary/Sky Blue 300"],"sw":1.5,"sa":"INSIDE","ci":{"k":"b8f513085ae13cfe8a0e3b030d314e4239bea7b5","n":"Size=Large, Type=Secondary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Supply assets","Type":"Secondary"}},"c":[
+        {"id":"I5481:50314;786:567","t":"INSTANCE","n":"logos/others","b":[40,20,24,24],"vis":false,"ci":{"k":"c4fa5318c1625d9c7338520909a07d22abea1bb8","n":"Brand=Metamask, Size=24px","set":"logos/others","props":{"Brand":"Metamask","Size":"24px"}}},
+        {"id":"I5481:50314;786:568","t":"TEXT","n":"Button","b":[74,21,48,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Supply assets","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+        {"id":"I5481:50314;801:743","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 200"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+        {"id":"I5481:50314;786:569","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"vis":false,"clip":true,"ci":{"k":"9bf6f7fbb8d674513e65a25ff0b83e12d2db0c83","n":"Size=16px, Type=Forward","set":"icons/action","props":{"Size":"16px","Type":"Forward"}}}
+       ]},
+       {"id":"5481:50315","t":"INSTANCE","n":"CTA/button","b":[84.5,0,161,34],"l":{"m":"H","g":"s-1","p":["s-2","s-10","s-2","s-10"],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-lg","f":["Primary/Sky Blue 300"],"ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Claim now","Type":"Primary"}},"c":[
+        {"id":"I5481:50315;786:557","t":"INSTANCE","n":"icons/platform","b":[40,20,24,24],"vis":false,"clip":true,"ci":{"k":"b83200f893cdee2f32ba79eb9a20fe9fd87a6503","n":"Size=16px, Type=AI","set":"icons/platform","props":{"Size":"16px","Type":"AI"}}},
+        {"id":"I5481:50315;780:133","t":"TEXT","n":"Button","b":[49.5,8,62,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Green Coal 300"],"tx":{"c":"Claim now","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+        {"id":"I5481:50315;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+        {"id":"I5481:50315;786:561","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"vis":false,"clip":true,"ci":{"k":"ce6efb60705e45f1d6e9ab9adee03c9914fa6a3a","n":"Size=16px, Type=Add","set":"icons/action","props":{"Size":"16px","Type":"Add"}}}
+       ]}
+      ]}
+     ]},
+     {"id":"5481:50316","t":"FRAME","n":"Frame 297","b":[16,260,1286,16],"l":{"m":"H","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"5481:50317","t":"TEXT","n":"Projected earnings","b":[0,0,120,18],"vis":false,"f":["Core/White"],"tx":{"c":"Projected earnings","st":"Lg/Paragraph 2 600"}},
+      {"id":"5481:50318","t":"TEXT","n":"Add SKAI from your wallet to your vault to earn interest and play games.","b":[0,0,367,16],"op":0,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Add SKAI from your wallet to your vault to earn interest and play games.","st":"Lg/Numbers 5 300"}}
+     ]}
+    ]},
+    {"id":"5481:50228","t":"FRAME","n":"Main container","b":[0,619,1318,232],"l":{"m":"V","g":"s-20","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"5481:50229","t":"FRAME","n":"Frame 641","b":[0,0,1318,232],"l":{"m":"H","g":"s-16","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"5481:50230","t":"FRAME","n":"content","b":[0,0,627,188],"l":{"m":"V","g":"s-10","jc":"MAX","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"5481:50231","t":"FRAME","n":"main","b":[0,0,627,188],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5481:50232","t":"FRAME","n":"title","b":[0,0,627,28],"l":{"m":"H","g":"s-2","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-lg","c":[
+         {"id":"5481:50233","t":"INSTANCE","n":"icons/platform","b":[0,6,16,16],"clip":true,"ci":{"k":"b83200f893cdee2f32ba79eb9a20fe9fd87a6503","n":"Size=16px, Type=AI","set":"icons/platform","props":{"Size":"16px","Type":"AI"}},"c":[
+          {"id":"I5481:50233;1090:488","t":"VECTOR","n":"icon","b":[1.5,1.5,12.5,12.5],"f":["Primary/Sky Blue 300"]}
+         ]},
+         {"id":"5481:50234","t":"TEXT","n":"About this airdrop","b":[24,0,182,28],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"About this airdrop","st":"Lg/Sub-headline 1 300"}}
+        ]},
+        {"id":"5481:51845","t":"TEXT","n":"The Skai Merkle Airdrop is here! If you were part of the snapshot, you're now eligible to claim your SKAI rewards. This airdrop recognizes our early supporters and active community members. Claiming is easy! Connect your wallet, verify your eligibility, and claim your tokens. This is our way of saying thank you for being with us on this journey. Welcome, Trailblazer! Legacy snapshot of SKAI rewards from the Merkle airdrop; see list. Snapshot was taken on 11:52 PM — Jul 22, 2024.","b":[0,44,627,144],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"tx":{"c":"The Skai Merkle Airdrop is here! If you were part of the snapshot, you're now eligible to claim your SKAI rewards. This airdrop recognizes our early supporters and active community members.\n\nClaiming is easy! Connect your wallet, verify your eligibility, and claim your tokens. This is our way of saying thank you for being with us on this journey. Welcome, Trailblazer!\n\nLegacy snapshot of SKAI rewards from the Merkle airdrop; see list. \nSnapshot was taken on 11:52 PM — Jul 22, 2024.","seg":[{"c":"The Skai Merkle Airdrop is here! If you were part of the snapshot, you're now eligible to claim your SKAI rewards. This airdrop recognizes our early supporters and active community members.\n\nClaiming is easy! Connect your wallet, verify your eligibility, and claim your tokens. This is our way of saying thank you for being with us on this journey. Welcome, Trailblazer!\n\nLegacy snapshot of SKAI rewards from the Merkle airdrop; ","st":"Lg/Paragraph 2 300","f":["Core/White"]},{"c":"see list","st":"Lg/Paragraph 2 300","f":["#56C7F3"]},{"c":". \nSnapshot was taken on 11:52 PM — Jul 22, 2024.","st":"Lg/Paragraph 2 300","f":["Core/White"]}]}}
+       ]}
+      ]},
+      {"id":"5481:50251","t":"FRAME","n":"FAQ","b":[691,0,627,232],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+       {"id":"5481:50252","t":"FRAME","n":"content","b":[0,0,448,28],"l":{"m":"V","g":13,"sy":"HUG"},"c":[
+        {"id":"5481:50253","t":"FRAME","n":"Frame 189","b":[0,0,448,28],"l":{"m":"H","g":10,"sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5481:50254","t":"TEXT","n":"Token overveiw","b":[0,0,157,28],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Token overveiw","st":"Lg/Sub-headline 1 300","ta":"CENTER"}}
+        ]},
+        {"id":"5481:50255","t":"TEXT","n":"Top winners per game (last 24h)","b":[0,49,448,24],"vis":false,"f":["App/Ash 300"],"tx":{"c":"Top winners per game (last 24h)","st":"Lg/Sub-headline 2 300","ta":"CENTER"}}
+       ]},
+       {"id":"5481:50256","t":"FRAME","n":"Frame 729","b":[0,44,627,188],"l":{"m":"V","g":"s-3","sx":"FILL","sy":"HUG"},"c":[
+        {"id":"5481:50257","t":"FRAME","n":"Frame 414","b":[0,0,627,88],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5481:50258","t":"FRAME","n":"Frame 285","b":[0,0,627,88],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5481:50259","t":"FRAME","n":"Frame 317","b":[0,0,627,88],"l":{"m":"H","g":"s-3","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5481:50260","t":"FRAME","n":"Frame 276","b":[0,0,201,88],"l":{"m":"V","g":"s-3","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+            {"id":"5481:50261","t":"TEXT","n":"Price","b":[16,16,31,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Price","st":"Lg/Paragraph 2 300"}},
+            {"id":"5481:50262","t":"FRAME","n":"Frame 293","b":[16,46,92,26],"l":{"m":"V","g":"s-1,5","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"5481:50263","t":"TEXT","n":"$0.05542","b":[0,0,92,26],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"$0.05542","st":"Lg/Numbers 3 300"}},
+             {"id":"5481:50264","t":"INSTANCE","n":"icons/graphical","b":[157,7,24,24],"vis":false,"clip":true,"ci":{"k":"4be8679ed6ec53a306d80393cfb38da9b7c1221d","n":"Size=24px, Type=Visible","set":"icons/graphical","props":{"Size":"24px","Type":"Visible"}},"c":[
+              {"id":"I5481:50264;1462:649","t":"BOOLEAN_OPERATION","n":"Union","b":[3,6,18,12],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]},
+           {"id":"5481:50265","t":"FRAME","n":"Frame 279","b":[213,0,201,88],"l":{"m":"V","g":"s-3","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+            {"id":"5481:50266","t":"TEXT","n":"Your allocation","b":[16,16,87,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Your allocation","st":"Lg/Paragraph 2 300"}},
+            {"id":"5481:50267","t":"FRAME","n":"Frame 293","b":[16,46,18,26],"l":{"m":"V","g":"s-1,5","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"5481:50268","t":"TEXT","n":"--","b":[0,0,18,26],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"--","st":"Lg/Numbers 3 300"}},
+             {"id":"5481:50269","t":"INSTANCE","n":"icons/graphical","b":[157,7,24,24],"vis":false,"clip":true,"ci":{"k":"4be8679ed6ec53a306d80393cfb38da9b7c1221d","n":"Size=24px, Type=Visible","set":"icons/graphical","props":{"Size":"24px","Type":"Visible"}},"c":[
+              {"id":"I5481:50269;1462:649","t":"BOOLEAN_OPERATION","n":"Union","b":[3,6,18,12],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]},
+           {"id":"5481:50270","t":"FRAME","n":"Frame 280","b":[426,0,201,88],"l":{"m":"V","g":"s-3","p":["s-4","s-4","s-4","s-4"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+            {"id":"5481:50271","t":"TEXT","n":"Amount staked","b":[16,16,92,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Amount staked","st":"Lg/Paragraph 2 300"}},
+            {"id":"5481:50272","t":"FRAME","n":"Frame 293","b":[16,46,18,26],"l":{"m":"V","g":"s-1,5","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"5481:50273","t":"TEXT","n":"--","b":[0,0,18,26],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"--","st":"Lg/Numbers 3 300"}},
+             {"id":"5481:50274","t":"INSTANCE","n":"icons/graphical","b":[157,7,24,24],"vis":false,"clip":true,"ci":{"k":"4be8679ed6ec53a306d80393cfb38da9b7c1221d","n":"Size=24px, Type=Visible","set":"icons/graphical","props":{"Size":"24px","Type":"Visible"}},"c":[
+              {"id":"I5481:50274;1462:649","t":"BOOLEAN_OPERATION","n":"Union","b":[3,6,18,12],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]}
+          ]}
+         ]}
+        ]},
+        {"id":"5481:50275","t":"FRAME","n":"Frame 416","b":[0,100,627,88],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+         {"id":"5481:50276","t":"FRAME","n":"Frame 285","b":[0,0,627,88],"l":{"m":"V","g":"s-4","sx":"FILL","sy":"HUG"},"c":[
+          {"id":"5481:50277","t":"FRAME","n":"Frame 317","b":[0,0,627,88],"l":{"m":"H","g":"s-3","sx":"FILL","sy":"HUG"},"c":[
+           {"id":"5481:50278","t":"FRAME","n":"Frame 276","b":[0,0,201,88],"l":{"m":"V","g":"s-3","p":["s-4","s-4","s-4","s-4"],"sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+            {"id":"5481:50279","t":"TEXT","n":"Airdrop participants","b":[16,16,118,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Airdrop participants","st":"Lg/Paragraph 2 300"}},
+            {"id":"5481:50280","t":"FRAME","n":"Frame 293","b":[16,46,38,26],"l":{"m":"V","g":"s-1,5","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"5481:50281","t":"TEXT","n":"400","b":[0,0,38,26],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"400","st":"Lg/Numbers 3 300"}},
+             {"id":"5481:50282","t":"INSTANCE","n":"icons/graphical","b":[157,7,24,24],"vis":false,"clip":true,"ci":{"k":"4be8679ed6ec53a306d80393cfb38da9b7c1221d","n":"Size=24px, Type=Visible","set":"icons/graphical","props":{"Size":"24px","Type":"Visible"}},"c":[
+              {"id":"I5481:50282;1462:649","t":"BOOLEAN_OPERATION","n":"Union","b":[3,6,18,12],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]},
+           {"id":"5481:50283","t":"FRAME","n":"Frame 279","b":[213,0,201,88],"l":{"m":"V","g":"s-3","p":["s-4","s-4","s-4","s-4"],"sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"c":[
+            {"id":"5481:50284","t":"TEXT","n":"Eligible members","b":[16,16,101,18],"op":0.64,"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Eligible members","st":"Lg/Paragraph 2 300"}},
+            {"id":"5481:50285","t":"FRAME","n":"Frame 293","b":[16,46,38,26],"l":{"m":"V","g":"s-1,5","jc":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+             {"id":"5481:50286","t":"TEXT","n":"120","b":[0,0,38,26],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"120","st":"Lg/Numbers 3 300"}},
+             {"id":"5481:50287","t":"INSTANCE","n":"icons/graphical","b":[157,7,24,24],"vis":false,"clip":true,"ci":{"k":"4be8679ed6ec53a306d80393cfb38da9b7c1221d","n":"Size=24px, Type=Visible","set":"icons/graphical","props":{"Size":"24px","Type":"Visible"}},"c":[
+              {"id":"I5481:50287;1462:649","t":"BOOLEAN_OPERATION","n":"Union","b":[3,6,18,12],"f":["Primary/Sky Blue 300"]}
+             ]}
+            ]}
+           ]}
+          ]}
+         ]}
+        ]}
+       ]}
+      ]}
+     ]}
+    ]}
+   ]},
+   {"ref":"5481:51624","h":"a8900dd3c9cd96d6"}
+  ]}
+}

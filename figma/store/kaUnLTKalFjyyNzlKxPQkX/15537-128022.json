@@ -1,0 +1,105 @@
+{
+ "v": 1,
+ "fileKey": "kaUnLTKalFjyyNzlKxPQkX",
+ "node": "15537:128022",
+ "page": "🚧 Collectables",
+ "name": "Start a battle - challenge a friend",
+ "hash": "5076e92347fbf6b8",
+ "syncedAt": "2026-12-12T21:16:51.433Z",
+ "src": "rest",
+ "lastModified": "2026-12-12T14:38:10Z",
+ "tree":
+  {"id":"15537:128022","t":"FRAME","n":"Start a battle - challenge a friend","b":[0,0,564,738],"l":{"m":"V","g":24,"p":[24,24,24,24],"ai":"CENTER","sy":"HUG"},"r":32,"f":["Primary/Green Coal 200"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","fx":[{"t":"DROP_SHADOW","c":"#000000@0.25","o":[0,10],"r":80}],"clip":true,"c":[
+   {"id":"15537:128023","t":"ELLIPSE","n":"shine","b":[-150,-176,484,484],"op":0.19,"l":{"abs":true},"f":["Primary/Alien Green 300"],"fx":[{"t":"LAYER_BLUR","r":272.16}]},
+   {"id":"15537:128024","t":"FRAME","n":"controls","b":[24,24,516,16],"l":{"m":"H","g":10,"ai":"CENTER","jc":"MAX","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+    {"id":"15537:128025","t":"FRAME","n":"icon/close","b":[500,0,16,16],"clip":true,"c":[
+     {"id":"15537:128026","t":"VECTOR","n":"Vector 356","b":[2,2,12,12],"s":["Core/White"],"sw":1,"sa":"CENTER"},
+     {"id":"15537:128027","t":"VECTOR","n":"Vector 357","b":[2,2,12,12],"s":["Core/White"],"sw":1,"sa":"CENTER"}
+    ]}
+   ]},
+   {"id":"15537:128028","t":"FRAME","n":"Frame 200","b":[24,64,516,80],"l":{"m":"V","g":24,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"15537:128029","t":"FRAME","n":"content","b":[0,0,516,80],"l":{"m":"V","g":"s-2","ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"15537:128030","t":"TEXT","n":"Start a battle","b":[0,0,516,28],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Start a battle","st":"Lg/Sub-headline 1 300","ta":"CENTER"}},
+     {"id":"15537:128031","t":"FRAME","n":"content","b":[0,36,516,44],"l":{"m":"V","g":27,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"15537:128032","t":"TEXT","n":"You both rip the same pack. The higher insured value takes both cards.","b":[87,0,342,44],"l":{"sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"You both rip the same pack. The higher insured value takes both cards.","st":"Lg/Paragraph 1 300","ta":"CENTER"}},
+      {"id":"15537:128033","t":"TEXT","n":"We would direct our identity in this manner: 75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","b":[0,195,378,110],"vis":false,"f":["Accents/Gray 600"],"tx":{"c":"We would direct our identity in this manner: \r\n75units on the premium look and feel, 50units on creating excitement with colour and design for gaming and 25units on the performance of the platform, assuming all of these are rated over 100.","st":"Lg/Paragraph 1 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"15537:128034","t":"INSTANCE","n":"input/primary-inputs","b":[24,168,516,88],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"5fbf668557434600688c644b97f8b291e45a1b9d","n":"Mode=Dark, Size=Large, State=Normal","set":"input/primary-inputs","props":{"Label":"Packs to battle","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Pokemon 25","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":true,"Size":"Large","State":"Normal"}},"c":[
+    {"id":"I15537:128034;976:355","t":"FRAME","n":"label","b":[0,0,516,18],"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"I15537:128034;976:356","t":"TEXT","n":"Email address","b":[20,0,88,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Packs to battle","st":"Lg/Paragraph 2 300"}}
+    ]},
+    {"id":"I15537:128034;976:357","t":"FRAME","n":"field","b":[0,26,516,62],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+     {"id":"I15537:128034;976:358","t":"FRAME","n":"content","b":[20,20,476,22],"l":{"m":"H","g":8,"ai":"CENTER","jc":"SPACE_BETWEEN","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I15537:128034;976:359","t":"TEXT","n":"example@skai.com","b":[0,0,85,22],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Ash 300"],"tx":{"c":"Pokemon 25","st":"Lg/Paragraph 1 300"}},
+      {"id":"I15537:128034;976:360","t":"FRAME","n":"action","b":[460,3,16,16],"l":{"m":"H","g":8,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"I15537:128034;976:361","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+        {"id":"I15537:128034;976:361;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+       ]},
+       {"id":"I15537:128034;976:362","t":"TEXT","n":"ENTER","b":[24,0,47,22],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Lg/Paragraph 1 300"}}
+      ]}
+     ]}
+    ]},
+    {"id":"I15537:128034;976:435","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"I15537:128034;976:436","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,476,16],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+    ]}
+   ]},
+   {"id":"15537:128035","t":"INSTANCE","n":"input/primary-inputs","b":[24,280,516,88],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"ci":{"k":"5fbf668557434600688c644b97f8b291e45a1b9d","n":"Mode=Dark, Size=Large, State=Normal","set":"input/primary-inputs","props":{"Label":"Name your battle","Message":"This password encrypts your private key. It is the only way to recover your wallet.","Mode":"Dark","Placeholder":"Winner takes all","Right action":"ENTER","Show label":true,"Show message":false,"Show right action":false,"Size":"Large","State":"Normal"}},"c":[
+    {"id":"I15537:128035;976:355","t":"FRAME","n":"label","b":[0,0,516,18],"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"I15537:128035;976:356","t":"TEXT","n":"Email address","b":[20,0,102,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Name your battle","st":"Lg/Paragraph 2 300"}}
+    ]},
+    {"id":"I15537:128035;976:357","t":"FRAME","n":"field","b":[0,26,516,62],"l":{"m":"V","g":"s-2","p":["s-5","s-5","s-5","s-5"],"jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+     {"id":"I15537:128035;976:358","t":"FRAME","n":"content","b":[20,20,476,22],"l":{"m":"H","g":8,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"I15537:128035;976:359","t":"TEXT","n":"example@skai.com","b":[0,0,107,22],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Winner takes all","st":"Lg/Paragraph 1 300"}},
+      {"id":"I15537:128035;976:360","t":"FRAME","n":"action","b":[344,3,16,16],"vis":false,"l":{"m":"H","g":8,"ai":"CENTER","sx":"HUG","sy":"HUG"},"c":[
+       {"id":"I15537:128035;976:361","t":"INSTANCE","n":"icons/action","b":[0,0,16,16],"clip":true,"ci":{"k":"adbb67c08fb046d5a043a5e28b80083588a1cf0e","n":"Size=16px, Type=Arrow-down","set":"icons/action","props":{"Size":"16px","Type":"Arrow-down"}},"c":[
+        {"id":"I15537:128035;976:361;1081:406","t":"VECTOR","n":"icon","b":[4,6,8,4],"f":["Core/White"]}
+       ]},
+       {"id":"I15537:128035;976:362","t":"TEXT","n":"ENTER","b":[24,0,47,22],"vis":false,"f":["App/Green 300"],"tx":{"c":"ENTER","st":"Lg/Paragraph 1 300"}}
+      ]}
+     ]}
+    ]},
+    {"id":"I15537:128035;976:435","t":"FRAME","n":"message","b":[0,96,400,36],"vis":false,"l":{"m":"H","g":10,"p":[0,"s-5",0,"s-5"],"ai":"CENTER","sy":"HUG"},"c":[
+     {"id":"I15537:128035;976:436","t":"TEXT","n":"Message can be as long as needed, but shorter is recommended.","b":[20,0,476,16],"op":"opacity/opacity-60","l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"This password encrypts your private key. It is the only way to recover your wallet.","st":"Lg/Paragraph 3 300"}}
+    ]}
+   ]},
+   {"id":"15537:128036","t":"FRAME","n":"backgrounds","b":[24,392,516,176],"l":{"m":"V","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"15537:128037","t":"FRAME","n":"Frame 338","b":[0,0,516,176],"l":{"m":"V","g":"s-4","p":["s-0",0,"s-0",0],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","c":[
+     {"id":"15537:128038","t":"FRAME","n":"active","b":[0,0,516,80],"l":{"m":"V","g":"s-3","p":["s-3,5","s-3,5","s-5","s-3,5"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 200"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","c":[
+      {"id":"15537:128039","t":"FRAME","n":"Frame 38","b":[14,14,488,18],"l":{"m":"H","g":8,"sx":"FILL","sy":"HUG"},"c":[
+       {"id":"15537:128040","t":"FRAME","n":"Frame 38","b":[0,0,204,18],"l":{"m":"H","g":8,"sx":"HUG","sy":"HUG"},"c":[
+        {"id":"15537:128041","t":"INSTANCE","n":"input/selection","b":[0,0,18,18],"ci":{"k":"8f5c04d746c88021eeddae28a432385417c981b4","n":"Type=Radio, State=Normal","set":"input/selection","props":{"State":"Normal","Type":"Radio"}}},
+        {"id":"15537:128042","t":"TEXT","n":"Challenge anyone in the lobby","b":[26,0,178,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Challenge anyone in the lobby","st":"Lg/Paragraph 2 300"}}
+       ]}
+      ]},
+      {"id":"15537:128043","t":"TEXT","n":"Challenge anyone in the game lobby, wait for others to join and battle.","b":[14,44,488,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Challenge anyone in the game lobby, wait for others to join and battle.","st":"Lg/Paragraph 3 300"}}
+     ]},
+     {"id":"15537:128044","t":"FRAME","n":"active","b":[0,96,516,80],"l":{"m":"V","g":"s-3","p":["s-3,5","s-3,5","s-5","s-3,5"],"sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 200"],"s":["App/Green 300"],"sw":2,"sa":"INSIDE","fx":"Input hint (dark)","c":[
+      {"id":"15537:128045","t":"FRAME","n":"Frame 38","b":[14,14,488,18],"l":{"m":"H","g":8,"sx":"FILL","sy":"HUG"},"c":[
+       {"id":"15537:128046","t":"FRAME","n":"Frame 38","b":[0,0,134,18],"l":{"m":"H","g":8,"sx":"HUG","sy":"HUG"},"c":[
+        {"id":"15537:128096","t":"INSTANCE","n":"input/selection","b":[0,0,18,18],"l":{"m":"H","g":10,"p":["s-1","s-1","s-1","s-1"],"ai":"CENTER"},"r":"border-radius/rounded-md","f":["Core/Black"],"s":["Primary/Alien Green 300"],"sw":1,"sa":"INSIDE","clip":true,"ci":{"k":"df4c20298eec286eed59e40aa23ef7ca7be70bda","n":"Type=Radio, State=Active","set":"input/selection","props":{"State":"Active","Type":"Radio"}},"c":[
+         {"id":"I15537:128096;1089:478","t":"FRAME","n":"radio","b":[4,4,10,10],"l":{"sx":"FILL","sy":"FILL"},"r":"border-radius/rounded-sm","f":["Primary/Alien Green 300"],"clip":true}
+        ]},
+        {"id":"15537:128048","t":"TEXT","n":"Challenge a friend","b":[26,0,108,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Challenge a friend","st":"Lg/Paragraph 2 300"}}
+       ]}
+      ]},
+      {"id":"15537:128049","t":"TEXT","n":"Choose one of your friends and send them a battle challenge.","b":[14,44,488,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Choose one of your friends and send them a battle challenge.","st":"Lg/Paragraph 3 300"}}
+     ]}
+    ]}
+   ]},
+   {"id":"15537:128050","t":"FRAME","n":"Frame 172","b":[24,592,516,36],"l":{"m":"H","g":"s-4","p":["s-0","s-0","s-0","s-0"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"clip":true,"c":[
+    {"id":"15537:128051","t":"FRAME","n":"Frame 401","b":[0,0,439,36],"l":{"m":"H","g":16,"ai":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+     {"id":"15537:128052","t":"FRAME","n":"Frame 330","b":[0,0,439,36],"l":{"m":"V","g":"s-0,5","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"15537:128053","t":"TEXT","n":"Set time limit","b":[0,0,77,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Set time limit","st":"Lg/Paragraph 2 300"}},
+      {"id":"15537:128054","t":"TEXT","n":"Starts in 5 minutes","b":[0,20,439,16],"op":0.64,"l":{"sx":"FILL","sy":"HUG"},"f":["Accents/Gray 100"],"tx":{"c":"Starts in 5 minutes","st":"Lg/Numbers 5 300"}}
+     ]}
+    ]},
+    {"id":"15537:128055","t":"INSTANCE","n":"input/toggle","b":[455,0,61,36],"l":{"m":"V","g":10,"p":["s-0,5","s-0,5","s-0,5","s-0,5"],"sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["Primary/Green Coal 300"],"ci":{"k":"58f00c090c92574618a61185276d4d97d30abeb7","n":"State=On","set":"input/toggle","props":{"State":"On"}}}
+   ]},
+   {"id":"15537:128056","t":"FRAME","n":"Frame 203","b":[24,652,516,62],"l":{"m":"H","g":"s-2","sx":"FILL","sy":"HUG"},"c":[
+    {"id":"15537:128057","t":"INSTANCE","n":"CTA/button","b":[0,0,254,62],"l":{"m":"H","g":"s-2,5","p":["s-5","s-10","s-5","s-10"],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Green Coal 300"],"s":["Primary/Sky Blue 300"],"sw":1.5,"sa":"INSIDE","ci":{"k":"b8f513085ae13cfe8a0e3b030d314e4239bea7b5","n":"Size=Large, Type=Secondary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Cancel","Type":"Secondary"}}},
+    {"id":"15537:128058","t":"INSTANCE","n":"CTA/button","b":[262,0,254,62],"l":{"m":"H","g":"s-2,5","p":["s-5","s-10","s-5","s-10"],"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded-2xl","f":["Primary/Sky Blue 300"],"ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Continue","Type":"Primary"}}}
+   ]}
+  ]}
+}

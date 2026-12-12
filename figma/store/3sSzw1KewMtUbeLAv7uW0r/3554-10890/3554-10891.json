@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "fileKey": "3sSzw1KewMtUbeLAv7uW0r",
+ "node": "3554:10891",
+ "page": "✅ Predict",
+ "name": "main",
+ "hash": "6e675ae0fc253325",
+ "syncedAt": "2026-12-12T20:53:10.659Z",
+ "partOf": "3sSzw1KewMtUbeLAv7uW0r:3554:10890",
+ "src": "rest",
+ "lastModified": "2026-12-02T18:44:17Z",
+ "tree":
+  {"id":"3554:10891","t":"FRAME","n":"main","b":[58,92,1382,792],"c":[
+   {"id":"3558:39800","t":"FRAME","n":"Frame 337","b":[90,24,1144,36],"l":{"m":"H","g":"s-2"},"c":[
+    {"id":"3558:39801","t":"FRAME","n":"Frame 450","b":[0,0,978,36],"l":{"m":"V","g":8,"sx":"FILL","sy":"HUG"},"c":[
+     {"id":"3558:39802","t":"FRAME","n":"Frame 345","b":[0,0,978,36],"l":{"m":"H","g":10,"ai":"CENTER","jc":"CENTER","sx":"FILL","sy":"HUG"},"c":[
+      {"id":"3558:39803","t":"INSTANCE","n":"icons/action","b":[0,6,24,24],"vis":false,"clip":true,"ci":{"k":"42b2a82e6074ce522e79df6894df976966fbb767","n":"Size=16px, Type=Left Chevron","set":"icons/action","props":{"Size":"16px","Type":"Left Chevron"}},"c":[
+       {"id":"I3558:39803;1470:590","t":"BOOLEAN_OPERATION","n":"icon","b":[6,2.5,10.5,19],"f":["Core/White"]}
+      ]},
+      {"id":"3558:39804","t":"TEXT","n":"Dashboard","b":[0,0,978,36],"l":{"sx":"FILL","sy":"HUG"},"f":["Core/White"],"tx":{"c":"Dashboard","st":"Lg/Super-headline 4 300"}}
+     ]},
+     {"id":"3558:39805","t":"TEXT","n":"High volume markets in the last 24 hours.","b":[0,44,962,22],"vis":false,"f":["App/Ash 300"],"tx":{"c":"High volume markets in the last 24 hours.","st":"Lg/Paragraph 1 300"}}
+    ]},
+    {"id":"3558:39806","t":"INSTANCE","n":"CTA/button","b":[986,0,158,36],"l":{"m":"H","g":"s-0,5","p":["s-1,5","s-10","s-1,5","s-10"],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-lg","f":["Primary/Sky Blue 300"],"ci":{"k":"b1742e1bf04df68d26b9c8bf98a3f3b566859249","n":"Size=Large, Type=Primary","set":"CTA/button","props":{"Has label":false,"Has left icon":true,"Has right icon":false,"Size":"Large","Text":"AI Analysis","Type":"Primary"}},"c":[
+     {"id":"I3558:39806;786:557","t":"INSTANCE","n":"icons/platform","b":[34.5,6,24,24],"clip":true,"ci":{"k":"b83200f893cdee2f32ba79eb9a20fe9fd87a6503","n":"Size=16px, Type=AI","set":"icons/platform","props":{"Size":"16px","Type":"AI"}}},
+     {"id":"I3558:39806;780:133","t":"TEXT","n":"Button","b":[60.5,9,63,18],"l":{"sx":"HUG","sy":"HUG"},"f":["Primary/Green Coal 300"],"tx":{"c":"AI Analysis","st":"Lg/Paragraph 2 300","ta":"CENTER"}},
+     {"id":"I3558:39806;801:716","t":"INSTANCE","n":"labels/tag","b":[132,23,71,18],"vis":false,"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sx":"HUG","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green 300"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":true,"Has right icon":true,"Size":"Large","Text":"Label","Type":"Fill"}}},
+     {"id":"I3558:39806;786:561","t":"INSTANCE","n":"icons/action","b":[213,24,16,16],"vis":false,"clip":true,"ci":{"k":"9bf6f7fbb8d674513e65a25ff0b83e12d2db0c83","n":"Size=16px, Type=Forward","set":"icons/action","props":{"Size":"16px","Type":"Forward"}}}
+    ]}
+   ]},
+   {"ref":"3558:39826","h":"e640cf10bcbc9755"}
+  ]}
+}
