@@ -1,0 +1,3 @@
+# HQ-1378: Collectables leaderboard Battles view, Skai-Web-App-3
+key	status	primaryFile	route	reason	bp
+15534-115878	not-started	-	-	Battles view of the leaderboard (1440 x 2101) is not built: src/components/cards/CollectablesLeaderboard.tsx has no Battles tab. The frame spec could not be read in the HQ-1378 run (full node output over the inline limit and unreadable by the guard), so nothing was measured. Left: fetch the frame with npm run figma:sync in modules/skai-ui, then build the Battles tab on the shared leaderboard.	
