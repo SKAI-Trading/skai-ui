@@ -1,6 +1,6 @@
 # Figma Frame Catalog — SKAI redesign
 
-_Generated 2026-12-11T22:46:37.198Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
+_Generated 2026-12-12T00:02:10.795Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
 
 Rebuild: `node figma-catalog/build-registry.mjs && node figma-catalog/catalog-view.mjs > figma-frame-catalog.md`
 
@@ -50,13 +50,13 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 | pwa | ✅ | 5 | 5 | 0 | 2 | 5 | 0 | 0 | 0 | 5 |
 | price-grid | ✅ | 20 | 5 | 15 | 1 | 0 | 5 | 0 | 0 | 5 |
 | legal | ✅ | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 6 |
-| collectibles | 🚧 | 179 | 88 | 91 | 45 | 0 | 0 | 28 | 60 | 0 |
+| collectibles | 🚧 | 179 | 88 | 91 | 45 | 0 | 0 | 50 | 38 | 0 |
 | social-v2 | 🚧 | 127 | 51 | 76 | 34 | 0 | 0 | 0 | 51 | 0 |
 | user-flow | 🚧 | 3 | 3 | 0 | 2 | 0 | 0 | 0 | 3 | 0 |
 | missing-play-images | 📍 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | master-sheet | 📍 | 46 | 0 | 46 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cover-images | 📍 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | 6 |
-| **all** | | **5297** | **2636** | | | **1678** | **704** | **92** | **162** | **1032** |
+| **all** | | **5297** | **2636** | | | **1678** | **704** | **114** | **140** | **1032** |
 
 ### Drift against live Figma
 
@@ -794,16 +794,16 @@ _No titled screens yet._
 |--------|-------:|---------|----------|---------------|---------|
 | Collectables > Home | 10 | desktop | not signed in; not signed in > Login; not signed in > Sign up; not signed in > Sign up - referral open; not signed in > Sign up - referral open > with external wallet - Phantom; not signed in > Login > Email verification … | unknown | [15375-78805](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15375-78805&m=dev) |
 | Collectables > Home > My cards > Deposit | 6 | desktop | empty; helpful tips - step 3 > Shipment created; helpful tips; helpful tips - step 2; helpful tips - step 3 | not-started | [15613-30793](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15613-30793&m=dev) |
-| Collectables > Markets | 5 | desktop | with card behaviour (hover on price area); with sidebar open; with sidebar open / halfway | unknown | [15456-56373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15456-56373&m=dev) |
-| Collectables > Markets > Sample product > Make offer | 5 | desktop | new user; new user > email verification; new user > email verification > auto wallet creation | unknown | [15515-40352](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15515-40352&m=dev) |
+| Collectables > Markets | 5 | desktop | with card behaviour (hover on price area); with sidebar open; with sidebar open / halfway | not-started | [15456-56373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15456-56373&m=dev) |
+| Collectables > Markets > Sample product > Make offer | 5 | desktop | new user; new user > email verification; new user > email verification > auto wallet creation | not-started | [15515-40352](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15515-40352&m=dev) |
 | Collectables > Home > My cards | 5 | desktop | show claim; show claim > Claim now; show claim > Claim now > Successful claim | not-started | [15547-146029](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15547-146029&m=dev) |
 | Collectables > Home > My cards > Shipments | 4 | desktop | open; open > edit | not-started | [15551-154002](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15551-154002&m=dev) |
-| Collectables > Markets > Sample product | 3 | desktop | - | unknown | [15512-19207](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15512-19207&m=dev) |
+| Collectables > Markets > Sample product | 3 | desktop | - | not-started | [15512-19207](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15512-19207&m=dev) |
 | Collectables > Home > Open packs > Sample product | 3 | desktop | multiple content pack | unknown | [15544-138726](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15544-138726&m=dev) |
 | Collectables > Home > My cards > Transfer > step 3 | 3 | desktop | review; review - confirm; review - confirm > Successful | not-started | [15641-44836](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15641-44836&m=dev) |
 | Collectables > Home > Leaderboard > Battles > Start a battle | 2 | desktop | - | unknown | [15535-120817](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15535-120817&m=dev) |
 | Collectables > Home > Signed in | 2 | desktop | old user; new user | unknown | [15455-53373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15455-53373&m=dev) |
-| Collectables > Markets > Sample product > Buy now > Buy with fiat | 2 | desktop | select currency | unknown | [15529-107431](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-107431&m=dev) |
+| Collectables > Markets > Sample product > Buy now > Buy with fiat | 2 | desktop | select currency | not-started | [15529-107431](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-107431&m=dev) |
 | Collectables > Home > Open packs | 2 | desktop | - | unknown | [15529-114415](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-114415&m=dev) |
 | Collectables > Home > Leaderboard > Battles > Sample battle | 2 | desktop | messaging | unknown | [15539-132712](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15539-132712&m=dev) |
 | Collectables > Home > Open packs > Sample product > Open pack > run process | 2 | desktop | - | unknown | [15546-143000](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15546-143000&m=dev) |
@@ -817,13 +817,13 @@ _No titled screens yet._
 | Collectables > Home > Leaderboard > Battles > history | 1 | desktop | - | unknown | [15535-119948](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15535-119948&m=dev) |
 | Collectables > Home > Leaderboard > Battles > created | 1 | desktop | - | unknown | [15535-119076](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15535-119076&m=dev) |
 | Collectables > Home > Leaderboard > Share position | 1 | desktop | - | unknown | [15450-23922](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15450-23922&m=dev) |
-| Collectables > Markets > Sample product > maximise | 1 | desktop | - | unknown | [15529-109838](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-109838&m=dev) |
-| Collectables > Markets > Sample product > Buy now | 1 | desktop | - | unknown | [15519-103712](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15519-103712&m=dev) |
-| Collectables > Markets > Sample product > Inspect | 1 | desktop | - | unknown | [15529-112090](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-112090&m=dev) |
-| Collectables > Markets > Sample product > Make offer > Confirm offer | 1 | desktop | - | unknown | [15516-41849](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15516-41849&m=dev) |
-| Collectables > Markets > Sample product > Make offer > Confirm offer > Offer submitted | 1 | desktop | - | unknown | [15516-42948](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15516-42948&m=dev) |
-| Collectables > Markets > Sample product > Message owner | 1 | desktop | - | unknown | [15519-44914](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15519-44914&m=dev) |
-| Collectables > Markets > Sample product > search similar | 1 | desktop | - | unknown | [15529-110705](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-110705&m=dev) |
+| Collectables > Markets > Sample product > maximise | 1 | desktop | - | not-started | [15529-109838](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-109838&m=dev) |
+| Collectables > Markets > Sample product > Buy now | 1 | desktop | - | not-started | [15519-103712](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15519-103712&m=dev) |
+| Collectables > Markets > Sample product > Inspect | 1 | desktop | - | not-started | [15529-112090](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-112090&m=dev) |
+| Collectables > Markets > Sample product > Make offer > Confirm offer | 1 | desktop | - | not-started | [15516-41849](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15516-41849&m=dev) |
+| Collectables > Markets > Sample product > Make offer > Confirm offer > Offer submitted | 1 | desktop | - | not-started | [15516-42948](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15516-42948&m=dev) |
+| Collectables > Markets > Sample product > Message owner | 1 | desktop | - | not-started | [15519-44914](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15519-44914&m=dev) |
+| Collectables > Markets > Sample product > search similar | 1 | desktop | - | not-started | [15529-110705](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-110705&m=dev) |
 | Collectables > Home > My cards > My offer | 1 | desktop | - | unknown | [15550-149345](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15550-149345&m=dev) |
 | Collectables > Home > My cards > Favorites | 1 | desktop | - | unknown | [15551-152418](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15551-152418&m=dev) |
 | Collectables > Home > My cards > Shipments > Cancel | 1 | desktop | - | not-started | [15634-37873](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15634-37873&m=dev) |
