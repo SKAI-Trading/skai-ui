@@ -17,15 +17,15 @@ This file carries no run date, so it is byte-identical whenever its inputs are. 
 | Denominator if those were still counted | 3753 |
 | Frame defects out of the measurement (`frame-defect`, design owns the redraw) | 306 |
 | Denominator if those were still counted | 3712 |
-| Genuine frames with a catalog row (matched by node id) | 3306 (97.1%) |
+| Genuine frames with a catalog row (matched by node id) | 3353 (98.4%) |
 | — of those, covered ONLY by a rollup row (a row naming ≥8 ids) | 1 (0.0% of matched) |
-| Genuine frames with NO row — live-only drift | 100 (2.9%) |
+| Genuine frames with NO row — live-only drift | 53 (1.6%) |
 
 | Status of the matched frames | count | % of genuine |
 |---|---:|---:|
 | `done` | 2452 | 72.0% |
-| `partial` | 674 | 19.8% |
-| `not-started` | 29 | 0.9% |
+| `partial` | 710 | 20.8% |
+| `not-started` | 40 | 1.2% |
 | `blocked-on-backend` | 146 | 4.3% |
 | `frame-defect` | 0 | 0.0% |
 | `furniture` (catalog says furniture, this script says genuine) | 5 | 0.1% |
@@ -86,7 +86,7 @@ Read the caveat section before quoting that. It is not 72.0% measured parity.
 | ✅ Predict | in-scope | 284 | 30 | 189 | 189 | 126 | 62 | 0 | 1 | 0 | 100.0% |
 | ✅ Wallet 2 | in-scope | 210 | 23 | 175 | 156 | 37 | 119 | 0 | 0 | 19 | 89.1% |
 | ✅ Wallet 1 | in-scope | 178 | 11 | 151 | 151 | 151 | 0 | 0 | 0 | 0 | 100.0% |
-| 🚧 Collectables | in-scope | 179 | 58 | 121 | 74 | 0 | 47 | 27 | 0 | 47 | 61.2% |
+| 🚧 Collectables | in-scope | 179 | 58 | 121 | 121 | 0 | 83 | 38 | 0 | 0 | 100.0% |
 | ✅ Onboarding and Authentication | in-scope | 151 | 27 | 94 | 94 | 91 | 3 | 0 | 0 | 0 | 100.0% |
 | ✅ Starbound - Skai originals | in-scope | 62 | 18 | 43 | 43 | 42 | 0 | 0 | 0 | 0 | 100.0% |
 | 🌎 Cover Images - Skai Originals | in-scope | 44 | 2 | 42 | 42 | 42 | 0 | 0 | 0 | 0 | 100.0% |
@@ -239,58 +239,6 @@ Ranked by count. These are the unassessed frames.
 15350-13670	1440x900	Skai > Social v2 ALT 5b 1VH (1440 x 900px)
 15309-75287	1440x900	Skai > Social v2 ALT 3B 1VH (1440 x 900px)
 15309-74004	1440x900	Skai > Social v2 ALT 4 1VH (1440 x 900px)
-```
-
-### 🚧 Collectables — 47 live-only of 121 genuine  _(in-scope)_
-
-```
-15368-72983	1440x900	Skai > Trade > Collectables 1VH (1440 x 900px)
-15375-78805	1440x900	Skai > Trade > Collectables > Home 1VH (1440 x 900px)
-15455-35100	1440x900	Skai > Trade > Collectables > Home - not signed in 1VH (1440 x 900px)
-15375-81229	1440x4164	Skai > Trade > Collectables > Home 1VH (1440 x 900px)
-15377-87836	250x96	Card - Soccer
-15450-23474	1440x1988	Skai > Trade > Collectables > Home > Leaderboard 1VH (1440 x 900px)
-15534-115878	1440x2101	Skai > Trade > Collectables > Home > Leaderboard > Battles 1VH (1440 x 900px)
-15535-120817	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Battles > Start a battle 1VH (1440 x 900px)
-15538-128107	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Battles > Start a battle > Make deposit 1VH (1440 x 900px)
-15537-128022	564x738	Start a battle - challenge a friend
-15536-125503	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Battles > Start a battle 1VH (1440 x 900px)
-15536-124565	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Battles > Start a battle > anyone in te lobby 1VH (1440 x 900px)
-15535-119948	1440x2101	Skai > Trade > Collectables > Home > Leaderboard > Battles > history 1VH (1440 x 900px)
-15535-119076	1440x2101	Skai > Trade > Collectables > Home > Leaderboard > Battles > created 1VH (1440 x 900px)
-15450-23903	163x160	dropdown-actions
-15450-23918	250x46	dropdown-multiselect
-15450-23922	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Share position 1VH (1440 x 900px)
-15455-38112	1440x900	Skai > Trade > Collectables > Home - not signed in > Login 1VH (1440 x 900px)
-15455-30994	448x686	Login ALT
-15455-47132	1440x900	Skai > Trade > Collectables > Home - not signed in > Sign up 1VH (1440 x 900px)
-15455-50249	1440x900	Skai > Trade > Collectables > Home - not signed in > Sign up - referral open 1VH (1440 x 900px)
-15455-51754	1440x900	Skai > Trade > Collectables > Home - not signed in > Sign up - referral open > with external wallet - Phantom 1VH (1440 x 900px)
-15455-41152	1440x900	Skai > Trade > Collectables > Home - not signed in > Login > Email verification 1VH (1440 x 900px)
-15455-44118	1440x900	Skai > Trade > Collectables > Home - not signed in > Login > Email verification - with input 1VH (1440 x 900px)
-15455-53373	1440x900	Skai > Trade > Collectables > Home > Signed in - old user 1VH (1440 x 900px)
-15455-54758	1440x900	Skai > Trade > Collectables > Home > Signed in - new user 1VH (1440 x 900px)
-15529-112964	1440x900	Skai > Trade > Collectables > Home 1VH (1440 x 900px)
-15547-146029	1440x900	Skai > Trade > Collectables > Home > My cards 1VH (1440 x 900px)
-15550-149345	1440x900	Skai > Trade > Collectables > Home > My cards > My offer 1VH (1440 x 900px)
-15551-152418	1440x900	Skai > Trade > Collectables > Home > My cards > Favorites 1VH (1440 x 900px)
-15551-154002	1440x900	Skai > Trade > Collectables > Home > My cards > Shipments 1VH (1440 x 900px)
-15551-151536	1440x900	Skai > Trade > Collectables > Home > My cards > My offer > View offer 1VH (1440 x 900px)
-15529-114415	1440x900	Skai > Trade > Collectables > Home > Open packs 1VH (1440 x 900px)
-15539-132712	1440x2073	Skai > Trade > Collectables > Home > Leaderboard > Battles > Sample battle (1440 x 900px)
-15547-147450	954x621	1/1 card packs
-15540-134397	1440x900	Skai > Trade > Collectables > Home > Leaderboard > Battles > Sample battle - messaging 1VH (1440 x 900px)
-15539-134041	356x621	Left panel - Battle card
-15543-135201	1440x2204	Skai > Trade > Collectables > Home > Open packs (1440 x 900px)
-15544-138618	163x198	dropdown-sort
-15544-138726	1440x900	Skai > Trade > Collectables > Home > Open packs > Sample product 1VH (1440 x 900px)
-15546-143874	1440x900	Skai > Trade > Collectables > Home > Open packs > Sample product > Open pack 1VH (1440 x 900px)
-15546-143000	1440x900	Skai > Trade > Collectables > Home > Open packs > Sample product > Open pack > run process 1VH (1440 x 900px)
-15546-145541	1440x900	Skai > Trade > Collectables > Home > Open packs > Sample product > Open pack > run process 2 1VH (1440 x 900px)
-15546-144901	1440x900	Skai > Trade > Collectables > Home > Open packs > Sample product > Open pack > run process 1VH (1440 x 900px)
-15544-139649	1440x1873	Skai > Trade > Collectables > Home > Open packs > Sample product (1440 x 900px)
-15545-142108	1440x1873	Skai > Trade > Collectables > Home > Open packs > Sample product - multiple content pack (1440 x 900px)
-15551-150345	250x130	dropdown-multiselect
 ```
 
 ### 📍 Master sheet — 45 live-only of 45 genuine  _(meta)_
@@ -903,7 +851,7 @@ Ranked by count. These are the unassessed frames.
 
 ## Drift D — one frame, two lanes, two different verdicts
 
-**26 of the 3306 in-scope matched frames (0.8%) are named by two or more rows that DISAGREE on status** — 26 across all scopes. The tables above resolve each one to its worst verdict so no number can flatter, but a resolution is not an agreement: a `done`/`not-started` pair on a single frame means one of the two lanes is wrong, and nothing in the catalog currently says which.
+**26 of the 3353 in-scope matched frames (0.8%) are named by two or more rows that DISAGREE on status** — 26 across all scopes. The tables above resolve each one to its worst verdict so no number can flatter, but a resolution is not an agreement: a `done`/`not-started` pair on a single frame means one of the two lanes is wrong, and nothing in the catalog currently says which.
 
 | the disagreement | frames |
 |---|---:|
@@ -1098,13 +1046,13 @@ Not drift in the frame sense: these rows may describe real, finished work. But t
 
 **3. Coverage is not correctness.** "A row names this node id" is all the matched column claims. It does not mean anyone opened the frame.
 
-**4. Coverage is understated wherever rows carry no node id.** 339 of 27283 status rows (1.2%) name no node id at all, and 982 (3.6%) name none that is a live top-level child — so they cannot be attributed to a frame and contribute nothing to the matched counts above. `apply-status.mjs` folds those rows onto frames by TITLE instead, which is why the registry looks better covered than this report does. Titles are not identities in this library, so the fix is to put node ids in the rows, not to trust the title match. Drift C lists every file, worst first.
+**4. Coverage is understated wherever rows carry no node id.** 339 of 27330 status rows (1.2%) name no node id at all, and 982 (3.6%) name none that is a live top-level child — so they cannot be attributed to a frame and contribute nothing to the matched counts above. `apply-status.mjs` folds those rows onto frames by TITLE instead, which is why the registry looks better covered than this report does. Titles are not identities in this library, so the fix is to put node ids in the rows, not to trust the title match. Drift C lists every file, worst first.
 
 **5. 27 `done` rows say FURNITURE in their own reason.** They are Directory strips and Breakpoint rulers filed as finished work because the vocabulary had no better slot at the time. They should be re-filed as `furniture`, which SCHEMA.md now excludes from the parity denominator. This script already excludes them on the live side, so they inflate no percentage here — but they do inflate any count taken from the rows.
 
-**6. Node-id tokens are filtered, and the filter is measured rather than guessed.** 93438 id-shaped token occurrences across the status files matched no node id and were discarded. Most are source-code line ranges — `points-game/index.ts:5542-5545` yields `5542-5545`, which is indistinguishable by shape from a real node id — plus dates (`2026-08`) and file:line refs (`3:2`). Sample: `2201-2202`, `2026-08`, `3:2`, `2846-2847`, `2:1`, `5:1`, `269-270`, `681-682`. The 666 plausible-shaped unknowns were put to Figma directly (`getNodeByIdAsync` in each of the three files); 616 resolved to a real node and are now classified in Drift B, and the rest are confirmed noise.
+**6. Node-id tokens are filtered, and the filter is measured rather than guessed.** 93488 id-shaped token occurrences across the status files matched no node id and were discarded. Most are source-code line ranges — `points-game/index.ts:5542-5545` yields `5542-5545`, which is indistinguishable by shape from a real node id — plus dates (`2026-08`) and file:line refs (`3:2`). Sample: `2201-2202`, `2026-08`, `3:2`, `2846-2847`, `2:1`, `5:1`, `269-270`, `681-682`. The 666 plausible-shaped unknowns were put to Figma directly (`getNodeByIdAsync` in each of the three files); 616 resolved to a real node and are now classified in Drift B, and the rest are confirmed noise.
 
-**7. A node id is unique only within a Figma file, and status rows do not record one.** 606 live ids exist in more than one of the 4 tracked files — Skai-Web-App-2 began as a copy of Skai-Web-App, so a whole block of ids is duplicated, and SCHEMA.md already records `6330-54594` as home scaffolding in one file and a dice Breakpoint in another. **399 of the 3306 in-scope matches are on such an id.** Inside the roll-up: ✅ Social 319/319, ✅ Trade 1 80/315. Outside it: ✝️ Trade (moved to "Skai Web App 2") 106/106 (tombstone), ✅ Social (18 Sept, 2026) 389/389 (tombstone). No such id is matched on two in-scope pages, so no row counts twice in the headline: each page outside the roll-up is credited with the same rows as the in-scope page whose ids it shares, and only that in-scope page is counted. The fix is a fileKey column on the row; guessing one here would be worse than naming the doubt.
+**7. A node id is unique only within a Figma file, and status rows do not record one.** 606 live ids exist in more than one of the 4 tracked files — Skai-Web-App-2 began as a copy of Skai-Web-App, so a whole block of ids is duplicated, and SCHEMA.md already records `6330-54594` as home scaffolding in one file and a dice Breakpoint in another. **399 of the 3353 in-scope matches are on such an id.** Inside the roll-up: ✅ Social 319/319, ✅ Trade 1 80/315. Outside it: ✝️ Trade (moved to "Skai Web App 2") 106/106 (tombstone), ✅ Social (18 Sept, 2026) 389/389 (tombstone). No such id is matched on two in-scope pages, so no row counts twice in the headline: each page outside the roll-up is credited with the same rows as the in-scope page whose ids it shares, and only that in-scope page is counted. The fix is a fileKey column on the row; guessing one here would be worse than naming the doubt.
 
 **8. 145 in-scope genuine frames still carry a default `Frame N` / `Group N` name.** They cannot be identified from their name at all, by a person or a script — which is its own reason not to trust title matching, and the reason they are counted as genuine rather than assumed empty.
 

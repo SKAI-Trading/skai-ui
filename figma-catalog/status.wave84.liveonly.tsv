@@ -1,32 +1,32 @@
 # key	status	primaryFile	route	reason	bp
-# Wave 84, 2026-12-11, HQ-2079: live-only Collectables My cards and Markets frames that no row covered. Frames whose surface the app builds are partial (built, not measured against the board); frames whose surface has no code (transfer, deposit tips, claim now, message owner, inspect, fiat and card pay, set expiry, new-user offer, tracking states) are not-started. Home, Leaderboard, Battles, Open packs and the login or sign-up boards keep unchecked lines: Home and Leaderboard are built and measured elsewhere, the sign-up boards are ruled partial (Casey 2026-11-23, round 187 Q3).
-15635-38822	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-27817	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
+# Wave 84, 2026-12-11 and 2026-12-12, HQ-2079: every live-only Collectables frame that no row covered (Home, Leaderboard, Battles, Open packs, login and sign-up, My cards, Markets). A board whose surface the app builds is partial (built, not yet measured against the board, which is what SCHEMA means by partial); a board whose surface has no code is not-started. The three sign-up boards are partial under Casey ruling 2026-11-23 round 187 Q3 (casey-rulings-2026-10-10-wave79-social memory file): sign-up keeps linking to skai.trade.
+15635-38822	partial	-	-	wave 84, 2026-12-11 (was no row): the My cards tab is built (MyCardsTab). This board has not been measured against the app.	
+15610-27817	not-started	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has no claim banner or claim step. This board has not been measured against the app.	
 15611-28580	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15613-29622	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
-15630-34946	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15634-36990	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
+15630-34946	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab shows an open parcel with its sign and cancel actions. This board has not been measured against the app.	
+15634-36990	not-started	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has no edit step for a parcel. This board has not been measured against the app.	
 15634-36841	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
-15632-35958	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15634-37873	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
+15632-35958	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab lists the user's parcels. This board has not been measured against the app.	
+15634-37873	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab cancels a parcel. This board has not been measured against the app.	
 15632-35909	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
-15592-17503	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15608-21361	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
+15592-17503	partial	-	-	wave 84, 2026-12-11 (was no row): accepting an offer is built (MyMarketPanel). This board has not been measured against the app.	
+15608-21361	partial	-	-	wave 84, 2026-12-11 (was no row): MoveOutDialog starts a withdrawal; the board's page layout was not compared. This board has not been measured against the app.	
 15613-30793	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15615-31278	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15629-34284	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15626-31682	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15626-33116	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15626-33584	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
-15608-22437	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-23719	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-24047	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-25214	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-26208	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-26970	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-27353	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15610-26107	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
-15630-35427	partial	-	-	wave 84, 2026-12-11 (was no row): the card actions around My cards are built (ship and move-out dialogs, the shipping address step); this board has not been measured against the app.	
+15608-22437	partial	-	-	wave 84, 2026-12-11 (was no row): the shipping address step is built (ShippingAddressStep names this board). This board has not been measured against the app.	
+15610-23719	partial	-	-	wave 84, 2026-12-11 (was no row): the Update shipping address panel is built inside ShippingAddressStep. This board has not been measured against the app.	
+15610-24047	partial	-	-	wave 84, 2026-12-11 (was no row): the saved address state is built in ShippingAddressStep. This board has not been measured against the app.	
+15610-25214	not-started	-	-	wave 84, 2026-12-11 (was no row): withdrawal runs as dialogs; no step 2 items page exists. This board has not been measured against the app.	
+15610-26208	not-started	-	-	wave 84, 2026-12-11 (was no row): withdrawal runs as dialogs; no step 3 pricing page exists. This board has not been measured against the app.	
+15610-26970	not-started	-	-	wave 84, 2026-12-11 (was no row): withdrawal runs as dialogs; no step 4 review page exists. This board has not been measured against the app.	
+15610-27353	not-started	-	-	wave 84, 2026-12-11 (was no row): withdrawal runs as dialogs; no success page for step 4 exists. This board has not been measured against the app.	
+15610-26107	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has an empty block for a holder with nothing to move. This board has not been measured against the app.	
+15630-35427	not-started	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has no shipments dropdown. This board has not been measured against the app.	
 15639-40867	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15641-43469	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
 15639-41180	not-started	-	-	wave 84, 2026-12-11 (was no row): no code implements this Collectables board yet; counted so it reaches the worklist, not measured against the app.	
@@ -72,5 +72,52 @@
 15467-73882	partial	-	-	wave 84, 2026-12-11 (was no row): the markets grid, card page, buy now, make offer and offers are built; this board has not been measured against the app.	
 15509-16488	partial	-	-	wave 84, 2026-12-11 (was no row): the markets grid, card page, buy now, make offer and offers are built; this board has not been measured against the app.	
 15519-44914	not-started	-	-	wave 84, 2026-12-11 (was no row): Markets board "Markets - Sample product - Message owner"; no code implements it yet, so it is counted to reach the worklist, not measured against the app.	
-15519-45625	partial	-	-	wave 84, 2026-12-11 (was no row): the markets grid, card page, buy now, make offer and offers are built; this board has not been measured against the app.	
+15519-45625	partial	-	-	wave 84, 2026-12-11 (was no row): the app's expanded sidebar (HomeSidebarExpanded) has a Predict group; this board is that sidebar with Predict open, which is app chrome rather than a Collectables page. This board has not been measured against the app.	
 15529-110705	partial	-	-	wave 84, 2026-12-11 (was no row): the markets grid, card page, buy now, make offer and offers are built; this board has not been measured against the app.	
+15368-72983	partial	-	-	wave 84, 2026-12-11 (was no row): the Collectables landing page is built (CollectablesHome). This board has not been measured against the app.	
+15375-78805	partial	-	-	wave 84, 2026-12-11 (was no row): the Collectables Home page is built (CollectablesHome, with a figma test). This board has not been measured against the app.	
+15375-81229	partial	-	-	wave 84, 2026-12-11 (was no row): the full-length Collectables Home page is built (CollectablesHome). This board has not been measured against the app.	
+15529-112964	partial	-	-	wave 84, 2026-12-11 (was no row): the Collectables Home page is built (CollectablesHome). This board has not been measured against the app.	
+15455-35100	partial	-	-	wave 84, 2026-12-11 (was no row): the signed-out Home is the same CollectablesHome page. This board has not been measured against the app.	
+15455-53373	partial	-	-	wave 84, 2026-12-11 (was no row): the signed-in Home is the same CollectablesHome page; the old-user variant was not told apart from the new-user one. This board has not been measured against the app.	
+15455-54758	partial	-	-	wave 84, 2026-12-11 (was no row): the signed-in Home is the same CollectablesHome page; the new-user variant was not told apart from the old-user one. This board has not been measured against the app.	
+15377-87836	partial	-	-	wave 84, 2026-12-11 (was no row): a listing card tile is built (CardImage and the listing grid). This board has not been measured against the app.	
+15450-23474	partial	-	-	wave 84, 2026-12-11 (was no row): the Collectables leaderboard is built (CollectablesLeaderboard, with a figma test). This board has not been measured against the app.	
+15450-23903	partial	-	-	wave 84, 2026-12-11 (was no row): the leaderboard period menu is built in CollectablesLeaderboard. This board has not been measured against the app.	
+15450-23918	partial	-	-	wave 84, 2026-12-11 (was no row): the leaderboard row menu is built in CollectablesLeaderboard. This board has not been measured against the app.	
+15450-23922	partial	-	-	wave 84, 2026-12-11 (was no row): the leaderboard Share position sheet is built (the sheet /leaderboard opens). This board has not been measured against the app.	
+15534-115878	partial	-	-	wave 84, 2026-12-11 (was no row): the Battles tab is built (BattlesTab). This board has not been measured against the app.	
+15535-120817	partial	-	-	wave 84, 2026-12-11 (was no row): the start-a-battle form is built in BattlesTab. This board has not been measured against the app.	
+15538-128107	not-started	-	-	wave 84, 2026-12-11 (was no row): BattlesTab has no deposit step in the start-a-battle flow. This board has not been measured against the app.	
+15537-128022	partial	-	-	wave 84, 2026-12-11 (was no row): challenging a named player is built in the start-a-battle form (BattlesTab). This board has not been measured against the app.	
+15536-125503	partial	-	-	wave 84, 2026-12-11 (was no row): the start-a-battle form is built in BattlesTab. This board has not been measured against the app.	
+15536-124565	partial	-	-	wave 84, 2026-12-11 (was no row): opening a battle to the lobby is built in BattlesTab. This board has not been measured against the app.	
+15535-119948	partial	-	-	wave 84, 2026-12-11 (was no row): BattlesTab lists the user's settled battles; the history layout was not compared. This board has not been measured against the app.	
+15535-119076	partial	-	-	wave 84, 2026-12-11 (was no row): BattlesTab lists the battles the user created; the created layout was not compared. This board has not been measured against the app.	
+15539-132712	partial	-	-	wave 84, 2026-12-11 (was no row): the battle screen is built (BattleScreen). This board has not been measured against the app.	
+15539-134041	partial	-	-	wave 84, 2026-12-11 (was no row): the battle card panel is built (BattleCard). This board has not been measured against the app.	
+15540-134397	not-started	-	-	wave 84, 2026-12-11 (was no row): BattleScreen has no messaging panel. This board has not been measured against the app.	
+15529-114415	partial	-	-	wave 84, 2026-12-11 (was no row): the Open packs tab is built (PacksTab). This board has not been measured against the app.	
+15543-135201	partial	-	-	wave 84, 2026-12-11 (was no row): the Open packs list is built (PacksTab). This board has not been measured against the app.	
+15544-138618	not-started	-	-	wave 84, 2026-12-11 (was no row): PacksTab has no sort menu. This board has not been measured against the app.	
+15544-138726	partial	-	-	wave 84, 2026-12-11 (was no row): the pack page is built (PackDetail). This board has not been measured against the app.	
+15544-139649	partial	-	-	wave 84, 2026-12-11 (was no row): the pack page is built (PackDetail). This board has not been measured against the app.	
+15545-142108	partial	-	-	wave 84, 2026-12-11 (was no row): the pack page is built (PackDetail); the multiple-content variant was not told apart. This board has not been measured against the app.	
+15546-143874	partial	-	-	wave 84, 2026-12-11 (was no row): the open-pack purchase step is built (PackPurchaseDialog). This board has not been measured against the app.	
+15546-143000	partial	-	-	wave 84, 2026-12-11 (was no row): the pack reveal is built (RevealStage and RevealPanel). This board has not been measured against the app.	
+15546-145541	partial	-	-	wave 84, 2026-12-11 (was no row): the pack reveal is built (RevealStage and RevealPanel). This board has not been measured against the app.	
+15546-144901	partial	-	-	wave 84, 2026-12-11 (was no row): the pack reveal is built (RevealStage and RevealPanel). This board has not been measured against the app.	
+15547-147450	partial	-	-	wave 84, 2026-12-11 (was no row): the 1/1 pack art is built in PackArt. This board has not been measured against the app.	
+15547-146029	partial	-	-	wave 84, 2026-12-11 (was no row): the My cards tab is built (MyCardsTab). This board has not been measured against the app.	
+15550-149345	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has a My offers view. This board has not been measured against the app.	
+15551-152418	not-started	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab has no Favorites view. This board has not been measured against the app.	
+15551-154002	partial	-	-	wave 84, 2026-12-11 (was no row): MyCardsTab lists the user's parcels with cancel. This board has not been measured against the app.	
+15551-151536	partial	-	-	wave 84, 2026-12-11 (was no row): the offer view is built in MyMarketPanel. This board has not been measured against the app.	
+15551-150345	partial	-	-	wave 84, 2026-12-11 (was no row): the listing filter facets are built (ListingGrid). This board has not been measured against the app.	
+15455-38112	partial	-	-	wave 84, 2026-12-11 (was no row): the sign-in modal is built (CardWalletGate). This board has not been measured against the app.	
+15455-30994	partial	-	-	wave 84, 2026-12-11 (was no row): the sign-in modal is built (CardWalletGate); the alternate layout was not told apart. This board has not been measured against the app.	
+15455-41152	partial	-	-	wave 84, 2026-12-11 (was no row): sign-in by emailed code is part of the app login; the Collectables styling was not compared. This board has not been measured against the app.	
+15455-44118	partial	-	-	wave 84, 2026-12-11 (was no row): sign-in by emailed code is part of the app login; the Collectables styling was not compared. This board has not been measured against the app.	
+15455-47132	partial	-	-	wave 84, 2026-12-11 (was no row): sign-up has no in-app build here: Casey ruled 2026-11-23 (round 187 Q3) that it keeps linking to skai.trade. This board has not been measured against the app.	
+15455-50249	partial	-	-	wave 84, 2026-12-11 (was no row): sign-up has no in-app build here: Casey ruled 2026-11-23 (round 187 Q3) that it keeps linking to skai.trade. This board has not been measured against the app.	
+15455-51754	partial	-	-	wave 84, 2026-12-11 (was no row): sign-up has no in-app build here: Casey ruled 2026-11-23 (round 187 Q3) that it keeps linking to skai.trade. This board has not been measured against the app.	
