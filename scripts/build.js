@@ -36,29 +36,21 @@ function runCommand(command, args, options = {}) {
 
     let stdout = "";
     let stderr = "";
-    // Both streams in arrival order. A failed dts pass that showed stderr alone
-    // gave only tsup's worker stack and "DTS Build error", never which file or
-    // why, so whatever tsup wrote to stdout is kept as well.
-    let combined = "";
 
     if (options.silent) {
       proc.stdout?.on("data", (data) => {
         stdout += data.toString();
-        combined += data.toString();
       });
       proc.stderr?.on("data", (data) => {
         stderr += data.toString();
-        combined += data.toString();
       });
     }
 
-    proc.on("close", (code, signal) => {
+    proc.on("close", (code) => {
       if (code === 0) {
         resolve({ stdout, stderr });
       } else {
-        const tail = combined.trimEnd().split("\n").slice(-80).join("\n");
-        const status = code ?? `signal ${signal}`;
-        reject(new Error(`${command} ${args.join(" ")} failed (${status})\n${tail}`));
+        reject(new Error(`Command failed with code ${code}\n${stderr}`));
       }
     });
 
@@ -124,11 +116,11 @@ async function build() {
     process.exit(0);
   } catch (error) {
     console.error(`\n  ${c.red}✗${c.reset} ${error.message}`);
-    // runCommand goes through a shell, so the banner gets the first line only,
-    // quoted, with nothing a shell would read as syntax. The full output is
-    // already printed above.
-    const headline = error.message.split("\n")[0].replace(/[^\w .:/@()-]/g, " ");
-    await runCommand("node", ["scripts/build-banner.js", "error", `"${headline}"`]).catch(() => {});
+    await runCommand("node", [
+      "scripts/build-banner.js",
+      "error",
+      error.message,
+    ]);
     process.exit(1);
   }
 }
