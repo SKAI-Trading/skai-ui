@@ -372,7 +372,10 @@ export function EmailVerificationModal({
                    The stroke does not change when a digit lands. On
                    2598:4532, 11225:180028 and 11229:188907 the five filled
                    cells keep Green Coal 100 and only the focused sixth one
-                   turns App/Green 300. Filled cells used to go #2DEDAD, the
+                   gets a stroke. The three OTP boards draw it App/Green 300;
+                   it is Sky Blue 300 (#56C7F3) here, as the login field's is,
+                   so every focused input on the sign-in path shares one
+                   colour (HQ-320). Filled cells used to go #2DEDAD, the
                    retired Alien Green that no board draws.
 
                    At 1440 that focused cell is input/primary-inputs
@@ -388,12 +391,12 @@ export function EmailVerificationModal({
                    records that state's width or shadow, so those keep the
                    1px. The border colour and the shadow share one
                    transition, so the ring and its shadow arrive with the
-                   green stroke rather than ahead of it. */
+                   blue stroke rather than ahead of it. */
                 className={cn(
                   "flex h-[72px] flex-1 min-w-0 items-center justify-center rounded-xl border bg-green-coal transition-[border-color,box-shadow] md:h-[76px] lg:h-[78px] lg:rounded-2xl",
                   localError
                     ? "border-[#FF4444]"
-                    : "border-green-coal-100 focus-within:border-skai-green lg:focus-within:shadow-[inset_0_0_0_0.5px_#17F9B4,0px_4px_12px_rgba(0,0,0,0.24)]"
+                    : "border-green-coal-100 focus-within:border-[#56C7F3] lg:focus-within:shadow-[inset_0_0_0_0.5px_#56C7F3,0px_4px_12px_rgba(0,0,0,0.24)]"
                 )}
               >
                 <input

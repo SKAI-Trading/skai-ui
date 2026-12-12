@@ -433,9 +433,12 @@ export function AuthModal({
                   Email address
                 </label>
               </div>
-              {/* Sign up's focused field draws an App Green ring: 1.5px #17F9B4
-                  over the resting 1px #123F3C, on both 10734:74431 and the
+              {/* Sign up's focused field is drawn with an App Green ring: 1.5px
+                  #17F9B4 over the resting 1px #123F3C, on both 10734:74431 and the
                   in-context 10734:74378, with Input hint (dark) under it.
+
+                  The build paints Sign up's ring Sky Blue too (HQ-320): the
+                  focus stroke is one colour across the sign-in path.
 
                   The login half is NOT measured, and saying so is the point of
                   this note. Every August Login board draws the field at rest -
@@ -448,7 +451,7 @@ export function AuthModal({
                 className={cn(
                   FIELD_BOX,
                   isSignup
-                    ? "focus-within:shadow-[inset_0_0_0_1.5px_#17F9B4,0px_4px_12px_rgba(0,0,0,0.24)]"
+                    ? "focus-within:shadow-[inset_0_0_0_1.5px_#56C7F3,0px_4px_12px_rgba(0,0,0,0.24)]"
                     : "focus-within:shadow-[inset_0_0_0_1.5px_#56C7F3]",
                 )}
               >

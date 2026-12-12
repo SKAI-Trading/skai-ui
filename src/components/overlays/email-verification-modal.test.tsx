@@ -73,7 +73,7 @@ describe("email verification modal, Temporary landing boards", () => {
     expect(line.querySelectorAll("span")).toHaveLength(1);
   });
 
-  it("keeps a filled cell on Green Coal 100 and strokes only the focused one App/Green 300", async () => {
+  it("keeps a filled cell on Green Coal 100 and strokes only the focused one Sky Blue 300", async () => {
     const user = userEvent.setup();
     renderModal();
     await user.type(screen.getByLabelText("Digit 1"), "1");
@@ -81,13 +81,14 @@ describe("email verification modal, Temporary landing boards", () => {
 
     const filled = classesOf(cellOf(1));
     expect(filled).toContain("border-green-coal-100");
-    expect(filled).toContain("focus-within:border-skai-green");
+    expect(filled).toContain("focus-within:border-[#56C7F3]");
+    expect(filled.join(" ")).not.toMatch(/skai-green/);
     expect(filled.join(" ")).not.toMatch(/2DEDAD/i);
 
     for (let i = 1; i <= 6; i += 1) {
       const cell = classesOf(cellOf(i));
       expect(cell).toContain("border-green-coal-100");
-      expect(cell).toContain("focus-within:border-skai-green");
+      expect(cell).toContain("focus-within:border-[#56C7F3]");
       expect(cell).toEqual(expect.arrayContaining(["bg-green-coal", "rounded-xl", "lg:rounded-2xl"]));
     }
     expect(document.body.innerHTML).not.toMatch(/2DEDAD/i);
@@ -155,7 +156,7 @@ describe("email verification modal, Temporary landing boards", () => {
  * two the onboarding boards left unrecorded.
  */
 describe("email verification modal, Collectables boards at 1440", () => {
-  const ACTIVE_RING = "lg:focus-within:shadow-[inset_0_0_0_0.5px_#17F9B4,0px_4px_12px_rgba(0,0,0,0.24)]";
+  const ACTIVE_RING = "lg:focus-within:shadow-[inset_0_0_0_0.5px_#56C7F3,0px_4px_12px_rgba(0,0,0,0.24)]";
 
   it("tracks the 18/24 description at -4% of 18 from lg, and keeps -0.56 on the 14 below it", () => {
     renderModal();
