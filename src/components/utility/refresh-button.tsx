@@ -10,8 +10,10 @@
  *   - it spins while the read is in flight, and on to the end of the turn it
  *     is in, so even an instant read shows one whole loop and the glyph never
  *     snaps back mid-rotation (report 538d325d asked for one turn, then a stop);
- *   - a read that has not answered in 20 s counts as failed, so no refresh
- *     spins forever on a read with no deadline of its own (538d325d);
+ *   - it waits on the read for as long as the read takes. It sets no deadline
+ *     of its own: how long a read may run is the caller's to know (an AI
+ *     re-ask legitimately runs past half a minute), so a caller whose reads
+ *     have no bound of their own gives them one before handing them over;
  *   - it is disabled for that time, so a second press cannot start a second read;
  *   - when the read settles it shows a tick, or a warning when it failed, and
  *     says the same to screen readers;
@@ -57,29 +59,11 @@ export function refreshFailed(value: unknown): boolean {
  */
 export const REFRESH_SPIN_TURN_MS = 1000;
 
-/**
- * How long a read may run before the button stops waiting on it. A refresh
- * that waits on several reads waits on the slowest, and a read with no
- * deadline of its own that never answers used to hold the spin forever
- * (report 538d325d, HQ-522).
- */
-export const REFRESH_TIMEOUT_MS = 20_000;
-
-/** What a read that outran its deadline fails with, for `onFailed`. */
-export class RefreshTimeoutError extends Error {
-  constructor(ms: number) {
-    super(`The read did not answer within ${ms} ms`);
-    this.name = "RefreshTimeoutError";
-  }
-}
-
 export interface UseRefreshActionOptions {
   /** How long the tick stays after a good read. */
   succeededMs?: number;
   /** How long the warning stays after a failed one. */
   failedMs?: number;
-  /** How long a read may run before it counts as failed. */
-  timeoutMs?: number;
   onFailed?: (error: unknown) => void;
 }
 
@@ -104,12 +88,10 @@ function prefersReducedMotion(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-type Outcome = { kind: "value"; value: unknown } | { kind: "error"; error: unknown } | { kind: "timeout" };
-
 /** The state behind <RefreshButton>, for a control that draws itself. */
 export function useRefreshAction(
   onRefresh: () => unknown,
-  { succeededMs = 1500, failedMs = 4000, timeoutMs = REFRESH_TIMEOUT_MS, onFailed }: UseRefreshActionOptions = {},
+  { succeededMs = 1500, failedMs = 4000, onFailed }: UseRefreshActionOptions = {},
 ): RefreshAction {
   const [status, setStatus] = React.useState<RefreshStatus>("idle");
   const [spinning, setSpinning] = React.useState(false);
@@ -120,11 +102,9 @@ export function useRefreshAction(
   const turnTimer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
   /** When the glyph started turning, or null while it is still. */
   const spinStartedAt = React.useRef<number | null>(null);
-  /** Counts presses, so a read that lands late never speaks over a newer one. */
-  const generation = React.useRef(0);
   const mounted = React.useRef(true);
-  const latest = React.useRef({ onRefresh, onFailed, succeededMs, failedMs, timeoutMs });
-  latest.current = { onRefresh, onFailed, succeededMs, failedMs, timeoutMs };
+  const latest = React.useRef({ onRefresh, onFailed, succeededMs, failedMs });
+  latest.current = { onRefresh, onFailed, succeededMs, failedMs };
 
   React.useEffect(() => {
     mounted.current = true;
@@ -143,57 +123,20 @@ export function useRefreshAction(
     if (turnTimer.current) clearTimeout(turnTimer.current);
     turnTimer.current = null;
     spinStartedAt.current ??= Date.now();
-    const gen = ++generation.current;
     setStatus("refreshing");
     setSpinning(true);
 
-    // Called here, not after an await, so a press that throws is a failed read
-    // and the read starts on the press itself.
-    let read: Promise<unknown>;
-    try {
-      read = Promise.resolve(latest.current.onRefresh());
-    } catch (err) {
-      read = Promise.reject(err);
-    }
-    const settled: Promise<Outcome> = read.then(
-      (value) => ({ kind: "value", value }),
-      (error) => ({ kind: "error", error }),
-    );
-
     const run = (async () => {
-      let deadline: ReturnType<typeof setTimeout> | undefined;
-      const ms = latest.current.timeoutMs;
-      const outcome = await Promise.race<Outcome>([
-        settled,
-        new Promise<Outcome>((resolve) => {
-          deadline = setTimeout(() => resolve({ kind: "timeout" }), ms);
-        }),
-      ]);
-      clearTimeout(deadline);
-
       let ok: boolean;
       let error: unknown;
-      if (outcome.kind === "value") {
-        ok = !refreshFailed(outcome.value);
-        if (!ok) error = outcome.value;
-      } else if (outcome.kind === "error") {
+      try {
+        const value = await latest.current.onRefresh();
+        ok = !refreshFailed(value);
+        if (!ok) error = value;
+      } catch (err) {
         ok = false;
-        error = outcome.error;
-      } else {
-        ok = false;
-        error = new RefreshTimeoutError(ms);
-        // The read is still out. If it lands and works before another press,
-        // the figures on screen are from it, so the tooltip says when; the
-        // warning already shown stays, since this press did not get its answer.
-        void settled.then((late) => {
-          if (!mounted.current || generation.current !== gen) return;
-          if (late.kind === "value" && !refreshFailed(late.value)) {
-            setLastFailed(false);
-            setLastSucceededAt(new Date());
-          }
-        });
+        error = err;
       }
-
       running.current = null;
       if (!ok) latest.current.onFailed?.(error);
       if (!mounted.current) return ok;
@@ -266,8 +209,6 @@ export interface RefreshButtonProps
   iconClassName?: string;
   succeededMs?: number;
   failedMs?: number;
-  /** How long the read may run before it counts as failed (default 20 s). */
-  timeoutMs?: number;
   onRefreshFailed?: (error: unknown) => void;
 }
 
@@ -291,7 +232,6 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
       iconClassName,
       succeededMs,
       failedMs,
-      timeoutMs,
       onRefreshFailed,
       className,
       disabled,
@@ -303,7 +243,6 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
     const { status, refreshing, spinning, refresh, lastSucceededAt, lastFailed } = useRefreshAction(onRefresh, {
       succeededMs,
       failedMs,
-      timeoutMs,
       onFailed: onRefreshFailed,
     });
 

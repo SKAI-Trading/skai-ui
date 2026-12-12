@@ -214,8 +214,7 @@ describe("RefreshButton", () => {
 
 // Report 538d325d (HQ-522): the portfolio's refresh "just keeps spinning and
 // does not confirm with a white checkmark", and the reporter asked for one
-// turn, then a stop. The Holdings read waits on five reads, some with no
-// deadline of their own, so one that never answers held the spin forever.
+// turn, then a stop.
 describe("RefreshButton turns once, then confirms", () => {
   it("finishes the turn it is in before the tick shows, however fast the read", async () => {
     vi.useFakeTimers();
@@ -316,85 +315,31 @@ describe("RefreshButton turns once, then confirms", () => {
     expect(icon()).toHaveClass("text-skai-red");
   });
 
-  it("gives up on a read that never answers, and says it could not refresh", async () => {
+  // HQ-522 review: a blanket 20 s deadline turned the AI advisor's refresh red
+  // while its re-asks (two waits of up to 15 s each) were still legitimately
+  // out. The button sets no deadline; a caller bounds reads that have none.
+  it("waits on a slow read for as long as it takes, with no deadline of its own", async () => {
     vi.useFakeTimers();
     const onRefreshFailed = vi.fn();
-    const never = new Promise(() => {});
-    render(<RefreshButton onRefresh={() => never} timeoutMs={20_000} onRefreshFailed={onRefreshFailed} />);
-
-    fireEvent.click(button());
-    await act(async () => {
-      vi.advanceTimersByTime(19_999);
-    });
-    expect(button()).toHaveAttribute("data-status", "refreshing");
-    expect(icon()).toHaveClass("animate-spin");
-
-    await act(async () => {
-      vi.advanceTimersByTime(1);
-    });
-    expect(button()).toHaveAttribute("data-status", "failed");
-    expect(button()).not.toBeDisabled();
-    expect(status()).toHaveTextContent("Couldn't refresh");
-    expect(onRefreshFailed).toHaveBeenCalledWith(expect.objectContaining({ name: "RefreshTimeoutError" }));
-    // 20 s is a whole number of turns, so the warning shows straight away.
-    expect(icon()).not.toHaveClass("animate-spin");
-    expect(icon()).toHaveAttribute("data-icon", "failed");
-  });
-
-  it("lets a press after the deadline start a new read", async () => {
-    vi.useFakeTimers();
-    const onRefresh = vi.fn(() => new Promise(() => {}));
-    render(<RefreshButton onRefresh={onRefresh} timeoutMs={5_000} />);
-
-    fireEvent.click(button());
-    await act(async () => {
-      vi.advanceTimersByTime(5_000);
-    });
-    fireEvent.click(button());
-    expect(onRefresh).toHaveBeenCalledTimes(2);
-    expect(button()).toHaveAttribute("data-status", "refreshing");
-  });
-
-  it("records a read that lands after the deadline in the tooltip, without a tick it did not earn", async () => {
-    vi.useFakeTimers();
     const read = deferred();
-    render(<RefreshButton onRefresh={() => read.promise} timeoutMs={5_000} />);
+    render(<RefreshButton onRefresh={() => read.promise} onRefreshFailed={onRefreshFailed} />);
 
     fireEvent.click(button());
     await act(async () => {
-      vi.advanceTimersByTime(5_000);
+      vi.advanceTimersByTime(45_000);
     });
-    expect(button().getAttribute("title")).toMatch(/^Couldn't refresh/);
+    expect(button()).toHaveAttribute("data-status", "refreshing");
+    expect(button()).toBeDisabled();
+    expect(icon()).toHaveClass("animate-spin");
+    expect(onRefreshFailed).not.toHaveBeenCalled();
 
     await act(async () => {
       read.resolve(undefined);
     });
-    expect(button().getAttribute("title")).toMatch(/^Updated /);
-    expect(button()).toHaveAttribute("data-status", "failed");
-  });
-
-  it("ignores a late read once a newer press has started its own", async () => {
-    vi.useFakeTimers();
-    const first = deferred();
-    const second = deferred();
-    const reads = [first, second];
-    render(<RefreshButton onRefresh={() => reads.shift()!.promise} timeoutMs={5_000} />);
-
-    fireEvent.click(button());
-    await act(async () => {
-      vi.advanceTimersByTime(5_000);
-    });
-    fireEvent.click(button());
-    await act(async () => {
-      first.resolve(undefined);
-    });
-    // The second read is still out; the first landing late does not end it.
-    expect(button()).toHaveAttribute("data-status", "refreshing");
-    expect(button().getAttribute("title")).toBe("Refreshing…");
-    await act(async () => {
-      second.resolve(undefined);
-    });
+    // 45 s is a whole number of turns, so the tick shows at once.
     expect(button()).toHaveAttribute("data-status", "succeeded");
+    expect(icon()).toHaveAttribute("data-icon", "succeeded");
+    expect(onRefreshFailed).not.toHaveBeenCalled();
   });
 
   it("does not hold the glyph for a turn when motion is reduced", async () => {
