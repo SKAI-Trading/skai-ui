@@ -1,5 +1,10 @@
 # Create AWS Infrastructure for Storybook
 # Creates S3 bucket, CloudFront distribution, and Route53 records
+#
+# Retired. This built storybook.skai.trade (bucket skai-storybook, distribution
+# ET8L6FJV9D86M), whose last deploy was 2026-02-01. Storybook now ships to
+# docs.skai.trade/ui/ through deploy-storybook.ps1 and the storybook surface
+# pipeline, so running this again only stands up a second, unmaintained copy.
 
 param(
     [switch]$DryRun
