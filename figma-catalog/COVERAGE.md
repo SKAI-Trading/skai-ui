@@ -24,8 +24,8 @@ This file carries no run date, so it is byte-identical whenever its inputs are. 
 | Status of the matched frames | count | % of genuine |
 |---|---:|---:|
 | `done` | 2452 | 72.0% |
-| `partial` | 627 | 18.4% |
-| `not-started` | 76 | 2.2% |
+| `partial` | 674 | 19.8% |
+| `not-started` | 29 | 0.9% |
 | `blocked-on-backend` | 146 | 4.3% |
 | `frame-defect` | 0 | 0.0% |
 | `furniture` (catalog says furniture, this script says genuine) | 5 | 0.1% |
@@ -86,7 +86,7 @@ Read the caveat section before quoting that. It is not 72.0% measured parity.
 | ✅ Predict | in-scope | 284 | 30 | 189 | 189 | 126 | 62 | 0 | 1 | 0 | 100.0% |
 | ✅ Wallet 2 | in-scope | 210 | 23 | 175 | 156 | 37 | 119 | 0 | 0 | 19 | 89.1% |
 | ✅ Wallet 1 | in-scope | 178 | 11 | 151 | 151 | 151 | 0 | 0 | 0 | 0 | 100.0% |
-| 🚧 Collectables | in-scope | 179 | 58 | 121 | 74 | 0 | 0 | 74 | 0 | 47 | 61.2% |
+| 🚧 Collectables | in-scope | 179 | 58 | 121 | 74 | 0 | 47 | 27 | 0 | 47 | 61.2% |
 | ✅ Onboarding and Authentication | in-scope | 151 | 27 | 94 | 94 | 91 | 3 | 0 | 0 | 0 | 100.0% |
 | ✅ Starbound - Skai originals | in-scope | 62 | 18 | 43 | 43 | 42 | 0 | 0 | 0 | 0 | 100.0% |
 | 🌎 Cover Images - Skai Originals | in-scope | 44 | 2 | 42 | 42 | 42 | 0 | 0 | 0 | 0 | 100.0% |
