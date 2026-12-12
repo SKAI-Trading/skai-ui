@@ -28,7 +28,10 @@
  * tables keep the order they are given in, exactly as before, and every batch
  * table comes after them, lowest HQ number first. So a batch's line stands
  * where it would have stood had the batch appended it to the shared table, and
- * a later batch's line on the same frame wins over an earlier batch's.
+ * a later batch's line on the same frame wins over an earlier batch's. The
+ * cost: a line appended to the shared table later does not beat a batch's line
+ * on the same frame. batchOverrides lists each frame where that can bite, and
+ * coverage.mjs prints them.
  */
 
 /** The tag a batch's table carries: the HQ item that wrote it. */
@@ -71,4 +74,33 @@ export function orderTables(tables) {
     .filter((t) => t.tag)
     .sort((a, b) => tagNumber(a.tag) - tagNumber(b.tag) || (a.file < b.file ? -1 : a.file > b.file ? 1 : 0));
   return [...shared, ...batches];
+}
+
+/**
+ * The frames a batch's table decides over a different verdict in a live shared
+ * table: the one place the order above departs from "the later line wins". A
+ * line appended to the shared table after the batch's table was written still
+ * loses to the batch's line, so coverage.mjs reports every such frame and
+ * nobody has to remember the rule.
+ *
+ * `tables` are the tables in the order they applied, each { file, tag,
+ * retired, lines: [[key, verdict], ...] }; `merged` maps each key to the
+ * { verdict, file } that won (coverage.mjs mergeVerdicts). Returns one entry
+ * per batch table that decides any such frame, in table order: { file, frames:
+ * [{ key, verdict, shared, sharedFile }] }, where `shared` is the frame's last
+ * verdict in a live shared table. A retired table's line, which only ever
+ * fills, is no override, nor is a batch line that agrees with the shared one.
+ */
+export function batchOverrides(tables, merged) {
+  const lastShared = new Map();
+  for (const t of tables)
+    if (!t.tag && !t.retired) for (const [key, verdict] of t.lines) lastShared.set(key, { verdict, file: t.file });
+  const byFile = new Map(tables.filter((t) => t.tag).map((t) => [t.file, []]));
+  for (const [key, rec] of merged) {
+    const frames = byFile.get(rec.file);
+    const shared = lastShared.get(key);
+    if (frames && shared && shared.verdict !== rec.verdict)
+      frames.push({ key, verdict: rec.verdict, shared: shared.verdict, sharedFile: shared.file });
+  }
+  return [...byFile].filter(([, frames]) => frames.length > 0).map(([file, frames]) => ({ file, frames }));
 }

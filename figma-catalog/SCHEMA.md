@@ -729,6 +729,11 @@ a line appended to the shared table later does **not** beat a batch table's line
 same frame. To record a newer verdict for a frame a batch table names, write it in a
 newer batch table, or fold the batch table into the shared one first (append its lines
 at the end of `vverify.<section>.tsv` and delete the batch file; the result is the same).
+So nobody has to remember this, `coverage.mjs` prints every frame a batch table decides
+over a different verdict in its section's shared table, on stderr, one line a frame
+(the batch file, the node, its verdict and the shared verdict it beat), and COVERAGE.md
+names each such batch file with its count. A batch line that agrees with the shared
+table's last line, or decides a frame no shared table names, is not reported.
 
 `coverage.mjs --self-test` and `apply-verify.mjs --self-test` pin the binding and the
 order.

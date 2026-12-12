@@ -66,7 +66,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { bindTable, orderTables } from "./vverify-tables.mjs";
+import { batchOverrides, bindTable, orderTables } from "./vverify-tables.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const LIVE = path.join(DIR, "live");
@@ -319,6 +319,13 @@ if (process.argv.includes("--self-test")) {
     return { file, tag: b.tag, retired: !LIVE_SECS.has(b.section) && RETIRED_SECS.has(b.section), lines };
   };
   const merged = (files, key) => mergeVerdicts(orderTables(files)).get(key)?.verdict;
+  // What batchOverrides reports for these tables, as "<batch file> <key> <verdict>><shared verdict>@<shared file>" lines.
+  const overrides = (files) => {
+    const ordered = orderTables(files);
+    return batchOverrides(ordered, mergeVerdicts(ordered))
+      .flatMap((o) => o.frames.map((fr) => `${o.file} ${fr.key} ${fr.verdict}>${fr.shared}@${fr.sharedFile}`))
+      .join("\n");
+  };
   const batches = [
     ["a section's shared table binds as before", binds("vverify.wallet-2.tsv", "wallet-2", null)],
     ["a batch's table binds to its section", binds("vverify.wallet-2.HQ-1911.tsv", "wallet-2", "HQ-1911")],
@@ -366,6 +373,31 @@ if (process.argv.includes("--self-test")) {
       "a retired section's batch table only fills, as its shared table does",
       merged([table("vverify.trench.HQ-9.tsv", [["W|1-2", "deferred"]]), table("vverify.trade-2.tsv", [["W|1-2", "match"]])], "W|1-2") === "match" &&
         merged([table("vverify.trench.HQ-9.tsv", [["W|5-6", "deferred"]]), table("vverify.trade-2.tsv", [["W|1-2", "match"]])], "W|5-6") === "deferred",
+    ],
+    [
+      "a batch line over a different shared verdict is reported, with both verdicts",
+      overrides([table("vverify.wallet-2.HQ-1911.tsv", [["W|1-2", "match"]]), table("vverify.wallet-2.tsv", [["W|1-2", "match"], ["W|1-2", "partial"]])]) ===
+        "vverify.wallet-2.HQ-1911.tsv W|1-2 match>partial@vverify.wallet-2.tsv",
+    ],
+    [
+      "...not when it agrees with the shared table's last line",
+      overrides([table("vverify.wallet-2.HQ-1911.tsv", [["W|1-2", "partial"]]), table("vverify.wallet-2.tsv", [["W|1-2", "match"], ["W|1-2", "partial"]])]) === "",
+    ],
+    [
+      "...nor for a frame no shared table names, nor one a later batch decides",
+      overrides([
+        table("vverify.wallet-2.HQ-30.tsv", [["W|1-2", "partial"], ["W|3-4", "match"]]),
+        table("vverify.wallet-2.HQ-40.tsv", [["W|1-2", "match"]]),
+        table("vverify.wallet-2.tsv", [["W|1-2", "match"]]),
+      ]) === "",
+    ],
+    [
+      "...nor over a retired table's line, which only ever fills",
+      overrides([table("vverify.wallet-2.HQ-5.tsv", [["W|1-2", "match"]]), table("vverify.trench.tsv", [["W|1-2", "partial"]])]) === "",
+    ],
+    [
+      "...and with no batch table there is nothing to report",
+      overrides([table("vverify.wallet-2.tsv", [["W|1-2", "partial"]]), table("vverify.trade-2.tsv", [["W|1-2", "match"]])]) === "",
     ],
   ];
   let bok = 0;
@@ -806,6 +838,8 @@ const visual = new Map();
 const visualUnmapped = [];
 /** Per retired table: how many active lines it holds, and how many frames it won. */
 const visualRetired = [];
+/** Per batch table: the frames it decides over a different verdict in a live shared table (vverify-tables.mjs batchOverrides). */
+const visualBatchOverrides = [];
 {
   const pagesJson = JSON.parse(fs.readFileSync(path.join(DIR, "pages.json"), "utf8"));
   const sectionFile = new Map();
@@ -827,7 +861,7 @@ const visualRetired = [];
     }
     bound.push({ file: f, tag: b.tag, section: b.section });
   }
-  for (const { file: f, section } of orderTables(bound)) {
+  for (const { file: f, section, tag } of orderTables(bound)) {
     // A live section wins the name: a section listed on a page is never retired.
     const retired = !sectionFile.has(section) && retiredFile.has(section);
     const fk = sectionFile.get(section) || retiredFile.get(section);
@@ -848,7 +882,7 @@ const visualRetired = [];
       }
       lines.push([`${fk}|${normId(node)}`, v]);
     }
-    tables.push({ file: f, retired, lines });
+    tables.push({ file: f, tag, retired, lines });
   }
   const merged = mergeVerdicts(tables);
   for (const [key, rec] of merged) {
@@ -864,6 +898,22 @@ const visualRetired = [];
           `They count here, but apply-verify.mjs reads no retired table, so registry.json does not carry them. ` +
           `Move each re-opened line into the live frame's own vverify table.`,
       );
+  }
+  // A batch's table applies after every shared table, so a line appended to the
+  // shared table later does not beat it. Say so for every frame where that
+  // decides the verdict, rather than leave anyone to remember it.
+  visualBatchOverrides.push(...batchOverrides(tables, merged));
+  if (visualBatchOverrides.length) {
+    const n = visualBatchOverrides.reduce((a, o) => a + o.frames.length, 0);
+    console.error(
+      `coverage.mjs — ${n} frame(s) take their visual verdict from a batch's own table over a different verdict in their section's shared table. ` +
+        `A batch's table applies after every shared table, so a line appended to the shared table later does NOT change these frames. ` +
+        `To correct one, write the line in a newer batch's table, or append the batch table's lines to the end of the shared table and ` +
+        `delete the batch table (SCHEMA.md, "vverify tables"):`,
+    );
+    for (const o of visualBatchOverrides)
+      for (const fr of o.frames)
+        console.error(`  ${o.file} ${fr.key.split("|")[1]}: ${fr.verdict}, over ${fr.shared} in ${fr.sharedFile}`);
   }
 }
 
@@ -1341,7 +1391,7 @@ if (rollup.frameDefectsOut || rollup.frameDefectUncited.length) {
   );
 }
 P();
-P(`**${rollup.verified} of those ${rollup.done} (${pct(rollup.verified, rollup.genuine)}% of scope) carry a visual verdict of \`match\` from a vverify.<section>.tsv row — somebody compared the build to the Figma frame.** The other ${rollup.done - rollup.verified} are \`done\` by a status row alone, which is a claim about code mapping, not a measurement. ${rollup.visuallyDowngraded} frames whose status rows claimed more than their visual verdict supports are counted at the verdict, the same rule apply-verify.mjs applies to registry.json (partial/deferred pulls \`done\` to \`partial\`; not-wired forces \`not-started\`). Until 2026-09-09 this tally ignored the verdicts entirely${rollup.visualUnmapped.length ? `; ${rollup.visualUnmapped.map((f) => "`" + f + "`").join(", ")} map to no page in pages.json and are not applied` : ""}${rollup.visualRetired.length ? `; ${rollup.visualRetired.map((r) => "`" + r.file + "`").join(", ")} belong to retired sections and bind through pages.json \`retiredSections\` at the lowest precedence — ${rollup.visualRetired.reduce((a, r) => a + r.activeLines, 0)} active line(s) between them, deciding ${rollup.visualRetired.reduce((a, r) => a + r.framesWon, 0)} frame(s)` : ""}.`);
+P(`**${rollup.verified} of those ${rollup.done} (${pct(rollup.verified, rollup.genuine)}% of scope) carry a visual verdict of \`match\` from a vverify.<section>.tsv row — somebody compared the build to the Figma frame.** The other ${rollup.done - rollup.verified} are \`done\` by a status row alone, which is a claim about code mapping, not a measurement. ${rollup.visuallyDowngraded} frames whose status rows claimed more than their visual verdict supports are counted at the verdict, the same rule apply-verify.mjs applies to registry.json (partial/deferred pulls \`done\` to \`partial\`; not-wired forces \`not-started\`). Until 2026-09-09 this tally ignored the verdicts entirely${rollup.visualUnmapped.length ? `; ${rollup.visualUnmapped.map((f) => "`" + f + "`").join(", ")} map to no page in pages.json and are not applied` : ""}${rollup.visualRetired.length ? `; ${rollup.visualRetired.map((r) => "`" + r.file + "`").join(", ")} belong to retired sections and bind through pages.json \`retiredSections\` at the lowest precedence — ${rollup.visualRetired.reduce((a, r) => a + r.activeLines, 0)} active line(s) between them, deciding ${rollup.visualRetired.reduce((a, r) => a + r.framesWon, 0)} frame(s)` : ""}${visualBatchOverrides.length ? `; ${visualBatchOverrides.reduce((a, o) => a + o.frames.length, 0)} frame(s) take their verdict from a batch's own table over a different verdict in their section's shared table (${visualBatchOverrides.map((o) => "`" + o.file + "` " + o.frames.length).join(", ")}): a batch's table applies after every shared table, so a line appended to the shared table later does not change them (SCHEMA.md, "vverify tables")` : ""}.`);
 P();
 
 P(`## Out of the roll-up`);
