@@ -299,6 +299,20 @@ How a script's result is packed to fit under the 20 KB cut, and how each part of
 [lib/TRANSPORT.md](lib/TRANSPORT.md). Tokens are synced by `figma:tokens -- library-script` and `library-ingest`
 (the library read), under the same budget and ledger.
 
+### The REST path
+
+With a Figma personal access token in `FIGMA_TOKEN`, `figma/rest.mjs` reads frames straight from Figma's REST API.
+This is the one script here that calls Figma itself. It needs no `use_figma`, has no 20 KB cut, and does not count
+against the daily budget above. It paces itself to Figma's per-minute limit instead.
+
+```bash
+FIGMA_TOKEN=... npm run figma:sync -- rest-fetch --file mhF3BkzlTaGiLzJ7kvpmVc --nodes 2745:3552
+```
+
+The REST path stores specs in the same files, marked `"src": "rest"`. `rest-render` saves reference PNGs, and
+`rest-parity` compares REST-built specs with the stored plugin-built ones. How it works, and where REST and the
+plugin can differ, is in [lib/TRANSPORT.md](lib/TRANSPORT.md#the-rest-path-figmarestmjs).
+
 ## Rules
 
 - **Never edit `store/`, `tokens/`, `ledger/` or `assets/` by hand.** The scripts write them. Every spec carries a

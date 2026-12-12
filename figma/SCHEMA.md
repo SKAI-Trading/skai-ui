@@ -25,7 +25,9 @@ figma/
   store/<fileKey>/<node>.json one frame spec per catalogued frame; <node> uses "-" (7710-91527.json),
                               and an instance path's ";" becomes "_"
   store/<fileKey>/<node>/<part>.json   the split-off parts of a frame over 60 KB (see Depth), named the same way
-  store/index.json            every stored frame and part: page, name, size, hash, syncedAt, bytes, path (+ stale, partOf)
+  store/<fileKey>/png/        reference renders from rest-render: <node>.png and index.json, a local cache git ignores
+  store/index.json            every stored frame and part: page, name, size, hash, syncedAt, bytes, path (+ stale, partOf,
+                              src, lastModified)
   store/sync-state.json       sync's working state: each frame's last live hash, transfers part-way
   tokens/variables.json       every variable of the library file, plus any the frames use that it lacks, resolved,
                               and the collections they come from
@@ -40,9 +42,12 @@ figma/
   ledger/calls.jsonl          one line per Figma call the CLIs made, sync and tokens alike (see the budget)
   lib/                        shared code: canonical.mjs (canonical JSON, FNV-1a 64), plugin-builder.js (the spec
                               builder and drivers that run inside Figma), pack.mjs (tracked set, planning, scripts),
-                              ledger.mjs, render.mjs (figma:spec output), tokens-*.mjs; fixtures/ for the self-tests
-  lib/TRANSPORT.md            how a script and its result travel through use_figma, and the 20 KB result cut
+                              ledger.mjs, render.mjs (figma:spec output), tokens-*.mjs, rest-map.js (a REST node tree
+                              through the same builder); fixtures/ for the self-tests
+  lib/TRANSPORT.md            how a script and its result travel through use_figma, and the 20 KB result cut; the REST path
   sync.mjs  read.mjs  tokens.mjs   the three CLIs (npm run figma:sync | figma:spec | figma:find | figma:tokens)
+  rest.mjs                    the REST path (rest-fetch, rest-render, rest-parity), also run as figma:sync -- rest-*
+  test/rest.test.mjs          its tests: node --test figma/test/rest.test.mjs
 ```
 
 Everything under `store/`, `tokens/`, `assets/` and `ledger/` is written ONLY by the scripts. Never edit it by hand.
@@ -63,7 +68,10 @@ Everything under `store/`, `tokens/`, `assets/` and `ledger/` is written ONLY by
 ```
 
 A split part's spec (see Depth) has the same header, its `name` is the part's layer name, and it adds
-`"partOf": "<frame key>"`. The file is written a header field per line, then the tree one node per line, each child
+`"partOf": "<frame key>"`. A spec built from Figma's REST API (`rest.mjs rest-fetch`, see
+[lib/TRANSPORT.md](lib/TRANSPORT.md#the-rest-path-figmarestmjs)) adds `"src": "rest"` and the file's
+`"lastModified"`, in its header and in its index entry. A spec with no `src` was built by the plugin. The hash pass
+leaves a `src: "rest"` entry alone, and `rest-fetch` checks it against the file's `lastModified` instead. The file is written a header field per line, then the tree one node per line, each child
 one space deeper than its parent, with LF line endings, so a sync's diff reads node by node. Parse it as JSON; do
 not depend on that layout.
 
@@ -318,6 +326,9 @@ Every Figma call is appended BEFORE its result is ingested, one JSON object per 
   "ok": false` and the note.
 - Lines written before the ledger was shared may carry `sum` instead of `nonce`, or `failed: true`; readers take a
   `sum` as the nonce.
+- `kind: "rest"` is a REST API call (`rest.mjs`): one line per request, retries and probes included, with a `note`
+  naming it. It is recorded but not counted against the daily cap, which models use_figma's. Figma limits REST calls
+  separately, per minute, and `rest.mjs` paces them itself.
 
 A line that does not parse counts as one call, against every day. The daily cap (default 120, `FIGMA_DAILY_BUDGET`, a
 whole number) sums `calls` over the UTC day's lines; every command that plans a call refuses to plan past it (sync

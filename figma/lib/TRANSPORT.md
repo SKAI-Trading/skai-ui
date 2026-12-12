@@ -197,3 +197,130 @@ The mutations that were planted and killed are listed in the lane log. Worth try
 `figma.io.write(path, data)` is listed in the use_figma typings as writing "image/data to be returned in tool
 response". It might return data outside the 20 KB cut. It is a write API, and trying it costs a call, so nothing here
 uses it.
+
+## The REST path (`figma/rest.mjs`)
+
+Everything above is about use_figma, which costs one of the seat's 200 calls a day per script and cuts each result
+at 20 KB. The REST path reads the same frames from Figma's REST API with a personal access token instead. It has no
+result cut and no daily cap for a Dev or Full seat, and it needs no Claude session. It sits beside use_figma. It does
+not replace it: a store can hold specs from both, and every reader reads them the same way.
+
+```bash
+FIGMA_TOKEN=... node figma/rest.mjs rest-fetch --frames frames.json      # [{"fileKey": "...", "node": "123:456"}, ...]
+FIGMA_TOKEN=... node figma/rest.mjs rest-fetch --file <fileKey> --nodes 2745:3552,2745:3600
+FIGMA_TOKEN=... node figma/rest.mjs rest-render --file <fileKey> --nodes 2745:3552
+FIGMA_TOKEN=... node figma/rest.mjs rest-parity --sample 10 --out parity.md
+```
+
+`npm run figma:sync -- rest-fetch ...` runs the same code. The token is read from `FIGMA_TOKEN` and nowhere else. It
+is sent in the `X-Figma-Token` header to `api.figma.com` only, and is never printed, logged or written: every line
+the CLI prints passes through a filter that blanks it. It needs the `file_content:read` scope.
+
+### rest-fetch
+
+1. Frames are grouped by file and asked for 5 at a time: `GET /v1/files/<key>/nodes?ids=<a,b,c,d,e>`
+   (`--per-call` changes the 5, up to 50). The response gives each node's `document`, with the `components`,
+   `componentSets` and `styles` maps for it, and the file's `lastModified` and `version`.
+2. `lib/rest-map.js` builds each frame. It does not write the store's short keys a second time. It presents each REST
+   node through the Plugin API fields `lib/plugin-builder.js` reads, and runs that same `specBuilder` in Node. So the
+   keys, the defaults left out, the rounding, the 60 KB split and the hash are the plugin path's by construction.
+3. Token names: a style's name comes from the response's `styles` map. A variable's name comes from
+   `tokens/variables.json`, matched by its alias id, or by the library key inside it (`VariableID:<key>/<n>`). A text
+   style's values come from `tokens/text-styles.json`, matched by key and then by a unique name. A variable that
+   `tokens/` does not hold is written as its id, as the plugin writes one it cannot resolve.
+4. Each frame is stored by `sync.mjs storeFrame`, the writer `extract-ingest` uses: `store/<fileKey>/<node>.json`, its
+   split parts, `store/index.json`. The spec header and the index entry also carry `"src": "rest"` and the file's
+   `"lastModified"`. A transfer part-way for that frame in `sync-state.json` is dropped, since the frame is now
+   stored. `live` is left alone: a REST spec has no plugin hash to record there.
+5. Each request writes one ledger line before its body is used, shaped as an extract line:
+   `{"at", "day", "kind": "rest", "file", "calls": 1, "frames", "nonce", "ok", "note"}`. The note is `nodes`, `probe`,
+   `images` or `parity`, plus the HTTP status when the call failed. The daily budget (`FIGMA_DAILY_BUDGET`) does not
+   count `kind: "rest"` lines (`lib/ledger.mjs callsOn`). That budget models use_figma's daily cap, and Figma limits
+   REST calls separately, per minute.
+
+Which frames it skips (`--force` skips none):
+
+- A frame with a plugin-built spec that is not stale stays as it is. The plugin hash pass is what checks those.
+- A frame whose REST spec is not stale stays while its file's `lastModified` has not moved. One small call per file
+  (`GET .../nodes?ids=<one frame>&depth=1`) reads the current `lastModified` before anything else is asked for. That
+  call is made only when the run names such a frame.
+- Every other frame is fetched: one with no spec, a stale one, or one whose spec file is missing.
+
+The stale check, split by source: `hash-ingest` leaves an entry with `"src": "rest"` alone, since a live plugin hash
+says nothing about a spec the plugin builder did not make. It still marks the entry stale when the node is gone. It
+counts such entries as `restSpecs` in its output. A REST spec is checked against its file's `lastModified` instead,
+the next time `rest-fetch` names it. `lastModified` moves on any edit anywhere in the file, so this check is coarse.
+One call fetches 5 frames, so a coarse check costs little.
+
+Output: progress on stderr. The last stdout line is always one JSON object:
+`{"fetched": n, "skipped": n, "failed": n, "calls": n}`. `fetched + skipped + failed` is the number of frames
+named. `calls` counts every request to api.figma.com, including retries and probes.
+
+| Exit | Meaning |
+|---|---|
+| 0 | the run finished; frames that failed (no such node, a 4xx or 5xx that outlasted its retries) are counted, not fatal |
+| 1 | an error |
+| 2 | usage: bad arguments, or a `--frames` file that is not an array of `{"fileKey", "node"}` |
+| 3 | Figma answered 403: the token is invalid, expired or cannot read the file. The run stops at once with one line |
+| 4 | `FIGMA_TOKEN` is not set (or cannot be a header value); nothing is called |
+| 5 | stopped on a 429 it would not wait out: `X-Figma-Rate-Limit-Type: low` (a View or Collab seat, about 20 such calls a month), or a `Retry-After` past `--max-wait` |
+
+### Pacing
+
+Figma counts a personal token's calls per user and per plan, with a leaky bucket. `GET file nodes` and `GET image` are
+Tier 1: 10 a minute on Starter, 15 on Professional and 20 on Organization for a Dev or Full seat, and up to 20 a
+month for View or Collab.
+
+- A token bucket lets 10 calls a minute through, one every 6 s, burst 1. `--rate N` sets the rate a minute, and
+  `--burst N` lets N go at once.
+- A 429 waits `Retry-After` seconds and then calls again, up to 6 times in a row. With no `Retry-After`, it waits 60 s
+  and doubles each time. `X-Figma-Rate-Limit-Type: low` stops the run at once (exit 5), as does a wait past
+  `--max-wait` (default 900 s).
+- A 5xx or a network error backs off 2, 4, 8, 16 and 32 s, then that call's frames are counted failed and the run
+  goes on. A 404 fails the rest of that file's frames without calling again for it.
+
+At 10 a minute and 5 frames a call, 825 frames take 165 calls, about 17 minutes. Renders add 1 call per 20 frames.
+
+### rest-render
+
+`GET /v1/images/<key>?ids=<up to 20>&format=png&scale=1` (`--scale` 0.01 to 4) returns a link for each frame, or
+null when nothing could be rendered. Each PNG is downloaded from its link without the token (the link carries its own
+access, for 30 days). It is saved as `store/<fileKey>/png/<node>.png`, with `png/index.json` recording each render's
+`lastModified`, `scale` and size. The folder holds a `.gitignore` of `*`. The renders are a local cache: night
+commits take only `.json` files under `store/`, and a few hundred full-size PNGs do not belong in git. A render is
+skipped while its file's `lastModified` and the scale are unchanged. Every run makes one `lastModified` call per file.
+Its last stdout line is `{"rendered", "skipped", "failed", "calls"}`.
+
+### rest-parity
+
+`rest-parity (--frames <json> | --file K --nodes a,b | --sample N) --out <file>` builds each frame over REST in
+memory and writes nothing to the store. Like every call, its calls still go in the ledger. Each frame is compared
+field by field with the plugin-built spec already stored, split parts joined back in, nodes matched by id.
+`--sample N` picks N stored plugin-built frames spread over the index. The report is JSON, or Markdown when `--out`
+ends in `.md`, ready for a pull request. It gives counts by field (`tx.st`, `l.g`, `f`, ...), each differing node's
+two values, nodes only one side has, and whether the two hashes agree. Its last stdout line is
+`{"compared", "clean", "differing", "noPluginSpec", "failed", "calls"}`.
+
+Run it on about 10 frames once a token exists, and before anything relies on REST specs. No token existed when this
+was written, so it has not been run against Figma.
+
+### Where REST can differ from the plugin
+
+The fixtures in `figma/test/rest.test.mjs` hold two designs, each written once as REST JSON and once as Plugin API
+nodes, covering auto-layout, styled and mixed text, bound variables, nested groups, instances with and without
+overrides, gradients, an image fill, per-side strokes, a polygon and a hidden layer. Both paths build the same trees and
+hashes from them. What REST reports differently, and so what the parity run should look at:
+
+- **Letter spacing** comes in px only. Where a text style is applied and the px equals the style's (a `-4%` style at
+  16 px is -0.64), the field is left out, as the plugin leaves it out. Text with no style, or that overrides its style,
+  is written in px where the plugin might write `-4%`.
+- **A text style `tokens/` does not hold** is taken to carry the run's own values, so no override is written for it.
+- **Text overrides**: `characterStyleOverrides` is read by UTF-16 index. An override that changes the font drops the
+  range's text style, since REST does not name a style per range. One that changes only the fill keeps it.
+- **Rotated layers**: positions and sizes come from `absoluteBoundingBox`, which is the rotated layer's bounding box.
+  The plugin reports the unrotated size and the transform's origin. Unrotated layers agree.
+- **Gradients**: the angle comes from `gradientHandlePositions`, turned back into the transform the plugin reports.
+- **Style keys** on a node are read as `fill`, `stroke`, `effect` and `text`, in any case, with or without a
+  trailing `s`.
+- **The page name** is not in a nodes response. It comes from `figma-catalog/registry.json`, then from the frame's
+  index entry, and is null otherwise.

@@ -11,6 +11,8 @@
  *        [--file <key>] [--nodes a,b]      script, worklist packets first
  *   extract-ingest <result.json> [...]     write store/<fileKey>/<node>.json and store/index.json
  *   record-call --kind <k> --file <key>    count a call that returned nothing ingestable
+ *   rest-fetch | rest-render | rest-parity the REST path, which does call Figma, with the token in
+ *                                          FIGMA_TOKEN: handed to rest.mjs (see lib/TRANSPORT.md)
  *   --self-test                            runs without Figma; exits non-zero on any failure
  *
  * Scripts go to --out <dir> (default: the OS temp dir) and the path is printed;
@@ -110,7 +112,7 @@ function nodeLines(n, ind) {
 }
 /** A spec file: header fields one per line, then the tree one node per line. */
 export function renderSpec(spec) {
-  const head = ["v", "fileKey", "node", "page", "name", "hash", "syncedAt", "partOf"]
+  const head = ["v", "fileKey", "node", "page", "name", "hash", "syncedAt", "partOf", "src", "lastModified"]
     .filter((k) => spec[k] !== undefined)
     .map((k) => ` ${JSON.stringify(k)}: ${JSON.stringify(spec[k])}`);
   return `{\n${head.join(",\n")},\n "tree":\n${nodeLines(spec.tree, "  ")}\n}\n`;
@@ -288,6 +290,9 @@ export function hashIngest(ctx, result) {
     out.hashed++;
     const e = idx.frames[key];
     if (!e) out.unstored++;
+    // A spec built from the REST API (rest.mjs) was not hashed by the plugin builder, so a live plugin hash says
+    // nothing about it: it is checked against the file's lastModified instead, when rest-fetch next names it.
+    else if (e.src === "rest") out.restSpecs = (out.restSpecs || 0) + 1;
     else if (e.hash !== h) {
       e.stale = true;
       out.stale.push(key);
@@ -337,7 +342,12 @@ export function assemble(x) {
   return parts;
 }
 
-function storeFrame(ctx, idx, fileKey, key, p, at) {
+/**
+ * Write one frame's parts: its spec files, and its entries in `idx` (the caller
+ * writes the index). `meta` is added to each spec's header and index entry; the
+ * REST path passes { src: "rest", lastModified }, an extract passes nothing.
+ */
+export function storeFrame(ctx, idx, fileKey, key, p, at, meta = {}) {
   const parts = assemble(p.x);
   const bad = parts.filter((q) => treeHash(q.tree) !== q.hash).map((q) => q.node);
   if (bad.length) return { key, error: `hash does not match content for ${bad.join(", ")}` };
@@ -349,7 +359,7 @@ function storeFrame(ctx, idx, fileKey, key, p, at) {
     const file = i
       ? path.join(ctx.storeDir, fileKey, frameFile, `${pack.nodeFile(q.node)}.json`)
       : path.join(ctx.storeDir, fileKey, `${frameFile}.json`);
-    const spec = { v: 1, fileKey, node: q.node, page: p.pg, name: i ? q.tree.n : p.n, hash: q.hash, syncedAt: at, partOf: i ? key : undefined, tree: q.tree };
+    const spec = { v: 1, fileKey, node: q.node, page: p.pg, name: i ? q.tree.n : p.n, hash: q.hash, syncedAt: at, partOf: i ? key : undefined, ...meta, tree: q.tree };
     const text = renderSpec(spec);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, text);
@@ -364,6 +374,7 @@ function storeFrame(ctx, idx, fileKey, key, p, at) {
       bytes: Buffer.byteLength(text),
       path: rel(ctx, file),
       ...(i ? { partOf: key } : {}),
+      ...meta,
     };
     keep.add(partKey);
   });
@@ -481,6 +492,11 @@ async function main(argv) {
   const print = args.includes("--print");
   const files = args.filter((a, i) => !a.startsWith("--") && !(i > 0 && args[i - 1].startsWith("--")));
   try {
+    if (typeof cmd === "string" && cmd.startsWith("rest-")) {
+      const rest = await import("./rest.mjs");
+      process.exitCode = await rest.main(argv);
+      return;
+    }
     if (cmd === "status") return printStatus(status(ctx));
     if (cmd === "hash-script") {
       const file = argOf(args, "--file");
@@ -534,7 +550,7 @@ async function main(argv) {
       for (const k of files) console.log(JSON.stringify(verifyStored(ctx, k)));
       return;
     }
-    console.error("usage: node figma/sync.mjs status | hash-script --file <key> | hash-ingest <result> | extract-script | extract-ingest <result> | record-call | verify <key> | --self-test");
+    console.error("usage: node figma/sync.mjs status | hash-script --file <key> | hash-ingest <result> | extract-script | extract-ingest <result> | record-call | verify <key> | rest-fetch | rest-render | rest-parity | --self-test");
     process.exitCode = 2;
   } catch (e) {
     console.error(e.message);

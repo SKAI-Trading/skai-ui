@@ -38,12 +38,17 @@ export function readLedger(file) {
   return out;
 }
 
-/** Calls counted against a UTC day. A damaged line counts against every day. */
+/**
+ * Calls counted against a UTC day. A damaged line counts against every day.
+ * A REST API call (kind "rest", rest.mjs) is recorded but not counted: the
+ * daily budget models use_figma's daily cap, and Figma limits REST calls
+ * separately, per minute, which rest.mjs paces itself.
+ */
 export function callsOn(lines, day) {
   let n = 0;
   for (const l of lines) {
     if (l.damaged) n += 1;
-    else if (l.day === day) n += Number.isFinite(l.calls) ? l.calls : 1;
+    else if (l.day === day && l.kind !== "rest") n += Number.isFinite(l.calls) ? l.calls : 1;
   }
   return n;
 }
