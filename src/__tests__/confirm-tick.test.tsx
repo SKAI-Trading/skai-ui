@@ -11,7 +11,7 @@ import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import { describe, expect, it, vi } from "vitest";
 import { skaiSemanticColors } from "../lib/tailwind-preset";
 import { CopyButton } from "../components/utility/copy-button";
-import { RefreshButton } from "../components/utility/refresh-button";
+import { REFRESH_SPIN_TURN_MS, RefreshButton } from "../components/utility/refresh-button";
 
 const GREEN = /\b(?:text-(?:green-\d+|emerald-\d+|skai-green|alien-green(?:-bright)?|\[#(?:2DEDAD|17F9B4)\]))\b/i;
 
@@ -21,11 +21,17 @@ describe("confirm-tick", () => {
   });
 
   it("is what RefreshButton's tick wears once a read worked", async () => {
+    vi.useFakeTimers();
     render(<RefreshButton onRefresh={() => Promise.resolve()} />);
     const button = screen.getByRole("button", { name: "Refresh" });
     await act(async () => {
       fireEvent.click(button);
     });
+    // The glyph finishes its turn before the tick shows (HQ-522).
+    await act(async () => {
+      vi.advanceTimersByTime(REFRESH_SPIN_TURN_MS);
+    });
+    vi.useRealTimers();
     const tick = button.querySelector("[data-icon='succeeded']") as Element;
     expect(tick).not.toBeNull();
     expect(tick.getAttribute("class")).toContain("text-confirm-tick");

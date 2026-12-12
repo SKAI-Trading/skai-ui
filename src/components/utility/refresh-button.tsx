@@ -7,7 +7,11 @@
  * `animate-spin` cannot turn (a transform does not apply to an inline span).
  * None said whether the read worked. This one does a single thing:
  *
- *   - it spins while the read is in flight, and only then;
+ *   - it spins while the read is in flight, and on to the end of the turn it
+ *     is in, so even an instant read shows one whole loop and the glyph never
+ *     snaps back mid-rotation (report 538d325d asked for one turn, then a stop);
+ *   - a read that has not answered in 20 s counts as failed, so no refresh
+ *     spins forever on a read with no deadline of its own (538d325d);
  *   - it is disabled for that time, so a second press cannot start a second read;
  *   - when the read settles it shows a tick, or a warning when it failed, and
  *     says the same to screen readers;
@@ -47,17 +51,47 @@ export function refreshFailed(value: unknown): boolean {
   return false;
 }
 
+/**
+ * One turn of the glyph: Tailwind's `animate-spin` is `spin 1s linear infinite`.
+ * The glyph stops on a whole turn of this, so it never snaps back mid-rotation.
+ */
+export const REFRESH_SPIN_TURN_MS = 1000;
+
+/**
+ * How long a read may run before the button stops waiting on it. A refresh
+ * that waits on several reads waits on the slowest, and a read with no
+ * deadline of its own that never answers used to hold the spin forever
+ * (report 538d325d, HQ-522).
+ */
+export const REFRESH_TIMEOUT_MS = 20_000;
+
+/** What a read that outran its deadline fails with, for `onFailed`. */
+export class RefreshTimeoutError extends Error {
+  constructor(ms: number) {
+    super(`The read did not answer within ${ms} ms`);
+    this.name = "RefreshTimeoutError";
+  }
+}
+
 export interface UseRefreshActionOptions {
   /** How long the tick stays after a good read. */
   succeededMs?: number;
   /** How long the warning stays after a failed one. */
   failedMs?: number;
+  /** How long a read may run before it counts as failed. */
+  timeoutMs?: number;
   onFailed?: (error: unknown) => void;
 }
 
 export interface RefreshAction {
   status: RefreshStatus;
   refreshing: boolean;
+  /**
+   * Whether the glyph is turning. It starts with the read and runs on past
+   * it to the end of the turn it is in, at least one whole turn, so a read that
+   * lands at once still shows one full loop before the tick.
+   */
+  spinning: boolean;
   /** Starts the read; while one is running it returns that one instead. */
   refresh: () => Promise<boolean>;
   lastSucceededAt: Date | null;
@@ -65,63 +99,134 @@ export interface RefreshAction {
   lastFailed: boolean;
 }
 
+function prefersReducedMotion(): boolean {
+  if (typeof window === "undefined" || typeof window.matchMedia !== "function") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+type Outcome = { kind: "value"; value: unknown } | { kind: "error"; error: unknown } | { kind: "timeout" };
+
 /** The state behind <RefreshButton>, for a control that draws itself. */
 export function useRefreshAction(
   onRefresh: () => unknown,
-  { succeededMs = 1500, failedMs = 4000, onFailed }: UseRefreshActionOptions = {},
+  { succeededMs = 1500, failedMs = 4000, timeoutMs = REFRESH_TIMEOUT_MS, onFailed }: UseRefreshActionOptions = {},
 ): RefreshAction {
   const [status, setStatus] = React.useState<RefreshStatus>("idle");
+  const [spinning, setSpinning] = React.useState(false);
   const [lastSucceededAt, setLastSucceededAt] = React.useState<Date | null>(null);
   const [lastFailed, setLastFailed] = React.useState(false);
   const running = React.useRef<Promise<boolean> | null>(null);
   const settleTimer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+  const turnTimer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+  /** When the glyph started turning, or null while it is still. */
+  const spinStartedAt = React.useRef<number | null>(null);
+  /** Counts presses, so a read that lands late never speaks over a newer one. */
+  const generation = React.useRef(0);
   const mounted = React.useRef(true);
-  const latest = React.useRef({ onRefresh, onFailed, succeededMs, failedMs });
-  latest.current = { onRefresh, onFailed, succeededMs, failedMs };
+  const latest = React.useRef({ onRefresh, onFailed, succeededMs, failedMs, timeoutMs });
+  latest.current = { onRefresh, onFailed, succeededMs, failedMs, timeoutMs };
 
   React.useEffect(() => {
     mounted.current = true;
     return () => {
       mounted.current = false;
       if (settleTimer.current) clearTimeout(settleTimer.current);
+      if (turnTimer.current) clearTimeout(turnTimer.current);
     };
   }, []);
 
   const refresh = React.useCallback((): Promise<boolean> => {
     if (running.current) return running.current;
     if (settleTimer.current) clearTimeout(settleTimer.current);
+    // A press while the glyph is finishing the last turn keeps it turning, on
+    // the same turns, rather than starting the count again.
+    if (turnTimer.current) clearTimeout(turnTimer.current);
+    turnTimer.current = null;
+    spinStartedAt.current ??= Date.now();
+    const gen = ++generation.current;
     setStatus("refreshing");
+    setSpinning(true);
+
+    // Called here, not after an await, so a press that throws is a failed read
+    // and the read starts on the press itself.
+    let read: Promise<unknown>;
+    try {
+      read = Promise.resolve(latest.current.onRefresh());
+    } catch (err) {
+      read = Promise.reject(err);
+    }
+    const settled: Promise<Outcome> = read.then(
+      (value) => ({ kind: "value", value }),
+      (error) => ({ kind: "error", error }),
+    );
 
     const run = (async () => {
+      let deadline: ReturnType<typeof setTimeout> | undefined;
+      const ms = latest.current.timeoutMs;
+      const outcome = await Promise.race<Outcome>([
+        settled,
+        new Promise<Outcome>((resolve) => {
+          deadline = setTimeout(() => resolve({ kind: "timeout" }), ms);
+        }),
+      ]);
+      clearTimeout(deadline);
+
       let ok: boolean;
       let error: unknown;
-      try {
-        const value = await latest.current.onRefresh();
-        ok = !refreshFailed(value);
-        if (!ok) error = value;
-      } catch (err) {
+      if (outcome.kind === "value") {
+        ok = !refreshFailed(outcome.value);
+        if (!ok) error = outcome.value;
+      } else if (outcome.kind === "error") {
         ok = false;
-        error = err;
+        error = outcome.error;
+      } else {
+        ok = false;
+        error = new RefreshTimeoutError(ms);
+        // The read is still out. If it lands and works before another press,
+        // the figures on screen are from it, so the tooltip says when; the
+        // warning already shown stays, since this press did not get its answer.
+        void settled.then((late) => {
+          if (!mounted.current || generation.current !== gen) return;
+          if (late.kind === "value" && !refreshFailed(late.value)) {
+            setLastFailed(false);
+            setLastSucceededAt(new Date());
+          }
+        });
       }
+
       running.current = null;
       if (!ok) latest.current.onFailed?.(error);
       if (!mounted.current) return ok;
       setStatus(ok ? "succeeded" : "failed");
       setLastFailed(!ok);
       if (ok) setLastSucceededAt(new Date());
-      settleTimer.current = setTimeout(
-        () => {
-          if (mounted.current) setStatus("idle");
-        },
-        ok ? latest.current.succeededMs : latest.current.failedMs,
-      );
+
+      const backToRest = () => {
+        turnTimer.current = null;
+        spinStartedAt.current = null;
+        setSpinning(false);
+        settleTimer.current = setTimeout(
+          () => {
+            if (mounted.current) setStatus("idle");
+          },
+          ok ? latest.current.succeededMs : latest.current.failedMs,
+        );
+      };
+      // The glyph finishes the turn it is in: at least one whole turn, so a read
+      // that lands at once still shows a full loop, and never a snap back
+      // mid-rotation. Reduced motion draws no spin, so there is nothing to finish.
+      const elapsed = Date.now() - (spinStartedAt.current ?? Date.now());
+      const turns = Math.max(1, Math.ceil(elapsed / REFRESH_SPIN_TURN_MS));
+      const rest = prefersReducedMotion() ? 0 : turns * REFRESH_SPIN_TURN_MS - elapsed;
+      if (rest <= 0) backToRest();
+      else turnTimer.current = setTimeout(() => mounted.current && backToRest(), rest);
       return ok;
     })();
     running.current = run;
     return run;
   }, []);
 
-  return { status, refreshing: status === "refreshing", refresh, lastSucceededAt, lastFailed };
+  return { status, refreshing: status === "refreshing", spinning, refresh, lastSucceededAt, lastFailed };
 }
 
 export interface RefreshButtonMessages {
@@ -161,6 +266,8 @@ export interface RefreshButtonProps
   iconClassName?: string;
   succeededMs?: number;
   failedMs?: number;
+  /** How long the read may run before it counts as failed (default 20 s). */
+  timeoutMs?: number;
   onRefreshFailed?: (error: unknown) => void;
 }
 
@@ -184,6 +291,7 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
       iconClassName,
       succeededMs,
       failedMs,
+      timeoutMs,
       onRefreshFailed,
       className,
       disabled,
@@ -192,9 +300,10 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
     ref,
   ) => {
     const text = { ...DEFAULT_MESSAGES, ...messages };
-    const { status, refreshing, refresh, lastSucceededAt, lastFailed } = useRefreshAction(onRefresh, {
+    const { status, refreshing, spinning, refresh, lastSucceededAt, lastFailed } = useRefreshAction(onRefresh, {
       succeededMs,
       failedMs,
+      timeoutMs,
       onFailed: onRefreshFailed,
     });
 
@@ -215,8 +324,11 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
             ? text.failed
             : "";
 
+    // The glyph turns until the turn it is in is done, then shows how the read
+    // went. The state, the announcement and the button itself do not wait on it.
+    const shown: RefreshStatus = spinning ? "refreshing" : status;
     const Icon =
-      status === "succeeded" ? FigmaCheckIcon : status === "failed" ? FigmaWarningIcon : FigmaRegenerateIcon;
+      shown === "succeeded" ? FigmaCheckIcon : shown === "failed" ? FigmaWarningIcon : FigmaRegenerateIcon;
 
     // The live region sits at the end of <body>, not in the button: a button's
     // children are presentational, so a status inside one is not reliably read.
@@ -250,13 +362,13 @@ export const RefreshButton = React.forwardRef<HTMLButtonElement, RefreshButtonPr
         >
           <Icon
             aria-hidden="true"
-            data-icon={status}
+            data-icon={shown}
             className={cn(
               "size-4 shrink-0",
               iconClassName,
-              refreshing && "animate-spin motion-reduce:animate-none",
-              status === "succeeded" && "text-confirm-tick",
-              status === "failed" && "text-skai-red",
+              spinning && "animate-spin motion-reduce:animate-none",
+              shown === "succeeded" && "text-confirm-tick",
+              shown === "failed" && "text-skai-red",
             )}
           />
           {children}
