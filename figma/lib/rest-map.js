@@ -347,7 +347,10 @@ function textProps(node, env, o) {
  * One REST node as the Plugin API node the builder reads. `container` is the
  * absolute box of the nearest ancestor that is not a group: the Plugin API
  * measures x and y from there, and the builder takes a group's own x and y
- * away for its children.
+ * away for its children. REST sends `size` and `relativeTransform` only with
+ * geometry=paths, which is not asked for (it adds every vector's path data),
+ * so position and size come from absoluteBoundingBox. That equals the plugin's
+ * for a layer that is neither rotated nor flipped (lib/TRANSPORT.md lists both).
  */
 function adapt(node, env, container, isRoot) {
   const type = TYPE[node.type] || node.type;
@@ -355,8 +358,8 @@ function adapt(node, env, container, isRoot) {
   const o = { id: node.id, type, name: node.name };
   o.x = !isRoot && box && container ? box.x - container.x : 0;
   o.y = !isRoot && box && container ? box.y - container.y : 0;
-  o.width = node.size && Number.isFinite(node.size.x) ? node.size.x : box ? box.width : 0;
-  o.height = node.size && Number.isFinite(node.size.y) ? node.size.y : box ? box.height : 0;
+  o.width = box ? box.width : 0;
+  o.height = box ? box.height : 0;
   o.visible = node.visible !== false;
   o.opacity = typeof node.opacity === "number" ? node.opacity : 1;
   const bv = boundOf(node);

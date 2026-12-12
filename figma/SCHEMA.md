@@ -27,7 +27,7 @@ figma/
   store/<fileKey>/<node>/<part>.json   the split-off parts of a frame over 60 KB (see Depth), named the same way
   store/<fileKey>/png/        reference renders from rest-render: <node>.png and index.json, a local cache git ignores
   store/index.json            every stored frame and part: page, name, size, hash, syncedAt, bytes, path (+ stale, partOf,
-                              src, lastModified)
+                              src, lastModified, liveBase)
   store/sync-state.json       sync's working state: each frame's last live hash, transfers part-way
   tokens/variables.json       every variable of the library file, plus any the frames use that it lacks, resolved,
                               and the collections they come from
@@ -71,7 +71,10 @@ A split part's spec (see Depth) has the same header, its `name` is the part's la
 `"partOf": "<frame key>"`. A spec built from Figma's REST API (`rest.mjs rest-fetch`, see
 [lib/TRANSPORT.md](lib/TRANSPORT.md#the-rest-path-figmarestmjs)) adds `"src": "rest"` and the file's
 `"lastModified"`, in its header and in its index entry. A spec with no `src` was built by the plugin. The hash pass
-leaves a `src: "rest"` entry alone, and `rest-fetch` checks it against the file's `lastModified` instead. The file is written a header field per line, then the tree one node per line, each child
+never compares a `src: "rest"` spec's hash with the live plugin hash. It marks the spec stale when the live hash
+moves away from the entry's `liveBase`, the plugin hash on record when it was built. `rest-fetch` also marks it stale
+when the file's `lastModified` moves, then fetches it again. The file is written a header field per line, then the
+tree one node per line, each child
 one space deeper than its parent, with LF line endings, so a sync's diff reads node by node. Parse it as JSON; do
 not depend on that layout.
 

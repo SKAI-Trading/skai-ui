@@ -279,6 +279,27 @@ function openIngest(ctx, result, kind) {
   return at;
 }
 
+/**
+ * The hash pass for a spec built from the REST API (rest.mjs). Its own hash comes from REST data, so it is not
+ * compared with the live plugin hash; the live plugin hash is compared with itself over time instead. `liveBase`
+ * is the plugin hash on record when the REST spec was stored, or else the first one this pass sees after; a later
+ * live hash unlike it means the frame changed since the REST build, so the spec is stale. Storing the frame again,
+ * by either path, writes a fresh entry without liveBase.
+ */
+function restHash(e, key, h, out) {
+  out.restSpecs = (out.restSpecs || 0) + 1;
+  if (e.hash === h || e.liveBase === h) {
+    e.liveBase = h;
+    delete e.stale;
+    out.fresh++;
+  } else if (typeof e.liveBase !== "string") {
+    e.liveBase = h;
+  } else {
+    e.stale = true;
+    out.stale.push(key);
+  }
+}
+
 export function hashIngest(ctx, result) {
   const at = openIngest(ctx, result, "hash");
   const idx = loadIndex(ctx);
@@ -290,9 +311,7 @@ export function hashIngest(ctx, result) {
     out.hashed++;
     const e = idx.frames[key];
     if (!e) out.unstored++;
-    // A spec built from the REST API (rest.mjs) was not hashed by the plugin builder, so a live plugin hash says
-    // nothing about it: it is checked against the file's lastModified instead, when rest-fetch next names it.
-    else if (e.src === "rest") out.restSpecs = (out.restSpecs || 0) + 1;
+    else if (e.src === "rest") restHash(e, key, h, out);
     else if (e.hash !== h) {
       e.stale = true;
       out.stale.push(key);

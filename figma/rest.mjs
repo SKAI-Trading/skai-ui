@@ -4,32 +4,39 @@
  * read from Figma's REST API with a personal access token, beside the
  * use_figma path in sync.mjs. lib/TRANSPORT.md (The REST path) is the guide.
  *
- *   rest-fetch  (--frames <json> | --file <key> --nodes a,b)
+ *   rest-fetch  (--frames <json> | --file <key> --nodes a,b) [--recheck-rest]
  *       GET /v1/files/<key>/nodes, 5 frames a call; each frame built by
  *       lib/rest-map.js and stored through sync.mjs's own writer, with
- *       src "rest" and the file's lastModified.
+ *       src "rest" and the file's lastModified. --recheck-rest also names
+ *       every REST-built spec already stored, so each file's lastModified is
+ *       read once and the REST specs of a file that moved are fetched again.
  *   rest-render (--frames <json> | --file <key> --nodes a,b) [--scale S]
  *       GET /v1/images/<key>, 20 frames a call, PNGs saved under
  *       store/<fileKey>/png/ (a local cache that git ignores).
  *   rest-parity (--frames <json> | --file <key> --nodes a,b | --sample N) --out <file>
- *       fetches the frames into memory, writes nothing to the store, and diffs
- *       each field by field against the plugin-built spec already stored.
+ *       fetches the frames into memory, writes nothing to the store or the
+ *       ledger, and diffs each field by field against the plugin-built spec
+ *       already stored.
  *
  * --frames names a JSON file holding [{"fileKey": "...", "node": "123:456"}, ...].
+ * An entry in it that is not a frame is reported on stderr and counted failed;
+ * the others still run.
  * Pacing: --rate N calls a minute (default 10), --burst N (default 1),
  * --per-call N frames a nodes call (default 5), --max-wait S seconds a 429 may
  * ask for before the run stops instead (default 900). --force fetches or
  * renders a frame the skip rules would skip.
  *
  * The token is read from FIGMA_TOKEN only. It is sent in the X-Figma-Token
- * header to api.figma.com and nowhere else, and never printed, logged or
- * written; any text this prints passes through a filter that blanks it.
+ * header to api.figma.com and nowhere else: redirects are not followed, since
+ * fetch would carry a custom header on to another host. It is never printed,
+ * logged or written; any text this prints passes through a filter that blanks it.
  *
  * Output: progress on stderr; the last stdout line is one JSON object, for
  * rest-fetch {"fetched":n,"skipped":n,"failed":n,"calls":n}.
  * Exit: 0 done (failed frames are counted, not fatal) · 1 error · 2 usage ·
  * 3 Figma answered 403 · 4 FIGMA_TOKEN missing · 5 stopped on a 429 it would
- * not wait out (a View or Collab seat, or Retry-After past --max-wait).
+ * not wait out (a View or Collab seat, or Retry-After past --max-wait) ·
+ * 6 stopped after 3 calls in a row failed past their retries (Figma unreachable).
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -48,7 +55,9 @@ export const DEFAULT_MAX_WAIT_S = 900;
 export const MAX_RETRIES = 5;
 /** 429s in a row on one call before the run stops. */
 export const MAX_RATE_RETRIES = 6;
-export const EXIT = { ok: 0, error: 1, usage: 2, forbidden: 3, noToken: 4, rateLimited: 5 };
+/** Calls in a row that fail past their retries (5xx, network) before the run stops with exit 6. */
+export const BREAKER = 3;
+export const EXIT = { ok: 0, error: 1, usage: 2, forbidden: 3, noToken: 4, rateLimited: 5, unreachable: 6 };
 
 const FILE_KEY = /^[0-9A-Za-z]{22,128}$/;
 const NODE_ID = /^I?\d+:\d+(;\d+:\d+)*$/;
@@ -56,10 +65,13 @@ const NODE_ID = /^I?\d+:\d+(;\d+:\d+)*$/;
 export class UsageError extends Error {}
 export class ForbiddenError extends Error {}
 export class RateLimitStop extends Error {}
+export class UnreachableStop extends Error {}
+/** A call that failed; `transient` when it was a 5xx, a network error or a broken body that outlasted its retries. */
 export class HttpError extends Error {
-  constructor(message, status) {
+  constructor(message, status, transient = false) {
     super(message);
     this.status = status;
+    this.transient = transient;
   }
 }
 
@@ -92,10 +104,12 @@ export function tokenBucket({ rate = DEFAULT_RATE, burst = 1, now, sleep }) {
 
 /**
  * GET against api.figma.com, paced by the bucket. A 429 waits Retry-After
- * seconds (or stops when that is past maxWaitMs, or when
- * X-Figma-Rate-Limit-Type says the seat is a low-limit one); a 5xx or a
- * network error backs off 2, 4, 8, 16, 32 s; a 403 throws ForbiddenError at
- * once. onCall({status, ok}) runs after every request, before its body is used.
+ * seconds, or 60 s doubling each time when it carries none (and stops when
+ * that is past maxWaitMs, or when X-Figma-Rate-Limit-Type says the seat is a
+ * low-limit one); a 5xx or a network error backs off 2, 4, 8, 16, 32 s; a 403
+ * throws ForbiddenError at once. A redirect is not followed (fetch would send
+ * X-Figma-Token on to the other host) and fails the call. onCall({status, ok})
+ * runs after every request, before its body is used.
  */
 export function restClient({ token, fetch, now, sleep, rate = DEFAULT_RATE, burst = 1, maxWaitMs = DEFAULT_MAX_WAIT_S * 1000, onCall = () => {} }) {
   const bucket = tokenBucket({ rate, burst, now, sleep });
@@ -118,7 +132,7 @@ export function restClient({ token, fetch, now, sleep, rate = DEFAULT_RATE, burs
         let status = 0;
         let netErr = null;
         try {
-          res = await fetch(API + url, { headers: { "X-Figma-Token": token } });
+          res = await fetch(API + url, { headers: { "X-Figma-Token": token }, redirect: "manual" });
           status = res.status;
         } catch (e) {
           netErr = e;
@@ -135,13 +149,18 @@ export function restClient({ token, fetch, now, sleep, rate = DEFAULT_RATE, burs
         }
         onCall({ status, ok: status === 200 && !bodyErr });
         if (status === 200 && !bodyErr) return body;
+        if (res && (res.type === "opaqueredirect" || (status >= 300 && status < 400))) {
+          throw new HttpError(`Figma answered ${status || "a redirect"} to ${what}; redirects are not followed, so the token goes to api.figma.com only`, status);
+        }
         if (status === 403) {
           const why = await errText(res);
           throw new ForbiddenError(`Figma answered 403 to ${what}${why ? ` (${why})` : ""}: the token is invalid, expired, or cannot read this file (it needs file_content:read). Stopping.`);
         }
         if (status === 429) {
           const type = (res.headers.get("x-figma-rate-limit-type") || "").toLowerCase();
-          const ra = Number(res.headers.get("retry-after"));
+          // Headers.get gives null for a missing header, and Number(null) and Number("") are 0, so read the raw text.
+          const raw = res.headers.get("retry-after");
+          const ra = raw === null || raw.trim() === "" ? NaN : Number(raw);
           if (type === "low") {
             throw new RateLimitStop(`Figma answered 429 to ${what} with X-Figma-Rate-Limit-Type low: this seat (View or Collab) allows about 20 such calls a month, so the REST path cannot run. Stopping.`);
           }
@@ -157,7 +176,7 @@ export function restClient({ token, fetch, now, sleep, rate = DEFAULT_RATE, burs
         if (status === 0 || status >= 500 || bodyErr) {
           if (fails >= MAX_RETRIES) {
             const why = bodyErr ? `a body that would not parse: ${bodyErr.message}` : status ? `HTTP ${status}` : `network error: ${netErr && netErr.message}`;
-            throw new HttpError(`${what} failed ${fails + 1} times (${why})`, status);
+            throw new HttpError(`${what} failed ${fails + 1} times (${why})`, status, true);
           }
           await sleep(2000 * 2 ** fails);
           fails++;
@@ -184,9 +203,20 @@ const numOf = (args, flag, dflt, { min = 0, int = false } = {}) => {
   return n;
 };
 
-/** The frames a run names, deduplicated, as [{fileKey, node, key}] in the order given. */
-export function framesFrom(args, { allowNone = false } = {}) {
+/**
+ * The frames a run names, deduplicated, as [{fileKey, node, key}] in the order given.
+ * With onBad, an entry of the --frames file that is not a frame is handed to
+ * onBad(message) and left out, so one bad entry does not stop the others; without
+ * it, and for --file/--nodes typed by hand, it is a usage error.
+ */
+export function framesFrom(args, { allowNone = false, onBad = null } = {}) {
   const list = [];
+  let bad = 0;
+  const reject = (fromFile, message) => {
+    if (!fromFile || !onBad) throw new UsageError(message);
+    bad++;
+    onBad(message);
+  };
   const file = argOf(args, "--frames");
   if (file) {
     let doc;
@@ -197,23 +227,30 @@ export function framesFrom(args, { allowNone = false } = {}) {
     }
     if (!Array.isArray(doc)) throw new UsageError(`--frames ${file} must hold a JSON array of {"fileKey", "node"}`);
     doc.forEach((f, i) => {
-      if (!f || typeof f.fileKey !== "string" || (typeof f.node !== "string" && typeof f.node !== "number")) throw new UsageError(`--frames ${file}: entry ${i} is not {"fileKey": string, "node": string}`);
-      list.push({ fileKey: f.fileKey, node: String(f.node) });
+      if (!f || typeof f.fileKey !== "string" || (typeof f.node !== "string" && typeof f.node !== "number")) return reject(true, `--frames ${file}: entry ${i} is not {"fileKey": string, "node": string}`);
+      list.push({ fileKey: f.fileKey, node: String(f.node), where: `--frames ${file}: entry ${i}` });
     });
   }
   if (argOf(args, "--file") || argOf(args, "--nodes")) {
     const fk = argOf(args, "--file");
     const nodes = (argOf(args, "--nodes") || "").split(",").map((s) => s.trim()).filter(Boolean);
     if (!fk || !nodes.length) throw new UsageError("--file needs --nodes, and --nodes needs --file");
-    for (const node of nodes) list.push({ fileKey: fk, node });
+    for (const node of nodes) list.push({ fileKey: fk, node, where: null });
   }
-  if (!list.length && !allowNone) throw new UsageError("name the frames: --frames <json> or --file <key> --nodes a,b");
+  if (!list.length && !bad && !allowNone) throw new UsageError("name the frames: --frames <json> or --file <key> --nodes a,b");
   const seen = new Set();
   const out = [];
   for (const f of list) {
     const node = pack.colonId(f.node);
-    if (!FILE_KEY.test(f.fileKey)) throw new UsageError(`not a Figma file key: ${JSON.stringify(f.fileKey)}`);
-    if (!NODE_ID.test(node)) throw new UsageError(`not a Figma node id: ${JSON.stringify(f.node)}`);
+    const at = f.where ? `${f.where}: ` : "";
+    if (!FILE_KEY.test(f.fileKey)) {
+      reject(!!f.where, `${at}not a Figma file key: ${JSON.stringify(f.fileKey)}`);
+      continue;
+    }
+    if (!NODE_ID.test(node)) {
+      reject(!!f.where, `${at}not a Figma node id: ${JSON.stringify(f.node)}`);
+      continue;
+    }
     const key = pack.frameKey(f.fileKey, node);
     if (seen.has(key)) continue;
     seen.add(key);
@@ -248,40 +285,83 @@ export function loadTokens(ctx) {
   return tokenIndex({ variables: readJsonOr(path.join(dir, "variables.json"), {}), textStyles: readJsonOr(path.join(dir, "text-styles.json"), {}) });
 }
 
-/** Each frame's page name, from the catalog registry, else from its index entry. */
-function pageOf(ctx, idx) {
-  let registry = null;
+/**
+ * Each frame's page name: from the catalog registry, else from coverage.json's
+ * frames that are live in Figma with no catalog row (pages[].liveOnly, under
+ * their page's pageName), else from its index entry. A nodes response names no page.
+ */
+export function pageOf(ctx, idx) {
+  let catalog = null;
   try {
-    registry = sync.loadCatalog(ctx).registry;
+    catalog = sync.loadCatalog(ctx);
   } catch {
-    registry = null;
+    catalog = null;
   }
   const pages = new Map();
-  for (const f of Object.values((registry && registry.frames) || {})) {
+  for (const f of Object.values((catalog && catalog.registry && catalog.registry.frames) || {})) {
     if (f && f.fileKey && f.node && f.page) pages.set(pack.frameKey(f.fileKey, f.node), f.page);
+  }
+  const covPages = catalog && catalog.coverage && Array.isArray(catalog.coverage.pages) ? catalog.coverage.pages : [];
+  for (const p of covPages) {
+    if (!p || typeof p.fileKey !== "string" || typeof p.pageName !== "string" || !Array.isArray(p.liveOnly)) continue;
+    for (const f of p.liveOnly) {
+      if (!f || (typeof f.id !== "string" && typeof f.id !== "number")) continue;
+      const key = pack.frameKey(p.fileKey, f.id);
+      if (!pages.has(key)) pages.set(key, p.pageName);
+    }
   }
   return (key) => pages.get(key) || (idx.frames[key] && idx.frames[key].page) || null;
 }
 
 const specOnDisk = (ctx, e) => !!e && typeof e.path === "string" && fs.existsSync(path.join(ctx.figmaDir, e.path));
 
+/** Every REST-built frame spec in the index (not split parts), as [{fileKey, node, key}]. */
+export function storedRestFrames(ctx) {
+  const idx = sync.loadIndex(ctx);
+  return Object.keys(idx.frames)
+    .filter((k) => {
+      const e = idx.frames[k];
+      return e && e.src === "rest" && !e.partOf && !k.includes("/");
+    })
+    .sort()
+    .map((key) => {
+      const fileKey = key.slice(0, key.indexOf(":"));
+      return { fileKey, node: key.slice(fileKey.length + 1), key };
+    });
+}
+
 // ── the run ──────────────────────────────────────────────────────────────────
 
 /**
- * What one run shares: the store context, the client, the summary and the
- * output, with every line filtered so the token cannot appear in it.
+ * What one run shares: the store context, the client, the summary, the
+ * breaker and the output, with every line filtered so the token cannot appear
+ * in it. With writeLedger false (rest-parity) calls are counted in the summary only.
  */
-function session(ctx, d, summary) {
+function session(ctx, d, summary, { writeLedger = true } = {}) {
   const redact = (s) => String(s).split(d.token).join("[FIGMA_TOKEN]");
   const err = (s) => d.stderr(redact(s));
   // Each request's ledger line, written before its body is read: kind "rest", so the daily use_figma budget
   // does not count it (lib/ledger.mjs callsOn).
   const call = (file, frames, note) => ({ status, ok }) => {
     summary.calls++;
+    if (!writeLedger) return;
     const at = ctx.now().toISOString();
     ledger.appendLine(ctx.ledgerFile, { at, day: at.slice(0, 10), kind: "rest", file, calls: 1, frames, nonce: pack.newNonce(), ok, note: ok ? note : `${note}: ${status === 200 ? "body did not parse" : status ? `http ${status}` : "network error"}` });
   };
-  return { ctx, deps: d, client: callingClient(d), summary, err, redact, call };
+  // Calls in a row that failed past their retries; at BREAKER the run stops (exit 6) so whoever runs it can fall
+  // back in time, instead of paying the full backoff on every batch left.
+  let streak = 0;
+  const breaker = {
+    ok() {
+      streak = 0;
+    },
+    fail(e) {
+      if (!(e instanceof HttpError) || !e.transient) return;
+      streak++;
+      if (streak >= BREAKER) throw new UnreachableStop(`${streak} calls in a row failed past their retries (the last: ${e.message}), so Figma looks unreachable. Stopping.`);
+    },
+  };
+  return { ctx, deps: d, client: callingClient(d), summary, err, redact, call, breaker };
 }
 
 /** A client whose get(url, what, onCall) reports each request it makes, retries included, to onCall. */
@@ -304,7 +384,14 @@ function callingClient(d) {
 /** The file's lastModified, read with one small nodes call (depth 1 on one frame of it). */
 async function probe(s, fileKey, node) {
   const j = await s.client.get(`/v1/files/${fileKey}/nodes?ids=${encodeURIComponent(node)}&depth=1`, `the lastModified probe of ${fileKey}`, s.call(fileKey, 0, "probe"));
+  s.breaker.ok();
   return j && typeof j.lastModified === "string" ? j.lastModified : null;
+}
+
+/** A failed call's error: a 403 or a 429 stop goes on up; one past its retries counts toward the breaker. */
+function settle(s, e) {
+  if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
+  s.breaker.fail(e);
 }
 
 /**
@@ -326,6 +413,10 @@ export async function restFetch(s, frames, { perCall = NODES_PER_CALL, force = f
   const tokens = loadTokens(ctx);
   const page = pageOf(ctx, idx);
   const left = new Set(frames.map((f) => f.key));
+  const fail = (list) => {
+    summary.failed += list.length;
+    list.forEach((f) => left.delete(f.key));
+  };
   try {
     for (const [fileKey, list] of byFile(frames)) {
       const restFresh = list.filter((f) => {
@@ -337,9 +428,18 @@ export async function restFetch(s, frames, { perCall = NODES_PER_CALL, force = f
         try {
           lastModified = await probe(s, fileKey, restFresh[0].node);
         } catch (e) {
-          if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
+          settle(s, e);
           s.err(`${fileKey}: ${e.message}; its REST specs are fetched again`);
         }
+      }
+      // The lastModified stale check: a REST spec of a file that has moved since it was built is flagged stale
+      // before it is asked for again, so a run that fails or is stopped part-way leaves it marked for every reader
+      // (and for extract-script). Storing it again writes a fresh entry without the flag.
+      const moved = lastModified ? restFresh.filter((f) => idx.frames[f.key].lastModified !== lastModified) : [];
+      if (moved.length) {
+        for (const f of moved) idx.frames[f.key].stale = true;
+        sync.writeIndex(ctx, idx);
+        s.err(`${fileKey}: lastModified is now ${lastModified}; ${moved.length} REST spec(s) built before it marked stale and fetched again`);
       }
       const todo = [];
       for (const f of list) {
@@ -351,19 +451,27 @@ export async function restFetch(s, frames, { perCall = NODES_PER_CALL, force = f
       }
       s.err(`${fileKey}: ${list.length} frame(s), ${list.length - todo.length} skipped, ${todo.length} to fetch in ${Math.ceil(todo.length / perCall)} call(s)`);
       let fileGone = false;
-      for (const batch of chunks(todo, perCall)) {
+      const queue = chunks(todo, perCall);
+      for (let qi = 0; qi < queue.length; qi++) {
+        const batch = queue[qi];
         if (fileGone) {
-          summary.failed += batch.length;
-          batch.forEach((f) => left.delete(f.key));
+          fail(batch);
           continue;
         }
         let json;
         try {
           json = await s.client.get(`/v1/files/${fileKey}/nodes?ids=${idsParam(batch)}`, `the nodes call for ${batch.length} frame(s) of ${fileKey}`, s.call(fileKey, batch.length, "nodes"));
+          s.breaker.ok();
         } catch (e) {
-          if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
-          summary.failed += batch.length;
-          batch.forEach((f) => left.delete(f.key));
+          settle(s, e);
+          // A batch that outlasted its retries is asked for again one frame a call, once, so one heavy frame that
+          // keeps timing out does not sink the others with it.
+          if (e.transient && batch.length > 1) {
+            s.err(`${fileKey}: ${e.message}; asking for its ${batch.length} frame(s) one a call`);
+            queue.splice(qi + 1, 0, ...batch.map((f) => [f]));
+            continue;
+          }
+          fail(batch);
           s.err(`${fileKey}: ${e.message}; ${batch.length} frame(s) not fetched`);
           if (e.status === 404) fileGone = true;
           continue;
@@ -382,6 +490,11 @@ export async function restFetch(s, frames, { perCall = NODES_PER_CALL, force = f
             const rec = await buildRecord(entry, { tokens, page: page(f.key) });
             const r = sync.storeFrame(ctx, idx, fileKey, f.key, { x: flatItems(rec), H: rec.hash, pg: rec.page, n: rec.name, w: rec.w, h: rec.h }, at, { src: "rest", lastModified: json.lastModified });
             if (r.error) throw new Error(r.error);
+            // The plugin hash on record, if any, as the base hash-ingest compares later live hashes with: one unlike
+            // it means the frame changed after this build. A hash taken before an edit this build already holds
+            // can only flag the spec stale once too often, never miss a change.
+            const live = st.live[f.key];
+            if (live && typeof live.h === "string") idx.frames[f.key].liveBase = live.h;
             delete st.partial[f.key];
             stored++;
             summary.fetched++;
@@ -418,7 +531,7 @@ export async function restRender(s, frames, { scale = 1, force = false } = {}) {
   try {
     for (const [fileKey, list] of byFile(frames)) {
       const lastModified = await probe(s, fileKey, list[0].node).catch((e) => {
-        if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
+        settle(s, e);
         s.err(`${fileKey}: ${e.message}; rendering without a lastModified`);
         return null;
       });
@@ -440,8 +553,9 @@ export async function restRender(s, frames, { scale = 1, force = false } = {}) {
         let json;
         try {
           json = await s.client.get(`/v1/images/${fileKey}?ids=${idsParam(batch)}&format=png&scale=${scale}`, `the images call for ${batch.length} frame(s) of ${fileKey}`, s.call(fileKey, batch.length, "images"));
+          s.breaker.ok();
         } catch (e) {
-          if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
+          settle(s, e);
           summary.failed += batch.length;
           batch.forEach((f) => left.delete(f.key));
           s.err(`${fileKey}: ${e.message}; ${batch.length} frame(s) not rendered`);
@@ -536,8 +650,9 @@ export async function restParity(s, frames, { perCall = NODES_PER_CALL } = {}) {
         let json;
         try {
           json = await s.client.get(`/v1/files/${fileKey}/nodes?ids=${idsParam(batch)}`, `the nodes call for ${batch.length} frame(s) of ${fileKey}`, s.call(fileKey, batch.length, "parity"));
+          s.breaker.ok();
         } catch (e) {
-          if (e instanceof ForbiddenError || e instanceof RateLimitStop) throw e;
+          settle(s, e);
           for (const f of batch) {
             left.delete(f.key);
             summary.failed++;
@@ -633,7 +748,7 @@ export async function main(argv, deps = {}) {
   const stdout = deps.stdout || ((s) => process.stdout.write(`${s}\n`));
   const stderr = deps.stderr || ((s) => process.stderr.write(`${s}\n`));
   if (!SUMMARY[cmd]) {
-    stderr("usage: node figma/rest.mjs rest-fetch | rest-render | rest-parity (--frames <json> | --file <key> --nodes a,b) [--rate N] [--burst N] [--per-call N] [--max-wait S] [--force]; rest-parity also takes --sample N and needs --out <file>");
+    stderr("usage: node figma/rest.mjs rest-fetch | rest-render | rest-parity (--frames <json> | --file <key> --nodes a,b) [--rate N] [--burst N] [--per-call N] [--max-wait S] [--force]; rest-fetch also takes --recheck-rest; rest-parity also takes --sample N and needs --out <file>");
     return EXIT.usage;
   }
   const summary = SUMMARY[cmd]();
@@ -665,9 +780,19 @@ export async function main(argv, deps = {}) {
     if (opts.perCall > 50) throw new UsageError("--per-call is at most 50");
     if (opts.scale < 0.01 || opts.scale > 4) throw new UsageError("--scale is 0.01 to 4");
     const sample = cmd === "rest-parity" ? numOf(args, "--sample", 0, { min: -1, int: true }) : 0;
+    const recheck = cmd === "rest-fetch" && args.includes("--recheck-rest");
     const outFile = argOf(args, "--out");
     if (cmd === "rest-parity" && !outFile) throw new UsageError("rest-parity needs --out <file> for its report");
-    let frames = framesFrom(args, { allowNone: sample > 0 });
+    const bad = [];
+    let frames = framesFrom(args, { allowNone: sample > 0 || recheck, onBad: (m) => bad.push(m) });
+    for (const m of bad) stderr(redact(`${m}; counted failed`));
+    summary.failed += bad.length;
+    if (recheck) {
+      const named = new Set(frames.map((f) => f.key));
+      const more = storedRestFrames(ctx).filter((f) => !named.has(f.key));
+      stderr(`--recheck-rest: ${more.length} stored REST spec(s) added to the run`);
+      frames = frames.concat(more);
+    }
     const fullDeps = {
       token: raw,
       fetch: deps.fetch || globalThis.fetch,
@@ -678,12 +803,13 @@ export async function main(argv, deps = {}) {
       burst: opts.burst,
       maxWaitMs: opts.maxWaitMs,
     };
-    s = session(ctx, fullDeps, summary);
+    // rest-parity writes only its report: its calls are counted in the summary, not appended to the ledger.
+    s = session(ctx, fullDeps, summary, { writeLedger: cmd !== "rest-parity" });
     if (cmd === "rest-fetch") await restFetch(s, frames, opts);
     else if (cmd === "rest-render") await restRender(s, frames, opts);
     else {
-      if (!frames.length) frames = sampleFrames(ctx, sample);
-      if (!frames.length) throw new UsageError("--sample found no stored plugin-built spec to compare");
+      if (!frames.length && sample > 0) frames = sampleFrames(ctx, sample);
+      if (!frames.length && !bad.length) throw new UsageError("--sample found no stored plugin-built spec to compare");
       const report = await restParity(s, frames, opts);
       fs.mkdirSync(path.dirname(path.resolve(outFile)), { recursive: true });
       fs.writeFileSync(outFile, redact(outFile.endsWith(".md") ? parityMarkdown(report) : JSON.stringify(report, null, 1) + "\n"));
@@ -703,6 +829,10 @@ export async function main(argv, deps = {}) {
     if (e instanceof RateLimitStop) {
       say(e.message);
       return done(EXIT.rateLimited);
+    }
+    if (e instanceof UnreachableStop) {
+      say(e.message);
+      return done(EXIT.unreachable);
     }
     say(`rest: ${e && e.message ? e.message : e}`);
     return done(EXIT.error);

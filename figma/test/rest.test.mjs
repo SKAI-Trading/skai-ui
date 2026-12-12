@@ -463,8 +463,8 @@ function harness() {
   /** The fake api.figma.com: a probe (depth=1), the nodes call, the images call. `route` can answer first. */
   h.route = null;
   h.fetch = async (url, init) => {
-    h.calls.push({ url, at: h.clock, token: init && init.headers ? init.headers["X-Figma-Token"] : undefined });
-    const routed = h.route && (await h.route(url, h.calls.length));
+    h.calls.push({ url, at: h.clock, token: init && init.headers ? init.headers["X-Figma-Token"] : undefined, redirect: init ? init.redirect : undefined });
+    const routed = h.route && (await h.route(url, h.calls.length, init));
     if (routed) return routed;
     const u = new URL(url);
     if (u.pathname.startsWith(`/v1/files/${FK}/nodes`)) {
@@ -670,13 +670,25 @@ test("rest-fetch with --frames takes the JSON contract, 5 frames a call, and cou
   assert.deepEqual(h.ledger().map((l) => l.frames), [5, 2]);
 });
 
-test("a malformed --frames file is a usage error (exit 2) and calls nothing", async () => {
+test("a --frames entry that is not a frame is counted failed and the rest still run; a file that is not an array is exit 2", async () => {
   const h = harness();
   const file = path.join(h.ctx.figmaDir, "bad.json");
-  fs.writeFileSync(file, JSON.stringify([{ fileKey: FK }]));
-  assert.equal(await h.run(["rest-fetch", "--frames", file]), 2);
+  fs.writeFileSync(file, JSON.stringify([{ fileKey: FK, node: "10:1" }, { fileKey: FK }, null, { fileKey: "short", node: "1:1" }, { fileKey: FK, node: "not-a-node" }, { fileKey: FK, node: "10-1" }]));
+  assert.equal(await h.run(["rest-fetch", "--frames", file]), 0, h.err.join("\n"));
+  assert.deepEqual(h.last(), { fetched: 1, skipped: 0, failed: 4, calls: 1 });
+  assert.equal(h.err.filter((l) => /counted failed$/.test(l)).length, 4);
+  const allBad = path.join(h.ctx.figmaDir, "all-bad.json");
+  fs.writeFileSync(allBad, JSON.stringify([{ fileKey: FK }]));
+  h.calls.length = 0;
+  assert.equal(await h.run(["rest-fetch", "--frames", allBad]), 0);
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 1, calls: 0 });
+  for (const body of ['{"fileKey": "x"}', "not json"]) {
+    fs.writeFileSync(file, body);
+    assert.equal(await h.run(["rest-fetch", "--frames", file]), 2);
+    assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 0, calls: 0 });
+  }
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1,bad"]), 2);
   assert.equal(h.calls.length, 0);
-  assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 0, calls: 0 });
 });
 
 test("a REST spec whose file lastModified has not moved is skipped after one probe; once it moves, the frame is fetched again", async () => {
@@ -725,6 +737,44 @@ test("storing a frame over REST ends a use_figma transfer of it that was part-wa
   assert.deepEqual(sync.loadState(h.ctx).partial, {});
 });
 
+test("a frame live in Figma with no catalog row takes its page name from coverage.json", async () => {
+  const h = harness();
+  h.ctx._catalog = { registry: { frames: {} }, coverage: { pages: [{ fileKey: FK, pageId: "1:1", pageName: "Live only page", liveOnly: [{ id: "10-1", name: "Card", type: "FRAME" }] }] }, frames: [] };
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1"]), 0, h.err.join("\n"));
+  const e = sync.loadIndex(h.ctx).frames[`${FK}:10:1`];
+  assert.equal(e.page, "Live only page");
+  assert.equal(JSON.parse(fs.readFileSync(path.join(h.ctx.figmaDir, e.path), "utf8")).page, "Live only page");
+  h.ctx._catalog = { registry: { frames: { a: { fileKey: FK, node: "10:1", page: "Registry page" } } }, coverage: h.ctx._catalog.coverage, frames: [] };
+  assert.equal(rest.pageOf(h.ctx, sync.loadIndex(h.ctx))(`${FK}:10:1`), "Registry page");
+});
+
+test("--recheck-rest names every stored REST spec; one whose file moved is marked stale, and stays marked when its fetch fails", async () => {
+  const h = harness();
+  await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1"]);
+  h.calls.length = 0;
+  assert.equal(await h.run(["rest-fetch", "--recheck-rest"]), 0, h.err.join("\n"));
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 1, failed: 0, calls: 1 });
+  assert.match(h.calls[0].url, /depth=1/);
+  h.calls.length = 0;
+  h.lastModified = LM2;
+  h.route = (url) => (new URL(url).searchParams.get("depth") === "1" ? null : reply(500, { status: 500, err: "boom" }));
+  assert.equal(await h.run(["rest-fetch", "--recheck-rest", "--rate", "600"]), 0);
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 1, calls: 1 + rest.MAX_RETRIES + 1 });
+  const e = sync.loadIndex(h.ctx).frames[`${FK}:10:1`];
+  assert.equal(e.stale, true);
+  assert.equal(e.lastModified, LM1);
+  h.route = null;
+  h.entry = restEntry({ title: "Buy No" });
+  assert.equal(await h.run(["rest-fetch", "--recheck-rest"]), 0);
+  assert.deepEqual(h.last(), { fetched: 1, skipped: 0, failed: 0, calls: 1 });
+  const after = sync.loadIndex(h.ctx).frames[`${FK}:10:1`];
+  assert.equal(after.stale, undefined);
+  assert.equal(after.lastModified, LM2);
+  h.calls.length = 0;
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "20:1", "--recheck-rest"]), 0);
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 1, failed: 1, calls: 2 });
+});
+
 // ── pacing and errors ────────────────────────────────────────────────────────
 
 /** A bare client over a fake fetch answering from a list, recording each request's time. */
@@ -762,6 +812,15 @@ test("a 429 waits the Retry-After it carries, then the call goes again", async (
   assert.deepEqual(p.seen, [{ status: 429, ok: false }, { status: 200, ok: true }]);
 });
 
+test("a 429 with no Retry-After, or an empty one, waits 60 s and doubles each time, and stops once that passes --max-wait", async () => {
+  const p = paced([{ status: 429, headers: { "x-figma-rate-limit-type": "high" } }, { status: 429, headers: { "retry-after": " ", "x-figma-rate-limit-type": "high" } }, { status: 200 }]);
+  assert.deepEqual(await p.client.get("/v1/x", "x"), { ok: true });
+  assert.deepEqual(p.at, [0, 60000, 180000]);
+  const q = paced(Array.from({ length: 10 }, () => ({ status: 429, headers: { "x-figma-rate-limit-type": "high" } })));
+  await assert.rejects(q.client.get("/v1/x", "x"), (e) => e instanceof rest.RateLimitStop && /asked for 960 s/.test(e.message));
+  assert.deepEqual(q.at, [0, 60000, 180000, 420000, 900000]);
+});
+
 test("a 429 for a low-limit seat, or one asking past --max-wait, stops the run with exit 5", async () => {
   const low = paced([{ status: 429, headers: { "retry-after": "86400", "x-figma-rate-limit-type": "low" } }]);
   await assert.rejects(low.client.get("/v1/x", "x"), (e) => e instanceof rest.RateLimitStop && /low/.test(e.message));
@@ -784,6 +843,49 @@ test("a 5xx backs off 2 s, then 4 s, before the call goes again", async () => {
   assert.deepEqual(await r.client.get("/v1/x", "x"), { ok: true });
   assert.deepEqual(r.at, [0, 2000]);
   assert.deepEqual(r.seen, [{ status: 200, ok: false }, { status: 200, ok: true }]);
+});
+
+test("a nodes call that outlasts its retries is asked for again one frame a call, so one heavy frame fails alone", async () => {
+  const h = harness();
+  h.route = (url) => {
+    const ids = new URL(url).searchParams.get("ids");
+    return ids === "10%3A1" || ids === "10:1" ? null : reply(504, { status: 504, err: "timeout" });
+  };
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1,20:2", "--rate", "600"]), 0, h.err.join("\n"));
+  const tries = rest.MAX_RETRIES + 1;
+  assert.deepEqual(h.last(), { fetched: 1, skipped: 0, failed: 1, calls: tries + 1 + tries });
+  assert.deepEqual([...new Set(h.calls.map((c) => new URL(c.url).searchParams.get("ids")))], ["10:1,20:2", "10:1", "20:2"]);
+  assert.equal(sync.loadIndex(h.ctx).frames[`${FK}:10:1`].src, "rest");
+});
+
+test("after 3 calls in a row fail past their retries the run stops with exit 6, still printing the summary", async () => {
+  const h = harness();
+  h.route = () => reply(503, { status: 503, err: "unavailable" });
+  const nodes = Array.from({ length: 10 }, (_, i) => `20:${i + 1}`).join(",");
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", nodes]), 6);
+  const tries = rest.MAX_RETRIES + 1;
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 10, calls: rest.BREAKER * tries });
+  assert.equal(h.err.filter((l) => /unreachable/.test(l)).length, 1);
+  assert.ok(h.clock - Date.parse("2026-12-12T00:00:00Z") < 5 * 60000, `stopped after ${(h.clock - Date.parse("2026-12-12T00:00:00Z")) / 1000} s`);
+  // A call that succeeds in between starts the count again.
+  const ok = harness();
+  ok.route = (url) => (new URL(url).searchParams.get("ids") === "10:1" ? null : reply(503, {}));
+  assert.equal(await ok.run(["rest-fetch", "--file", FK, "--nodes", "20:2,20:3,10:1,20:4,20:5", "--per-call", "1"]), 0, ok.err.join("\n"));
+  assert.deepEqual(ok.last(), { fetched: 1, skipped: 0, failed: 4, calls: 4 * tries + 1 });
+});
+
+test("a redirect is not followed, so the token never reaches another host", async () => {
+  const h = harness();
+  h.route = async (url, _n, init) => {
+    if (new URL(url).hostname !== "api.figma.com") return reply(200, { nodes: {} });
+    if (init && (init.redirect === "manual" || init.redirect === "error")) return new Response(null, { status: 302, headers: { location: "https://elsewhere.example/steal" } });
+    // What fetch does by default: follows the redirect, X-Figma-Token and all.
+    return h.fetch("https://elsewhere.example/steal", init);
+  };
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1"]), 0);
+  assert.deepEqual(h.last(), { fetched: 0, skipped: 0, failed: 1, calls: 1 });
+  assert.deepEqual(h.calls.map((c) => [new URL(c.url).hostname, c.redirect]), [["api.figma.com", "manual"]]);
+  assert.match(h.ledger()[0].note, /http 302/);
 });
 
 test("a 403 stops the run at once with one line and exit 3, and the frames not reached count as failed", async () => {
@@ -842,20 +944,52 @@ function walk(dir) {
 
 // ── the store's other passes ─────────────────────────────────────────────────
 
-test("the plugin hash pass leaves a REST spec alone, and still marks a plugin spec whose hash moved stale", async () => {
+let hashNonce = 0;
+/** One hash-ingest pass over the fixture file: {node: live plugin hash}. */
+function hashPass(h, frames, missing = []) {
+  const result = { v: 1, kind: "hash", file: FK, nonce: `n-hash-rest-${hashNonce++}`, frames, missing, errors: {}, rest: [] };
+  result.sum = fnv1a64(canonicalJson(result));
+  return sync.hashIngest(h.ctx, result);
+}
+
+test("the hash pass never compares a REST spec's hash with the plugin's, but marks it stale once the live plugin hash moves", async () => {
   const h = harness();
   await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1"]);
   const idx = sync.loadIndex(h.ctx);
   idx.frames[`${FK}:30:1`] = { page: "p", name: "plugin", w: 1, h: 1, hash: "0000000000000000", syncedAt: "x", bytes: 1, path: `store/${FK}/30-1.json` };
   sync.writeIndex(h.ctx, idx);
-  const result = { v: 1, kind: "hash", file: FK, nonce: "n-hash-rest", frames: { "10:1": "ffffffffffffffff", "30:1": "1111111111111111" }, missing: [], errors: {}, rest: [] };
-  result.sum = fnv1a64(canonicalJson(result));
-  const r = sync.hashIngest(h.ctx, result);
-  assert.equal(r.restSpecs, 1);
-  assert.deepEqual(r.stale, [`${FK}:30:1`]);
-  const after = sync.loadIndex(h.ctx).frames;
-  assert.equal(after[`${FK}:10:1`].stale, undefined);
-  assert.equal(after[`${FK}:30:1`].stale, true);
+  const key = `${FK}:10:1`;
+  assert.equal(sync.loadIndex(h.ctx).frames[key].liveBase, undefined, "no live hash was on record when it was stored");
+  // The first pass after the REST build takes its live hash as the base; the REST hash differs and is not compared.
+  const r1 = hashPass(h, { "10:1": "1111111111111111", "30:1": "2222222222222222" });
+  assert.equal(r1.restSpecs, 1);
+  assert.deepEqual(r1.stale, [`${FK}:30:1`]);
+  let e = sync.loadIndex(h.ctx).frames[key];
+  assert.equal(e.stale, undefined);
+  assert.equal(e.liveBase, "1111111111111111");
+  const r2 = hashPass(h, { "10:1": "1111111111111111" });
+  assert.deepEqual([r2.fresh, r2.stale], [1, []]);
+  // The design moved between two passes: the REST spec is stale, and extract-script plans it.
+  const r3 = hashPass(h, { "10:1": "3333333333333333" });
+  assert.deepEqual(r3.stale, [key]);
+  e = sync.loadIndex(h.ctx).frames[key];
+  assert.equal(e.stale, true);
+  const tracked = [{ key, fileKey: FK, node: "10:1", pageId: "1:1", order: 0 }];
+  const plan = (await import("../lib/pack.mjs")).planExtract({ frames: tracked, index: sync.loadIndex(h.ctx), state: sync.loadState(h.ctx), rank: () => 0 });
+  assert.deepEqual(plan && plan.keys, [key]);
+  // rest-fetch fetches a stale spec, and takes the live hash now on record as the new base.
+  h.calls.length = 0;
+  assert.equal(await h.run(["rest-fetch", "--file", FK, "--nodes", "10:1"]), 0);
+  assert.deepEqual(h.last(), { fetched: 1, skipped: 0, failed: 0, calls: 1 });
+  e = sync.loadIndex(h.ctx).frames[key];
+  assert.deepEqual([e.stale, e.liveBase], [undefined, "3333333333333333"]);
+  assert.deepEqual(hashPass(h, { "10:1": "3333333333333333" }).stale, []);
+  assert.deepEqual(hashPass(h, { "10:1": "4444444444444444" }).stale, [key]);
+  // A live hash equal to the REST spec's own hash is fresh outright; a node gone from Figma is stale.
+  assert.deepEqual(hashPass(h, { "10:1": e.hash }).stale, []);
+  assert.equal(sync.loadIndex(h.ctx).frames[key].stale, undefined);
+  hashPass(h, {}, ["10:1"]);
+  assert.equal(sync.loadIndex(h.ctx).frames[key].stale, true);
 });
 
 test("REST calls are in the ledger but do not count against the daily use_figma budget", () => {
@@ -920,5 +1054,6 @@ test("rest-parity writes nothing to the store, finds the twin clean, and names t
   assert.deepEqual(h.last(), { compared: 1, clean: 0, differing: 1, noPluginSpec: 0, failed: 1, calls: 1 });
   assert.match(fs.readFileSync(md, "utf8"), /\| 10:2 \| "Title" \| tx\.c \| "Buy Yes" \| "Buy No" \|/);
   assert.deepEqual(walk(h.ctx.storeDir).map((f) => [f, fs.readFileSync(f, "utf8")]), before);
+  assert.equal(fs.existsSync(h.ctx.ledgerFile), false, "rest-parity counts its calls in its summary, not in the ledger");
   assert.equal(await h.run(["rest-parity", "--file", FK, "--nodes", "10:1"]), 2);
 });
