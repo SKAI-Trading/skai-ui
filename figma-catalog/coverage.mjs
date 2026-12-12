@@ -66,6 +66,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { bindTable, orderTables } from "./vverify-tables.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const LIVE = path.join(DIR, "live");
@@ -297,6 +298,83 @@ if (process.argv.includes("--self-test")) {
   }
   console.log(`self-test: ${pok}/${precedence.length} verdict-precedence cases.`);
 
+  // A batch's own table (vverify.<section>.<HQ-n>.tsv) binds like the shared one
+  // and applies after it. `isSec` stands in for pages.json: wallet-2 is live,
+  // trench is retired, and "odd.HQ-5" is a section whose own name ends like a tag.
+  const LIVE_SECS = new Set(["wallet-2", "trade-2", "odd.HQ-5", "odd"]);
+  const RETIRED_SECS = new Set(["trench"]);
+  const isSec = (s) => LIVE_SECS.has(s) || RETIRED_SECS.has(s);
+  const bind = (f) => bindTable(f, isSec);
+  const binds = (f, section, tag) => {
+    const b = bind(f);
+    return !!b && b.section === section && b.tag === tag && isSec(b.section);
+  };
+  const unmapped = (f) => {
+    const b = bind(f);
+    return !!b && !isSec(b.section) && b.tag === null;
+  };
+  // A table as the readdir loop builds it: bound, then ordered, then merged.
+  const table = (file, lines) => {
+    const b = bind(file);
+    return { file, tag: b.tag, retired: !LIVE_SECS.has(b.section) && RETIRED_SECS.has(b.section), lines };
+  };
+  const merged = (files, key) => mergeVerdicts(orderTables(files)).get(key)?.verdict;
+  const batches = [
+    ["a section's shared table binds as before", binds("vverify.wallet-2.tsv", "wallet-2", null)],
+    ["a batch's table binds to its section", binds("vverify.wallet-2.HQ-1911.tsv", "wallet-2", "HQ-1911")],
+    ["...a retired section's batch table too", binds("vverify.trench.HQ-7.tsv", "trench", "HQ-7")],
+    ["the full name is tried first: a section named like a tag keeps its table", binds("vverify.odd.HQ-5.tsv", "odd.HQ-5", null)],
+    ["a tag with a leading zero does not bind", unmapped("vverify.wallet-2.HQ-012.tsv")],
+    ["...nor HQ-0", unmapped("vverify.wallet-2.HQ-0.tsv")],
+    ["...nor a lower-case tag", unmapped("vverify.wallet-2.hq-12.tsv")],
+    ["...nor a tag with letters after the number", unmapped("vverify.wallet-2.HQ-12a.tsv")],
+    ["...nor a tag that is not HQ-<n>", unmapped("vverify.wallet-2.W-12.tsv")],
+    ["a batch table for no section is reported, not bound", unmapped("vverify.nosuch.HQ-5.tsv")],
+    ["a name that is no section and carries no tag is reported as before", unmapped("vverify.nosuch.tsv")],
+    ["a status file is not a vverify table", bind("status.wallet-2.tsv") === null],
+    ["...nor a backup of one", bind("vverify.wallet-2.tsv.bak") === null],
+    [
+      "with no batch table the order is the order given, so nothing that binds today moves",
+      orderTables([table("vverify.trench.tsv", []), table("vverify.wallet-2.tsv", []), table("vverify.trade-2.tsv", [])])
+        .map((t) => t.file)
+        .join(",") === "vverify.trench.tsv,vverify.wallet-2.tsv,vverify.trade-2.tsv",
+    ],
+    [
+      "batch tables follow every shared table, by HQ number and not by spelling",
+      orderTables([
+        table("vverify.wallet-2.HQ-20.tsv", []),
+        table("vverify.wallet-2.tsv", []),
+        table("vverify.trade-2.HQ-3.tsv", []),
+        table("vverify.trade-2.tsv", []),
+      ])
+        .map((t) => t.file)
+        .join(",") === "vverify.wallet-2.tsv,vverify.trade-2.tsv,vverify.trade-2.HQ-3.tsv,vverify.wallet-2.HQ-20.tsv",
+    ],
+    [
+      "a batch's line beats the shared table's on the same frame, though its file sorts first",
+      merged([table("vverify.wallet-2.HQ-1911.tsv", [["W|1-2", "match"]]), table("vverify.wallet-2.tsv", [["W|1-2", "partial"]])], "W|1-2") === "match",
+    ],
+    [
+      "...and the shared table still decides the frames no batch names",
+      merged([table("vverify.wallet-2.HQ-1911.tsv", [["W|1-2", "match"]]), table("vverify.wallet-2.tsv", [["W|3-4", "partial"]])], "W|3-4") === "partial",
+    ],
+    [
+      "a later batch beats an earlier one on the same frame",
+      merged([table("vverify.wallet-2.HQ-30.tsv", [["W|1-2", "partial"]]), table("vverify.wallet-2.HQ-1911.tsv", [["W|1-2", "match"]])], "W|1-2") === "match",
+    ],
+    [
+      "a retired section's batch table only fills, as its shared table does",
+      merged([table("vverify.trench.HQ-9.tsv", [["W|1-2", "deferred"]]), table("vverify.trade-2.tsv", [["W|1-2", "match"]])], "W|1-2") === "match" &&
+        merged([table("vverify.trench.HQ-9.tsv", [["W|5-6", "deferred"]]), table("vverify.trade-2.tsv", [["W|1-2", "match"]])], "W|5-6") === "deferred",
+    ],
+  ];
+  let bok = 0;
+  for (const [label, got] of batches) {
+    if (got) bok++;
+    console.log(`  ${got ? "PASS" : "FAIL"}  ${label}`);
+  }
+  console.log(`self-test: ${bok}/${batches.length} batch-table cases.`);
+
   const rejected = (name) => AUTHOR_REJECTED.some((re) => re.test(name));
   const KEY = "M6r9FEn042UWTQD1zvy6GM";
   const parse1 = (line) => parseFurnitureOverrides(line);
@@ -343,7 +421,9 @@ if (process.argv.includes("--self-test")) {
     console.log(`  ${got ? "PASS" : "FAIL"}  ${label}`);
   }
   console.log(`self-test: ${dok}/${defects.length} frame-defect cases.`);
-  process.exit(ok === cases.length && pok === precedence.length && fok === furniture.length && dok === defects.length ? 0 : 1);
+  process.exit(
+    ok === cases.length && pok === precedence.length && bok === batches.length && fok === furniture.length && dok === defects.length ? 0 : 1,
+  );
 }
 
 // ---------------------------------------------------------------------------
@@ -680,7 +760,9 @@ const ambiguousMatchedOn = new Map();
 // RETIRED section (pages.json `retiredSections`: trade-bugrefs and trench, both
 // folded into trade on 2026-07-27) binds through the fileKey recorded there, at
 // the lowest precedence (see mergeVerdicts). A vverify file whose section is in
-// neither is reported and skipped rather than guessed at.
+// neither is reported and skipped rather than guessed at. A batch's own table,
+// vverify.<section>.<HQ-n>.tsv (added 2026-12-12), binds to <section> exactly as
+// the shared table does and applies after every shared table (vverify-tables.mjs).
 //
 // ⚠ apply-verify.mjs binds by REGISTRY section and reads no retired table, so an
 // active line in one reaches this tally and not registry.json. Every line in
@@ -732,16 +814,23 @@ const visualRetired = [];
   for (const [s, r] of Object.entries(pagesJson.retiredSections || {}))
     if (!s.startsWith("_") && r && typeof r.fileKey === "string") retiredFile.set(s, r.fileKey);
   const tables = [];
+  // A section's shared table and each batch's own table (vverify.<section>.<HQ-n>.tsv)
+  // bind the same way; vverify-tables.mjs says how, and puts the batch tables after
+  // the shared ones so a batch's line stands where appending it would have put it.
+  const bound = [];
   for (const f of fs.readdirSync(DIR)) {
-    const m = /^vverify\.(.+)\.tsv$/.exec(f);
-    if (!m) continue;
-    // A live section wins the name: a section listed on a page is never retired.
-    const retired = !sectionFile.has(m[1]) && retiredFile.has(m[1]);
-    const fk = sectionFile.get(m[1]) || retiredFile.get(m[1]);
-    if (!fk) {
+    const b = bindTable(f, (s) => sectionFile.has(s) || retiredFile.has(s));
+    if (!b) continue;
+    if (!sectionFile.has(b.section) && !retiredFile.has(b.section)) {
       visualUnmapped.push(f);
       continue;
     }
+    bound.push({ file: f, tag: b.tag, section: b.section });
+  }
+  for (const { file: f, section } of orderTables(bound)) {
+    // A live section wins the name: a section listed on a page is never retired.
+    const retired = !sectionFile.has(section) && retiredFile.has(section);
+    const fk = sectionFile.get(section) || retiredFile.get(section);
     const lines = [];
     for (const line of fs.readFileSync(path.join(DIR, f), "utf8").split(/\r?\n/)) {
       if (!line.trim() || isCommentLine(line)) continue;

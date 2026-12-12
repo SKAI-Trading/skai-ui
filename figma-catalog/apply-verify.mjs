@@ -11,6 +11,10 @@
  * vverify line:  node-id <TAB> verdict <TAB> shotPath <TAB> note
  *   verdict ∈ match | partial | deferred | not-wired
  *
+ * A batch may write its own table, vverify.<section>.<HQ-n>.tsv, instead of
+ * appending to the section's shared one; it is read after the shared table
+ * (vverify-tables.mjs, SCHEMA.md "vverify tables").
+ *
  * `not-wired` (added 2026-07-25 for the all-sections wired-verification sweep):
  * a frame the visual/code pass confirmed has ZERO implementation in the app.
  * It folds a `[vverify: not-wired ...]` marker like the others, sets verifiedAt
@@ -34,12 +38,31 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import assert from "node:assert/strict";
+import { bindTable, orderTables } from "./vverify-tables.mjs";
 
 const MARKER = /\s*\[vverify:[\s\S]*$/;
 
 function shouldStampVerification(frame, marker) {
   const previousMarker = (frame.notes || "").match(MARKER)?.[0].trim();
   return !frame.verifiedAt || previousMarker !== marker;
+}
+
+/*
+  The tables one registry section's verdicts are read from, in the order they
+  apply (a later line wins): its shared table vverify.<section>.tsv when there
+  is one, then each batch's own table vverify.<section>.<HQ-n>.tsv (added
+  2026-12-12), lowest HQ number first, the order coverage.mjs applies them in.
+  `names` is the folder listing and `sections` the registry's sections. A
+  retired section is in neither the registry nor this list, so its batch tables,
+  like its shared table, reach coverage.json and not registry.json.
+*/
+function sectionTables(sec, hasShared, names, sections) {
+  const batches = [];
+  for (const f of names) {
+    const b = bindTable(f, (s) => sections.has(s));
+    if (b && b.tag && b.section === sec) batches.push({ file: f, tag: b.tag });
+  }
+  return [...(hasShared ? [`vverify.${sec}.tsv`] : []), ...orderTables(batches).map((t) => t.file)];
 }
 
 if (process.argv.includes("--self-test")) {
@@ -51,6 +74,26 @@ if (process.argv.includes("--self-test")) {
   assert.equal(shouldStampVerification(frame, "[vverify: partial | shot.png | measured]"), true);
   assert.equal(shouldStampVerification({ ...frame, notes: "No verdict yet" }, marker), true);
   console.log("apply-verify self-test: 5 verification timestamp cases passed");
+
+  const secs = new Set(["wallet", "wallet-2", "trade"]);
+  const names = [
+    "vverify.wallet-2.HQ-20.tsv",
+    "vverify.wallet-2.tsv",
+    "vverify.wallet-2.HQ-3.tsv",
+    "vverify.wallet.HQ-4.tsv",
+    "vverify.trench.HQ-6.tsv",
+    "vverify.wallet-2.HQ-07.tsv",
+    "status.wallet-2.tsv",
+  ];
+  // The shared table first, then the section's batch tables by HQ number, never another section's.
+  assert.deepEqual(sectionTables("wallet-2", true, names, secs), ["vverify.wallet-2.tsv", "vverify.wallet-2.HQ-3.tsv", "vverify.wallet-2.HQ-20.tsv"]);
+  // A section with only a batch table still reads it.
+  assert.deepEqual(sectionTables("wallet", false, names, secs), ["vverify.wallet.HQ-4.tsv"]);
+  // A section with no batch table reads its shared table alone, as before.
+  assert.deepEqual(sectionTables("trade", true, names, secs), ["vverify.trade.tsv"]);
+  // A retired section's batch table is not read here, as its shared table is not.
+  assert.deepEqual(sectionTables("trench", false, names, secs), []);
+  console.log("apply-verify self-test: 4 batch-table cases passed");
   process.exit(0);
 }
 
@@ -99,30 +142,37 @@ let loaded = 0;
 // verdict down, and the frame still read as unverified. The skip stays, because
 // guessing what an unrecognised word meant would be worse, but it is now LOUD.
 const unknown = [];
+// A batch's own table, vverify.<section>.<HQ-n>.tsv (added 2026-12-12), binds to
+// its registry section as the shared table does, and is read after it (see
+// sectionTables), so its line replaces the shared table's line on the same frame
+// exactly as appending it there would have.
+const SECTION_SET = new Set(SECTIONS);
+const NAMES = fs.readdirSync(DIR);
 for (const sec of SECTIONS) {
-  const p = path.join(DIR, `vverify.${sec}.tsv`);
-  if (!fs.existsSync(p)) continue;
-  for (const line of fs.readFileSync(p, "utf8").split("\n")) {
-    if (!line.trim() || line.startsWith("#")) continue;
-    const [node, verdict, shot, ...rest] = line.split("\t");
-    const v = (verdict || "").trim();
-    // The header row names its own columns; it is not a dropped measurement.
-    if (v === "verdict" && node.trim() === "node") continue;
-    if (!VALID.has(v)) {
-      unknown.push(`vverify.${sec}.tsv ${node.trim()} -> "${v}"`);
-      continue;
+  const hasShared = fs.existsSync(path.join(DIR, `vverify.${sec}.tsv`));
+  for (const file of sectionTables(sec, hasShared, NAMES, SECTION_SET)) {
+    for (const line of fs.readFileSync(path.join(DIR, file), "utf8").split("\n")) {
+      if (!line.trim() || line.startsWith("#")) continue;
+      const [node, verdict, shot, ...rest] = line.split("\t");
+      const v = (verdict || "").trim();
+      // The header row names its own columns; it is not a dropped measurement.
+      if (v === "verdict" && node.trim() === "node") continue;
+      if (!VALID.has(v)) {
+        unknown.push(`${file} ${node.trim()} -> "${v}"`);
+        continue;
+      }
+      const note = rest.join("\t").trim();
+      if (v === "ruled-out" && !(RULING_WORD.test(note) && RULING_DATE.test(note))) {
+        ruledOutUncited.push(`${file} ${node.trim()}`);
+        continue;
+      }
+      byKey[`${sec}/${node.trim()}`] = {
+        verdict: v,
+        shot: (shot || "").trim(),
+        note,
+      };
+      loaded++;
     }
-    const note = rest.join("\t").trim();
-    if (v === "ruled-out" && !(RULING_WORD.test(note) && RULING_DATE.test(note))) {
-      ruledOutUncited.push(`vverify.${sec}.tsv ${node.trim()}`);
-      continue;
-    }
-    byKey[`${sec}/${node.trim()}`] = {
-      verdict: v,
-      shot: (shot || "").trim(),
-      note,
-    };
-    loaded++;
   }
 }
 

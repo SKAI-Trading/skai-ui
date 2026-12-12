@@ -90,6 +90,8 @@ frames with plain design-state names like `Desktop Full Game - Roll Over`).
 | `FILE_ROUTING.md` | which Figma FILE each page really lives in, and why the "old file / retry in the live file" rule is wrong for most sections | `figma.root.children` per file | yes |
 | `TOKENS.md` | **layer E (started)** — Figma's radius scale vs the class we ship, with the conversion table | bound-variable read off 473 nodes | yes |
 | `bp.mjs` | **the breakpoint dimension** — width constants, the verdict vocabulary, the column-6 parser, and the derived design-coverage helper. Imported by `apply-status.mjs` and `bp-report.mjs`; not runnable on its own | — | no |
+| `vverify.<section>.tsv`, `vverify.<section>.<HQ-n>.tsv` | visual verdicts, `node-id <TAB> verdict <TAB> shot <TAB> note`: a section's shared table, and one batch's own table — see "vverify tables" below | hand/agent-authored | no |
+| `vverify-tables.mjs` | which section a vverify table binds to and the order the tables apply in. Imported by `coverage.mjs` and `apply-verify.mjs`; not runnable on its own | — | no |
 | `bp-report.mjs` | breakpoint coverage report **and** the column-6 validator. Exits 1 on a malformed cell. `--gaps` lists every actionable row, `--hygiene` lists orphan and duplicate rows | reads `status.*.tsv` + `registry.json` | no |
 | `gaps.tsv` | **the public gap line** per open frame, shown under its page on skai.trade/status — see "gaps.tsv" below | hand/agent-authored; `gaps.mjs fold` writes it | no |
 | `gaps.mjs` | checks `gaps.tsv` against the open frames `coverage.json` counts (a pipeline step), folds a writing pass's lines in, and exports the open-frame list `scripts/figma/emit-parity-json.mjs` publishes | reads `coverage.json` + `registry.json` + `gaps.tsv` | no |
@@ -691,6 +693,45 @@ which throws `ENOENT C:\dev\stdout` on Windows — see `recurring-issues.md §27
   build-registry alone leaves frames `unknown` until apply-status runs.
 - `families.json.proposedStatus` (likely-done/partial/not-started) is only a
   citation-count PRIOR for triage — never authoritative.
+
+## vverify tables — one per section, and one per batch (added 2026-12-12)
+
+A visual verdict is a line `node-id <TAB> verdict <TAB> shot <TAB> note` in a vverify
+table. Two file names bind to a section:
+
+- `vverify.<section>.tsv` — the section's shared table. Every lane and wave before
+  2026-12-12 appended here.
+- `vverify.<section>.<HQ-n>.tsv` — one batch's own table, named for the HQ item that
+  wrote it (`HQ-` and a number from 1, no leading zero). It holds the lines the batch
+  would otherwise have appended to the shared table, and only for its own frames.
+
+Why the second form exists: every HQ batch of a section that wrote a verdict claimed
+the shared table, and a claim is held until the work is live (10-18 h). So the batches
+of one section ran one at a time, seven Wallet 2 batches over three to five days. A
+batch's own table is claimed by that batch alone.
+
+How a table binds (`vverify-tables.mjs`, read by `coverage.mjs` and `apply-verify.mjs`):
+
+1. The whole name between `vverify.` and `.tsv` is tried as a section first, exactly as
+   before, so no file that bound before binds differently.
+2. Only if that is not a section, a trailing `.HQ-<n>` is split off and the rest must be
+   a live section (`pages.json` `pages[].sections`) or a retired one
+   (`retiredSections`). A retired section's batch table binds at the lowest precedence,
+   as its shared table does, and like it reaches `coverage.json` but not `registry.json`.
+3. Anything else, `vverify.wallet-2.HQ-012.tsv` or `vverify.nosuch.HQ-5.tsv` say, is
+   reported as mapping to no page and is not applied.
+
+Which line wins: a later line still replaces an earlier one. The shared tables apply
+first, in the order they always did, and the batch tables after all of them, lowest HQ
+number first. So a batch's line stands where appending it to the shared table would have
+put it, and a later batch's line on a frame beats an earlier batch's. One consequence:
+a line appended to the shared table later does **not** beat a batch table's line on the
+same frame. To record a newer verdict for a frame a batch table names, write it in a
+newer batch table, or fold the batch table into the shared one first (append its lines
+at the end of `vverify.<section>.tsv` and delete the batch file; the result is the same).
+
+`coverage.mjs --self-test` and `apply-verify.mjs --self-test` pin the binding and the
+order.
 
 
 ## Two data sources that will mislead you (added 2026-08-27)
