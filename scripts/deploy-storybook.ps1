@@ -4,8 +4,10 @@
 # The storybook surface pipeline runs this from main (infra/cicd/config/surfaces.json),
 # and its deploy role may write only s3://skai-trade-docs/ui/* and invalidate
 # E7J1XOWEK55NB, so the targets below must move together with that entry.
-# storybook.skai.trade (bucket skai-storybook, distribution ET8L6FJV9D86M) is the
-# older site that setup-storybook-infra.ps1 built; nothing deploys to it any more.
+# docs.skai.trade/ui/ is the one Storybook URL. storybook.skai.trade (bucket
+# skai-storybook, distribution ET8L6FJV9D86M) is the older site, last deployed
+# 2026-02-01; nothing deploys to it, and storybook-redirect/README.md is the
+# hand-apply card that turns it into a 301 to docs.skai.trade/ui/.
 
 param(
     [switch]$SkipBuild,

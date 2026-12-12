@@ -534,6 +534,6 @@ Brief description of changes
 
 - **Slack**: #frontend-ui
 - **GitHub Issues**: Tag with `ui-library`
-- **Storybook**: https://docs.skai.trade/storybook/
+- **Storybook**: https://docs.skai.trade/ui/
 
 Happy contributing! 🚀
