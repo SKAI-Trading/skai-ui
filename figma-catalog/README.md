@@ -31,7 +31,7 @@ Hand-maintained inputs:
 
 - `<section>.nodes.txt` / `<section>.titles.tsv` — which frames a section owns, and their names.
 - `status.<section>.tsv` — build status per frame or family. **Never regenerate one**; they are the record.
-- `vverify.<section>.tsv` — visual verification verdicts.
+- `vverify.<section>.tsv` — visual verification verdicts. A batch may write its own, `vverify.<section>.<HQ-n>.tsv`, read after the shared one (`SCHEMA.md`, "vverify tables").
 - `pages.json` — page → section mapping, `retiredSections` (the file a folded section's vverify table binds to), `outOfScope` reasons, the change log.
 - `live/_pages.json` — the live page manifest. Its `scope` column is a ruling, not a measurement.
 - `bugref-aliases.tsv` — bug-report node ids → covering frame, and ids certified `gone`.
