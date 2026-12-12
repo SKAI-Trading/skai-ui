@@ -67,6 +67,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { batchOverrides, bindTable, orderTables } from "./vverify-tables.mjs";
+import { uncitedThatDecide } from "./uncited-that-decide.mjs";
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 const LIVE = path.join(DIR, "live");
@@ -289,6 +290,18 @@ if (process.argv.includes("--self-test")) {
     [
       "a verdict is keyed by file too: the same node in another file is another frame",
       winner([live("vverify.a.tsv", [["F|1-2", "match"]]), retired("vverify.r.tsv", [["G|1-2", "deferred"]])], "G|1-2") === "deferred",
+    ],
+    [
+      "an uncited ruled-out line that is its frame's last line is reported",
+      uncitedThatDecide([{ key: "1-2", uncited: false }, { key: "1-2", uncited: true }]).join() === "1-2",
+    ],
+    [
+      "...and one a later line on the same frame replaces is not",
+      uncitedThatDecide([{ key: "1-2", uncited: true }, { key: "1-2", uncited: false }]).length === 0,
+    ],
+    [
+      "...while a later line on ANOTHER frame does not hide it",
+      uncitedThatDecide([{ key: "1-2", uncited: true }, { key: "3-4", uncited: false }]).join() === "1-2",
     ],
   ];
   let pok = 0;
@@ -866,6 +879,9 @@ const visualBatchOverrides = [];
     const retired = !sectionFile.has(section) && retiredFile.has(section);
     const fk = sectionFile.get(section) || retiredFile.get(section);
     const lines = [];
+    // Every valid line in file order, refused or not, so a refusal is reported
+    // only when no later line on the same frame replaces it (uncitedThatDecide).
+    const order = [];
     for (const line of fs.readFileSync(path.join(DIR, f), "utf8").split(/\r?\n/)) {
       if (!line.trim() || isCommentLine(line)) continue;
       const cols = line.split("\t");
@@ -876,12 +892,14 @@ const visualBatchOverrides = [];
         // Columns are node / verdict / shot / reason; the ruling lives in the reason.
         const reason = cols.slice(3).join(" ");
         if (!(RULING_WORD.test(reason) && RULING_DATE.test(reason))) {
-          ruledOutUncited.push(`${f} ${normId(node)}`);
+          order.push({ key: normId(node), uncited: true });
           continue;
         }
       }
+      order.push({ key: normId(node), uncited: false });
       lines.push([`${fk}|${normId(node)}`, v]);
     }
+    for (const node of uncitedThatDecide(order)) ruledOutUncited.push(`${f} ${node}`);
     tables.push({ file: f, tag, retired, lines });
   }
   const merged = mergeVerdicts(tables);

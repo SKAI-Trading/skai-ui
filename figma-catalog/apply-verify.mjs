@@ -39,6 +39,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import assert from "node:assert/strict";
 import { bindTable, orderTables } from "./vverify-tables.mjs";
+import { uncitedThatDecide } from "./uncited-that-decide.mjs";
 
 const MARKER = /\s*\[vverify:[\s\S]*$/;
 
@@ -73,6 +74,11 @@ if (process.argv.includes("--self-test")) {
   assert.equal(shouldStampVerification({ ...frame, verifiedAt: undefined }, marker), true);
   assert.equal(shouldStampVerification(frame, "[vverify: partial | shot.png | measured]"), true);
   assert.equal(shouldStampVerification({ ...frame, notes: "No verdict yet" }, marker), true);
+  const U = (key, uncited) => ({ key, uncited });
+  assert.deepEqual(uncitedThatDecide([U("1-2", false), U("1-2", true)]), ["1-2"]);
+  assert.deepEqual(uncitedThatDecide([U("1-2", true), U("1-2", false)]), []);
+  assert.deepEqual(uncitedThatDecide([U("1-2", true), U("3-4", false)]), ["1-2"]);
+  assert.deepEqual(uncitedThatDecide([U("1-2", true), U("1-2", true)]), ["1-2"], "a word-for-word repeat is reported once");
   console.log("apply-verify self-test: 5 verification timestamp cases passed");
 
   const secs = new Set(["wallet", "wallet-2", "trade"]);
@@ -151,6 +157,10 @@ const NAMES = fs.readdirSync(DIR);
 for (const sec of SECTIONS) {
   const hasShared = fs.existsSync(path.join(DIR, `vverify.${sec}.tsv`));
   for (const file of sectionTables(sec, hasShared, NAMES, SECTION_SET)) {
+    // A refused ruled-out line is reported only when no later line on the same
+    // frame replaces it (uncited-that-decide.mjs, shared with coverage.mjs): an
+    // older line a later one supersedes decides nothing. Position, not line text.
+    const order = [];
     for (const line of fs.readFileSync(path.join(DIR, file), "utf8").split("\n")) {
       if (!line.trim() || line.startsWith("#")) continue;
       const [node, verdict, shot, ...rest] = line.split("\t");
@@ -163,9 +173,10 @@ for (const sec of SECTIONS) {
       }
       const note = rest.join("\t").trim();
       if (v === "ruled-out" && !(RULING_WORD.test(note) && RULING_DATE.test(note))) {
-        ruledOutUncited.push(`${file} ${node.trim()}`);
+        order.push({ key: node.trim(), uncited: true });
         continue;
       }
+      order.push({ key: node.trim(), uncited: false });
       byKey[`${sec}/${node.trim()}`] = {
         verdict: v,
         shot: (shot || "").trim(),
@@ -173,6 +184,7 @@ for (const sec of SECTIONS) {
       };
       loaded++;
     }
+    for (const node of uncitedThatDecide(order)) ruledOutUncited.push(`${file} ${node}`);
   }
 }
 
