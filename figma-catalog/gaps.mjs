@@ -1,4 +1,3 @@
-#!/usr/bin/env node
 /**
  * gaps.mjs — the public line each open frame carries on skai.trade/status.
  *
