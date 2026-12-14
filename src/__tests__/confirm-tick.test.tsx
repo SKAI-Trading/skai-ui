@@ -8,12 +8,18 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { skaiSemanticColors } from "../lib/tailwind-preset";
 import { CopyButton } from "../components/utility/copy-button";
 import { REFRESH_SPIN_TURN_MS, RefreshButton } from "../components/utility/refresh-button";
 
 const GREEN = /\b(?:text-(?:green-\d+|emerald-\d+|skai-green|alien-green(?:-bright)?|\[#(?:2DEDAD|17F9B4)\]))\b/i;
+
+// The refresh case runs on fake timers. Should it fail part-way, they must not
+// stay on for the cases after it, whose waitFor would then never be woken.
+afterEach(() => {
+  vi.useRealTimers();
+});
 
 describe("confirm-tick", () => {
   it("is the foreground ink, so it reads white on the dark theme and dark on the light one", () => {
@@ -48,6 +54,8 @@ describe("confirm-tick", () => {
 
   // The library's own copy and refresh controls. The landing cards under
   // components/landing follow skai.trade's boards and are left to them.
+  // The walk reads every component file from disk in one go, which on a busy
+  // disk has taken 44 s, so its limit is the last argument, not the 5 s default.
   it("is the only colour any copy or refresh tick in the library is given", () => {
     const root = join(__dirname, "..", "components");
     const files: string[] = [];
@@ -68,5 +76,5 @@ describe("confirm-tick", () => {
         .map(({ at }) => at),
     );
     expect(offenders).toEqual([]);
-  });
+  }, 120_000);
 });
