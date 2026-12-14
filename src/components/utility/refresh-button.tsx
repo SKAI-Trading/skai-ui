@@ -158,7 +158,9 @@ export function useRefreshAction(
       // The glyph finishes the turn it is in: at least one whole turn, so a read
       // that lands at once still shows a full loop, and never a snap back
       // mid-rotation. Reduced motion draws no spin, so there is nothing to finish.
-      const elapsed = Date.now() - (spinStartedAt.current ?? Date.now());
+      // A clock set back while the read was out counts as no time passed, never
+      // as turns still owed, so the glyph runs one turn at most past the read.
+      const elapsed = Math.max(0, Date.now() - (spinStartedAt.current ?? Date.now()));
       const turns = Math.max(1, Math.ceil(elapsed / REFRESH_SPIN_TURN_MS));
       const rest = prefersReducedMotion() ? 0 : turns * REFRESH_SPIN_TURN_MS - elapsed;
       if (rest <= 0) backToRest();

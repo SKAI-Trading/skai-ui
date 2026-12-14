@@ -342,6 +342,34 @@ describe("RefreshButton turns once, then confirms", () => {
     expect(onRefreshFailed).not.toHaveBeenCalled();
   });
 
+  // The hold is measured on the wall clock, which a time sync can set back
+  // while a read is out. Counted as turns still owed, an hour set back was an
+  // hour of spinning after the read had landed: the spin with no end that the
+  // report was about. Whatever the clock says, the glyph runs one turn at most
+  // past the read.
+  it("runs no more than one turn past the read when the clock is set back while it is out", async () => {
+    vi.useFakeTimers();
+    const read = deferred();
+    render(<RefreshButton onRefresh={() => read.promise} />);
+
+    fireEvent.click(button());
+    await act(async () => {
+      vi.advanceTimersByTime(400);
+    });
+    vi.setSystemTime(Date.now() - 3_600_000);
+    await act(async () => {
+      read.resolve(undefined);
+    });
+    expect(button()).toHaveAttribute("data-status", "succeeded");
+    expect(icon()).toHaveClass("animate-spin");
+
+    await act(async () => {
+      vi.advanceTimersByTime(REFRESH_SPIN_TURN_MS);
+    });
+    expect(icon()).not.toHaveClass("animate-spin");
+    expect(icon()).toHaveAttribute("data-icon", "succeeded");
+  });
+
   it("does not hold the glyph for a turn when motion is reduced", async () => {
     vi.useFakeTimers();
     const original = window.matchMedia;
