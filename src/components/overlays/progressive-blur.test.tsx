@@ -20,6 +20,13 @@ import { EmailVerificationModal } from "./email-verification-modal";
 const FIGMA_RADIUS = { top: 40, foot: 5 } as const;
 const css = (figmaRadius: number) => `blur(${figmaRadius / 2}px)`;
 
+// The same gradient reads back in two spellings: jsdom 27 keeps it as written, and jsdom 29 (the app's, which the
+// cloud gate runs these tests under) drops the default "to bottom" and writes #000 as rgb(0, 0, 0).
+function gradient(value: string): string {
+  const s = value.replace(/\s+/g, "").replace(/rgb\(0,0,0\)/g, "#000");
+  return s.startsWith("linear-gradient(to") ? s : s.replace("linear-gradient(", "linear-gradient(tobottom,");
+}
+
 function expectLayers(prefix: string) {
   const top = screen.getByTestId(`${prefix}-top`);
   const foot = screen.getByTestId(`${prefix}-foot`);
@@ -28,7 +35,7 @@ function expectLayers(prefix: string) {
   expect(foot.style.backdropFilter).toBe(css(FIGMA_RADIUS.foot));
   // The foot blurs the whole backdrop; only the top fades out down the screen.
   expect(foot.style.maskImage).toBe("");
-  expect(top.style.maskImage.replace(/\s+/g, "")).toBe("linear-gradient(tobottom,#000,transparent)");
+  expect(gradient(top.style.maskImage)).toBe("linear-gradient(tobottom,#000,transparent)");
   for (const layer of [top, foot]) {
     expect(layer.getAttribute("aria-hidden")).toBe("true");
     // Under the panel, and out of the way of the scrim's click and drag guard.
