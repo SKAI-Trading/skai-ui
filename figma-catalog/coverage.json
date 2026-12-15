@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T06:28:34.235Z",
+  "generated": "2026-12-15T23:42:50.926Z",
   "harvestedAt": "2026-12-11",
   "rollup": {
     "pages": 40,
@@ -19,10 +19,10 @@
     "frameDefectsOut": 306,
     "genuineWithFrameDefects": 3712,
     "frameDefectUncited": [],
-    "matched": 3353,
+    "matched": 3355,
     "done": 2452,
     "verified": 2182,
-    "visuallyDowngraded": 108,
+    "visuallyDowngraded": 69,
     "visualUnmapped": [],
     "visualRetired": [
       {
@@ -48,12 +48,12 @@
     "blocked": 146,
     "frameDefect": 0,
     "catalogFurniture": 5,
-    "unknown": 0,
-    "liveOnly": 53,
+    "unknown": 2,
+    "liveOnly": 51,
     "rollupOnly": 1,
     "defaultNamed": 145,
     "ambiguous": 399,
-    "conflicts": 26
+    "conflicts": 25
   },
   "doneRows": {
     "total": 5177,
@@ -62,10 +62,10 @@
     "sayingFurniture": 27
   },
   "rows": {
-    "total": 27330,
+    "total": 27417,
     "namingNoNodeId": 339,
     "namingNoLiveNodeId": 982,
-    "unrecognisedTokens": 93488
+    "unrecognisedTokens": 93646
   },
   "statusFiles": [
     {
@@ -7791,6 +7791,12 @@
       "ids": 12
     },
     {
+      "file": "status.wave83.hq.trade-2-7bfd7e41f5f4.tsv",
+      "rows": 8,
+      "withLiveId": 8,
+      "ids": 8
+    },
+    {
       "file": "status.wave83.hq.trade-2-9cee2c56aa40.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7815,10 +7821,88 @@
       "ids": 13
     },
     {
+      "file": "status.wave83.hq.wallet-2-e77d303d25d5.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.baccarat-3e73f6ef3265.tsv",
+      "rows": 6,
+      "withLiveId": 6,
+      "ids": 6
+    },
+    {
+      "file": "status.wave84.hq.darts-0c6ec8001496.tsv",
+      "rows": 5,
+      "withLiveId": 5,
+      "ids": 5
+    },
+    {
+      "file": "status.wave84.hq.governance-458e4beabca5.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.governance-4697dddf9a40-retry-1.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 3
+    },
+    {
+      "file": "status.wave84.hq.hq-1378.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave84.hq.safari-slots-f8dcfc0fc8c9.tsv",
+      "rows": 2,
+      "withLiveId": 2,
+      "ids": 2
+    },
+    {
+      "file": "status.wave84.hq.wallet-2-2e59736df4a9.tsv",
+      "rows": 11,
+      "withLiveId": 11,
+      "ids": 11
+    },
+    {
+      "file": "status.wave84.hq.wallet-2-785423793919.tsv",
+      "rows": 10,
+      "withLiveId": 10,
+      "ids": 10
+    },
+    {
+      "file": "status.wave84.hq.wallet-2-8c14457c4079.tsv",
+      "rows": 11,
+      "withLiveId": 11,
+      "ids": 11
+    },
+    {
+      "file": "status.wave84.hq.wallet-2-a14c8acdf892.tsv",
+      "rows": 4,
+      "withLiveId": 4,
+      "ids": 4
+    },
+    {
       "file": "status.wave84.liveonly.tsv",
       "rows": 121,
       "withLiveId": 121,
       "ids": 121
+    },
+    {
+      "file": "status.wave85.hq.hq-642.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 2
+    },
+    {
+      "file": "status.wave85.hq.hq-648.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
     },
     {
       "file": "status.wave9.games-zero-a.tsv",
@@ -9343,16 +9427,17 @@
         "13008-55685"
       ],
       "genuine": 175,
-      "matched": 156,
+      "matched": 158,
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
       "conflicts": 0,
       "verified": 37,
-      "visuallyDowngraded": 108,
+      "visuallyDowngraded": 69,
       "byStatus": {
         "partial": 119,
-        "done": 37
+        "done": 37,
+        "unknown": 2
       },
       "liveOnly": [
         {
@@ -9378,13 +9463,6 @@
         },
         {
           "id": "16506-192046",
-          "name": "Skai > Wallet > continue on web > home > notifications - sample notification (transaction) 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "16507-192186",
           "name": "Skai > Wallet > continue on web > home > notifications - sample notification (transaction) 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
@@ -9424,13 +9502,6 @@
           "type": "FRAME",
           "w": 564,
           "h": 543
-        },
-        {
-          "id": "16508-192346",
-          "name": "Skai > Wallet > continue on web > home > send - step 3 > confirm 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
         },
         {
           "id": "16509-194206",
@@ -9820,7 +9891,7 @@
       "rollupOnly": 0,
       "defaultNamed": 18,
       "ambiguous": 0,
-      "conflicts": 8,
+      "conflicts": 6,
       "verified": 114,
       "visuallyDowngraded": 0,
       "byStatus": {
@@ -11802,7 +11873,7 @@
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
-      "conflicts": 0,
+      "conflicts": 1,
       "verified": 0,
       "visuallyDowngraded": 0,
       "byStatus": {
@@ -20041,34 +20112,6 @@
       "kind": "same-generation"
     },
     {
-      "id": "13006-169068",
-      "page": "✅ Trade 2",
-      "name": "Frame 1358",
-      "statuses": [
-        "done",
-        "partial"
-      ],
-      "rows": [
-        "status.wave79.W2.tsv:7",
-        "status.wave79.W2b.tsv:7"
-      ],
-      "kind": "same-generation"
-    },
-    {
-      "id": "13006-171435",
-      "page": "✅ Trade 2",
-      "name": "Frame 1371",
-      "statuses": [
-        "done",
-        "partial"
-      ],
-      "rows": [
-        "status.wave79.W2.tsv:10",
-        "status.wave79.W2b.tsv:8"
-      ],
-      "kind": "same-generation"
-    },
-    {
       "id": "13006-172224",
       "page": "✅ Trade 2",
       "name": "Frame 1368",
@@ -20205,6 +20248,20 @@
       "rows": [
         "status.wave80o.L145.tsv:10",
         "status.wave80p.L146.tsv:10"
+      ],
+      "kind": "same-generation"
+    },
+    {
+      "id": "15534-115878",
+      "page": "🚧 Collectables",
+      "name": "Skai > Trade > Collectables > Home > Leaderboard > Battles 1VH (1440 x 900px)",
+      "statuses": [
+        "partial",
+        "unknown"
+      ],
+      "rows": [
+        "status.wave84.hq.hq-1378.tsv:2",
+        "status.wave84.liveonly.tsv:89"
       ],
       "kind": "same-generation"
     }
@@ -37231,7 +37288,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37239,7 +37296,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37247,7 +37304,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37255,7 +37312,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37263,7 +37320,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37295,7 +37352,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37315,6 +37372,14 @@
       "verdict": "match"
     },
     {
+      "id": "16507-192186",
+      "page": "✅ Wallet 2",
+      "scope": "in-scope",
+      "status": "unknown",
+      "claimed": "unknown",
+      "verdict": null
+    },
+    {
       "id": "13008-28453",
       "page": "✅ Wallet 2",
       "scope": "in-scope",
@@ -37327,7 +37392,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37391,7 +37456,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37407,7 +37472,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37671,7 +37736,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37679,7 +37744,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37687,7 +37752,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37711,7 +37776,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37729,6 +37794,14 @@
       "status": "partial",
       "claimed": "done",
       "verdict": "partial"
+    },
+    {
+      "id": "16508-192346",
+      "page": "✅ Wallet 2",
+      "scope": "in-scope",
+      "status": "unknown",
+      "claimed": "unknown",
+      "verdict": null
     },
     {
       "id": "13008-39188",
@@ -37759,7 +37832,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37823,7 +37896,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37831,7 +37904,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37839,7 +37912,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37847,7 +37920,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37855,7 +37928,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37871,7 +37944,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37887,7 +37960,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37943,7 +38016,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37975,7 +38048,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37983,7 +38056,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37991,7 +38064,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38007,7 +38080,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38047,7 +38120,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38063,7 +38136,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38103,7 +38176,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38119,7 +38192,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38135,7 +38208,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38143,7 +38216,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38223,7 +38296,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38279,7 +38352,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38295,7 +38368,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38391,7 +38464,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38399,7 +38472,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38463,7 +38536,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38471,7 +38544,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
