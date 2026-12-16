@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-16T00:36:37.469Z",
-  "harvestedAt": "2026-12-11",
+  "generated": "2026-12-16T00:44:38.597Z",
+  "harvestedAt": "2026-12-16",
   "rollup": {
     "pages": 40,
-    "live": 4965,
+    "live": 5009,
     "furniture": 906,
-    "genuine": 3406,
+    "genuine": 3450,
     "ruledOut": 347,
-    "genuineWithRuledOut": 3753,
+    "genuineWithRuledOut": 3797,
     "ruledOutUncited": [
       "vverify.fisherman-slots.tsv 11680-33011",
       "vverify.home.tsv 5854-80845",
@@ -17,7 +17,7 @@
       "vverify.vegas-fortune.tsv 10448-4297"
     ],
     "frameDefectsOut": 306,
-    "genuineWithFrameDefects": 3712,
+    "genuineWithFrameDefects": 3756,
     "frameDefectUncited": [],
     "matched": 3355,
     "done": 2452,
@@ -49,7 +49,7 @@
     "frameDefect": 0,
     "catalogFurniture": 5,
     "unknown": 2,
-    "liveOnly": 51,
+    "liveOnly": 95,
     "rollupOnly": 1,
     "defaultNamed": 145,
     "ambiguous": 399,
@@ -11337,22 +11337,22 @@
       "pageId": "15003:57847",
       "pageName": "🚧 Social v2",
       "readiness": "wip",
-      "n": 127,
+      "n": 135,
       "openReports": 0,
       "scope": "wip",
-      "harvestedAt": "2026-12-11",
+      "harvestedAt": "2026-12-16",
       "note": "WIP from 2026-11-23 (Casey, round 184 chose WIP over excluded): catalogued and reported as in progress, not counted. Round 46's \"Build nothing from these boards\" for the Social v2 layout tests (ALT 2 15309:68566, ALT 3 15309:69900, ALT 3B 15309:75287, ALT 4 15309:74004) and Casey's 2026-11-03 keep-today's-menus ruling (no second left column) still hold until a final design. The page also holds two later layout tests (ALT 5a 15350:11878, ALT 5b 15350:13670) and the wider Social v2 work dated from 2026-09-18 (ALT 1 and ALT 2 home, discover, messages, create post); every screen board is 1440 wide. Section `social-v2`.",
-      "live": 127,
-      "furniture": 62,
+      "live": 135,
+      "furniture": 63,
       "furnitureWhy": {
-        "canvas-chrome": 53,
+        "canvas-chrome": 54,
         "loose-text": 9
       },
       "ruledOut": 0,
       "ruledOutIds": [],
       "frameDefects": 0,
       "frameDefectIds": [],
-      "genuine": 65,
+      "genuine": 72,
       "matched": 0,
       "rollupOnly": 0,
       "defaultNamed": 0,
@@ -11363,29 +11363,22 @@
       "byStatus": {},
       "liveOnly": [
         {
-          "id": "15004-58524",
-          "name": "Skai > Social v2 ALT 1 1VH (1440 x 900px)",
+          "id": "15723-38810",
+          "name": "Skai > Social v2 - sidebar open 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15211-8705",
-          "name": "Skai > Social v2 ALT 1 1VH (1440 x 900px)",
+          "id": "15723-46083",
+          "name": "sidebar - open - social",
           "type": "FRAME",
-          "w": 1440,
-          "h": 900
+          "w": 248,
+          "h": 844
         },
         {
-          "id": "15072-70375",
-          "name": "Skai > Social v2 ALT 2 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15211-9780",
-          "name": "Skai > Social v2 ALT 2 1VH (1440 x 900px)",
+          "id": "15723-46499",
+          "name": "Skai > Social v2 - scenario 2 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
@@ -11398,36 +11391,36 @@
           "h": 750
         },
         {
-          "id": "15089-87811",
-          "name": "Skai > Social v2 ALT 2 1VH (1440 x 900px)",
+          "id": "15723-72957",
+          "name": "Skai > Social v2 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15105-122407",
-          "name": "Skai > Social v2 ALT 2 1VH (1440 x 900px)",
+          "id": "15788-65914",
+          "name": "Skai > Social v2 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
           "id": "15121-125789",
-          "name": "Skai > Social v2 ALT 2 > discover > preview community 1VH (1440 x 900px)",
+          "name": "Skai > Social v2 > discover > preview community 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
           "id": "15254-76223",
-          "name": "Skai > Social v2 ALT 2 > discover > preview community > Tokens 1VH (1440 x 900px)",
+          "name": "Skai > Social v2 > discover > preview community > Tokens 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
           "id": "15255-79921",
-          "name": "Skai > Social v2 ALT 2 > discover > preview community > Tokens (1440 x 900px)",
+          "name": "Skai > Social v2 > discover > preview community > Tokens (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 1586
@@ -11440,134 +11433,141 @@
           "h": 1352
         },
         {
-          "id": "15105-121327",
-          "name": "Skai > Social v2 ALT 2 > discover 1VH (1440 x 900px)",
+          "id": "15788-71658",
+          "name": "Skai > Social v2 > discover 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15250-68275",
-          "name": "Skai > Social v2 ALT 2 > discover > list 1VH (1440 x 900px)",
+          "id": "15788-69738",
+          "name": "Skai > Social v2 > discover ALT 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "id": "15791-77757",
+          "name": "Skai > Social v2 > discover - list view 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 1261
         },
         {
           "id": "15105-123752",
-          "name": "Skai > Social v2 ALT 2 > discover (1440 x 900px)",
+          "name": "Skai > Social v2 > discover (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 1853
         },
         {
-          "id": "15090-97378",
-          "name": "Skai > Social v2 ALT 2 > messages - empty 1VH (1440 x 900px)",
+          "id": "15723-76180",
+          "name": "Skai > Social v2 > messages - empty 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15090-99040",
-          "name": "Skai > Social v2 ALT 2 > messages 1VH (1440 x 900px)",
+          "id": "15723-77096",
+          "name": "Skai > Social v2 > messages 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15090-99688",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation 1VH (1440 x 900px)",
+          "id": "15726-79323",
+          "name": "Skai > Social v2 > messages > sample conversation 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15097-107962",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > Dropdown options 1VH (1440 x 900px)",
+          "id": "15787-53011",
+          "name": "Skai > Social v2 > messages > sample conversation > dropdown options 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15097-108701",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > unread messages 1VH (1440 x 900px)",
+          "id": "15787-54729",
+          "name": "Skai > Social v2 > messages > sample conversation > unread messages 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-112219",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > chat settings 1VH (1440 x 900px)",
+          "id": "15788-60857",
+          "name": "Skai > Social v2 > messages > sample conversation > chat settings 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15097-110657",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > groups 1VH (1440 x 900px)",
+          "id": "15788-57328",
+          "name": "Skai > Social v2 > messages > sample conversation > groups 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-117709",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > Personal notes 1VH (1440 x 900px)",
+          "id": "15788-65090",
+          "name": "Skai > Social v2 > messages > sample conversation > Personal notes 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-111449",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > message requests 1VH (1440 x 900px)",
+          "id": "15788-59796",
+          "name": "Skai > Social v2 > messages > sample conversation > message requests 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-112853",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > message requests > sample message 1VH (1440 x 900px)",
+          "id": "15788-62299",
+          "name": "Skai > Social v2 > messages > sample conversation > message requests > sample message 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15091-103842",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile 1VH (1440 x 900px)",
+          "id": "15726-88793",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-113370",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile ALT 1VH (1440 x 900px)",
+          "id": "15787-48406",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile ALT 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15096-106249",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile > disappearing message options 1VH (1440 x 900px)",
+          "id": "15787-39426",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile > disappearing message options 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-114616",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile > disappearing message options ALT 1VH (1440 x 900px)",
+          "id": "15787-44170",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile > disappearing message options ALT 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15096-107131",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile > block screenshots 1VH (1440 x 900px)",
+          "id": "15787-46138",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile > block screenshots 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15098-116153",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > multi-select / profile > block screenshots ALT 1VH (1440 x 900px)",
+          "id": "15787-51596",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile > block screenshots ALT 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
@@ -11580,78 +11580,71 @@
           "h": 534
         },
         {
-          "id": "15090-103106",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation > attachment 1VH (1440 x 900px)",
+          "id": "15726-84398",
+          "name": "Skai > Social v2 > messages > sample conversation > attachment 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15090-102129",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation (1440 x 900px)",
+          "id": "15726-86179",
+          "name": "Skai > Social v2 > messages > sample conversation (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 1842
         },
         {
-          "id": "15090-101254",
-          "name": "Skai > Social v2 ALT 2 > messages > sample conversation - scroll effect 1VH (1440 x 900px)",
+          "id": "15726-80616",
+          "name": "Skai > Social v2 > messages > sample conversation - scroll effect 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-76829",
-          "name": "Skai > Social v2 ALT 2 > create post > empty 1VH (1440 x 900px)",
+          "id": "15723-61055",
+          "name": "Skai > Social v2 > create post - empty 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-81776",
-          "name": "Skai > Social v2 ALT 2 > create post 1VH (1440 x 900px)",
+          "id": "15723-63675",
+          "name": "Skai > Social v2 > create post 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-83287",
-          "name": "Skai > Social v2 ALT 2 > create post - with attached image 1VH (1440 x 900px)",
+          "id": "15723-66318",
+          "name": "Skai > Social v2 > create post - with attached image 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-84766",
-          "name": "Skai > Social v2 ALT 2 > create post > drafts 1VH (1440 x 900px)",
+          "id": "15723-69011",
+          "name": "Skai > Social v2 > create post > drafts 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-86284",
-          "name": "Skai > Social v2 ALT 2 > create post > drafts > edit drafts 1VH (1440 x 900px)",
+          "id": "15723-71650",
+          "name": "Skai > Social v2 > create post > drafts > edit drafts 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15082-75395",
-          "name": "Skai > Social v2 ALT 2 > Type post 1VH (1440 x 900px)",
+          "id": "15723-56580",
+          "name": "Skai > Social v2 > Type post 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
         },
         {
-          "id": "15080-71838",
-          "name": "Skai > Social v2 ALT 2 (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 2459
-        },
-        {
-          "id": "15211-10847",
-          "name": "Skai > Social v2 ALT 2 (1440 x 900px)",
+          "id": "15723-53213",
+          "name": "Skai > Social v2 (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 2459
@@ -11664,14 +11657,7 @@
           "h": 900
         },
         {
-          "id": "15011-59796",
-          "name": "Skai > Social v2 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "15211-11915",
+          "id": "15723-44308",
           "name": "Skai > Social v2 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
@@ -11727,13 +11713,6 @@
           "h": 1245
         },
         {
-          "id": "15066-60732",
-          "name": "Skai sUSD",
-          "type": "FRAME",
-          "w": 96,
-          "h": 96
-        },
-        {
           "id": "15090-90974",
           "name": "dropdown - tridots",
           "type": "FRAME",
@@ -11760,13 +11739,6 @@
           "type": "FRAME",
           "w": 374,
           "h": 96
-        },
-        {
-          "id": "15102-119874",
-          "name": "Skai > Social > Discover - search 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
         },
         {
           "id": "15255-81433",
@@ -11816,6 +11788,83 @@
           "type": "FRAME",
           "w": 1440,
           "h": 900
+        },
+        {
+          "id": "15723-41221",
+          "name": "sidebar - open - messaging",
+          "type": "FRAME",
+          "w": 248,
+          "h": 844
+        },
+        {
+          "id": "15733-147861",
+          "name": "dropdown-user",
+          "type": "FRAME",
+          "w": 250,
+          "h": 130
+        },
+        {
+          "id": "15791-82630",
+          "name": "Early",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82632",
+          "name": "Diamond Trench",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82634",
+          "name": "Ape In",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82636",
+          "name": "1000x",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82638",
+          "name": "Round trip",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82640",
+          "name": "First blood",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-82642",
+          "name": "Diamond hands",
+          "type": "FRAME",
+          "w": 16,
+          "h": 16
+        },
+        {
+          "id": "15791-86453",
+          "name": "Skai > Social v2 > sample user profile 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "id": "15791-146782",
+          "name": "Skai > Social v2 > sample user profile - sidebar open 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
         }
       ]
     },
@@ -11860,12 +11909,12 @@
       "pageId": "15355:72871",
       "pageName": "🚧 Collectables",
       "readiness": "wip",
-      "n": 179,
+      "n": 223,
       "openReports": 0,
       "scope": "in-scope",
-      "harvestedAt": "2026-12-11",
+      "harvestedAt": "2026-12-16",
       "note": "In scope from 2026-11-23 (Casey, round 184). The designer's status, 2026-11-27: the 45 new desktop screens \"technically cover the remaining parts of Collectables\", meeting that week's target: Battles (leaderboard, joining and creating battles, card acquisition to user rankings, the game lobby, all and created battles, start a battle, a pack battle), Markets (the marketplace, every filter sidebar state, a sample card with contract info, details, offers and item activity; buy, make offer, message the owner, buy with fiat, inspect), Packs (open packs, shop and save, odds, open a pack in USD or fiat) and My cards (overview with inventory and quick claim, my offers, the accept or decline dialog, favorites; Shipments carries an asterisk and has no board of its own). Harvested 2026-11-28: 44 to 134 top-level nodes, +91 (44 screen boards: Battles 9, Markets 20, My cards 5, Open packs 9, an updated Home 1; and 47 side panels, filter sidebars, menus, notes and canvas furniture) and -1 (the second Markets 1VH board, deleted upstream, recorded gone). Round 188 held the Markets lane until the designer marks it ready; ruled 2026-12-11: the designer's 11-27 note is that mark, so the lane is released and the page stays in scope. Every screen board is still 1440 wide (the designer will cycle back for other sizes) and the page name keeps the under-construction marker. Section `collectibles`.",
-      "live": 179,
+      "live": 223,
       "furniture": 58,
       "furnitureWhy": {
         "canvas-chrome": 58
@@ -11874,7 +11923,7 @@
       "ruledOutIds": [],
       "frameDefects": 0,
       "frameDefectIds": [],
-      "genuine": 121,
+      "genuine": 165,
       "matched": 121,
       "rollupOnly": 0,
       "defaultNamed": 0,
@@ -11886,7 +11935,316 @@
         "partial": 83,
         "not-started": 38
       },
-      "liveOnly": []
+      "liveOnly": [
+        {
+          "id": "15818-73686",
+          "name": "modal",
+          "type": "FRAME",
+          "w": 354,
+          "h": 612
+        },
+        {
+          "id": "15816-72218",
+          "name": "modal",
+          "type": "FRAME",
+          "w": 448,
+          "h": 612
+        },
+        {
+          "id": "15816-72762",
+          "name": "Skai > Trade > Collectables > Home > Leaderboard > Battles > Sample battle (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 2073
+        },
+        {
+          "id": "15812-71706",
+          "name": "Skai > Trade > Collectables > Home > My cards > Transfer 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "id": "15752-35085",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 5140
+        },
+        {
+          "id": "15779-24313",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-56478",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-57668",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15804-46501",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-54006",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-55180",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-52832",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-51658",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-50484",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15805-49310",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15782-26533",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1680
+        },
+        {
+          "id": "15782-28820",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1910
+        },
+        {
+          "id": "15820-74274",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15820-75382",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15820-75981",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15820-76580",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15782-29397",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1910
+        },
+        {
+          "id": "15782-29996",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1910
+        },
+        {
+          "id": "15790-26697",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 4287
+        },
+        {
+          "id": "15801-42758",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 1723
+        },
+        {
+          "id": "15802-44547",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 1710
+        },
+        {
+          "id": "15820-74873",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15820-77179",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15820-77688",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15820-78197",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15802-45958",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 1710
+        },
+        {
+          "id": "15802-45062",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 1710
+        },
+        {
+          "id": "15799-40784",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-67353",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-68414",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-58836",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-60139",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-61431",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-62510",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-63589",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-65055",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15805-66134",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        },
+        {
+          "id": "15812-69486",
+          "name": "Skai > Play (768 x 1024px)",
+          "type": "FRAME",
+          "w": 768,
+          "h": 1024
+        },
+        {
+          "id": "15812-70342",
+          "name": "Skai > Play 1VH (375 x 812px)",
+          "type": "FRAME",
+          "w": 375,
+          "h": 812
+        }
+      ]
     },
     {
       "fileKey": "kaUnLTKalFjyyNzlKxPQkX",
@@ -14412,6 +14770,107 @@
           "type": "FRAME",
           "w": 76,
           "h": 108
+        }
+      ]
+    },
+    {
+      "fileKey": "kaUnLTKalFjyyNzlKxPQkX",
+      "pageId": "15734:148053",
+      "pageName": "🚧 Badges",
+      "readiness": "wip",
+      "n": 16,
+      "openReports": 0,
+      "scope": "wip",
+      "harvestedAt": "2026-12-16",
+      "note": "Added by harvest.mjs ingest 2026-12-16. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it.",
+      "live": 16,
+      "furniture": 6,
+      "furnitureWhy": {
+        "canvas-chrome": 6
+      },
+      "ruledOut": 0,
+      "ruledOutIds": [],
+      "frameDefects": 0,
+      "frameDefectIds": [],
+      "genuine": 10,
+      "matched": 0,
+      "rollupOnly": 0,
+      "defaultNamed": 0,
+      "ambiguous": 0,
+      "conflicts": 0,
+      "verified": 0,
+      "visuallyDowngraded": 0,
+      "byStatus": {},
+      "liveOnly": [
+        {
+          "id": "15734-148054",
+          "name": "Title set - Trench veteran",
+          "type": "SECTION",
+          "w": 479,
+          "h": 342
+        },
+        {
+          "id": "15734-149218",
+          "name": "Title set - Long hold",
+          "type": "SECTION",
+          "w": 479,
+          "h": 342
+        },
+        {
+          "id": "15777-23830",
+          "name": "Title set - Bull run",
+          "type": "SECTION",
+          "w": 479,
+          "h": 342
+        },
+        {
+          "id": "15777-23760",
+          "name": "Title set - Talent scout",
+          "type": "SECTION",
+          "w": 479,
+          "h": 342
+        },
+        {
+          "id": "15734-149192",
+          "name": "Title set - Trench veteran - white",
+          "type": "SECTION",
+          "w": 479,
+          "h": 342
+        },
+        {
+          "id": "15734-148080",
+          "name": "Badge set - Trenches",
+          "type": "SECTION",
+          "w": 1431,
+          "h": 342
+        },
+        {
+          "id": "15774-23564",
+          "name": "Badge set - Perp feats",
+          "type": "SECTION",
+          "w": 1864,
+          "h": 342
+        },
+        {
+          "id": "15734-148098",
+          "name": "Skai > Social v2 > messages > sample conversation > multi-select / profile 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "id": "15791-148295",
+          "name": "Skai > Social v2 > sample user profile 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
+        },
+        {
+          "id": "15791-149147",
+          "name": "Skai > Social v2 > sample user profile - sidebar open 1VH (1440 x 900px)",
+          "type": "FRAME",
+          "w": 1440,
+          "h": 900
         }
       ]
     }
