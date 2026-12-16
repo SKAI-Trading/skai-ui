@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T11:28:13.030Z",
+  "generated": "2026-12-16T14:16:38.826Z",
   "harvestedAt": "2026-12-16",
   "rollup": {
     "pages": 40,
@@ -19,10 +19,10 @@
     "frameDefectsOut": 306,
     "genuineWithFrameDefects": 3756,
     "frameDefectUncited": [],
-    "matched": 3355,
-    "done": 2476,
+    "matched": 3365,
+    "done": 2477,
     "verified": 2206,
-    "visuallyDowngraded": 47,
+    "visuallyDowngraded": 38,
     "visualUnmapped": [],
     "visualRetired": [
       {
@@ -43,29 +43,29 @@
       "refusedByRecord": [],
       "stale": []
     },
-    "partial": 686,
-    "notStarted": 40,
+    "partial": 688,
+    "notStarted": 47,
     "blocked": 146,
     "frameDefect": 0,
     "catalogFurniture": 5,
     "unknown": 2,
-    "liveOnly": 95,
+    "liveOnly": 85,
     "rollupOnly": 1,
     "defaultNamed": 145,
     "ambiguous": 399,
     "conflicts": 25
   },
   "doneRows": {
-    "total": 5201,
+    "total": 5202,
     "withBreakpointProvenance": 2971,
-    "namingANodeId": 4976,
+    "namingANodeId": 4977,
     "sayingFurniture": 27
   },
   "rows": {
-    "total": 27590,
+    "total": 27633,
     "namingNoNodeId": 339,
     "namingNoLiveNodeId": 982,
-    "unrecognisedTokens": 94122
+    "unrecognisedTokens": 94232
   },
   "statusFiles": [
     {
@@ -7767,6 +7767,12 @@
       "ids": 12
     },
     {
+      "file": "status.wave83.hq.predict-055c1f9deb5a.tsv",
+      "rows": 9,
+      "withLiveId": 9,
+      "ids": 9
+    },
+    {
       "file": "status.wave83.hq.predict-50fc6fa22786.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7833,6 +7839,12 @@
       "ids": 8
     },
     {
+      "file": "status.wave83.hq.wallet-2-db0ddc65b88f.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
       "file": "status.wave83.hq.wallet-2-e77d303d25d5.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7873,6 +7885,12 @@
       "rows": 3,
       "withLiveId": 3,
       "ids": 3
+    },
+    {
+      "file": "status.wave84.hq.governance-a59e1299fb15.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
     },
     {
       "file": "status.wave84.hq.home-2-fff7b378b831.tsv",
@@ -8002,6 +8020,66 @@
     },
     {
       "file": "status.wave85.hq.hq-648.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2658.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 2
+    },
+    {
+      "file": "status.wave86.hq.hq-2659.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2661.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2662.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2663.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2664.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 2
+    },
+    {
+      "file": "status.wave86.hq.hq-2665.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2666.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2667.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 2
+    },
+    {
+      "file": "status.wave86.hq.hq-637.tsv",
       "rows": 1,
       "withLiveId": 1,
       "ids": 1
@@ -9541,7 +9619,7 @@
       "ambiguous": 0,
       "conflicts": 0,
       "verified": 61,
-      "visuallyDowngraded": 47,
+      "visuallyDowngraded": 38,
       "byStatus": {
         "done": 61,
         "partial": 95,
@@ -9752,7 +9830,7 @@
         "9776-98249"
       ],
       "genuine": 332,
-      "matched": 315,
+      "matched": 316,
       "rollupOnly": 0,
       "defaultNamed": 32,
       "ambiguous": 80,
@@ -9760,7 +9838,7 @@
       "verified": 262,
       "visuallyDowngraded": 0,
       "byStatus": {
-        "done": 264,
+        "done": 265,
         "partial": 39,
         "blocked-on-backend": 12
       },
@@ -9834,13 +9912,6 @@
           "type": "FRAME",
           "w": 375,
           "h": 812
-        },
-        {
-          "id": "16515-200151",
-          "name": "Time",
-          "type": "SECTION",
-          "w": 1516,
-          "h": 1059
         },
         {
           "id": "16676-78877",
@@ -12026,7 +12097,7 @@
       "frameDefects": 0,
       "frameDefectIds": [],
       "genuine": 165,
-      "matched": 121,
+      "matched": 130,
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
@@ -12034,8 +12105,8 @@
       "verified": 0,
       "visuallyDowngraded": 0,
       "byStatus": {
-        "partial": 83,
-        "not-started": 38
+        "partial": 85,
+        "not-started": 45
       },
       "liveOnly": [
         {
@@ -12249,70 +12320,7 @@
           "h": 812
         },
         {
-          "id": "15802-45958",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 1710
-        },
-        {
-          "id": "15802-45062",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 1710
-        },
-        {
           "id": "15799-40784",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-67353",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-68414",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-58836",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-60139",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-61431",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-62510",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
-          "id": "15805-63589",
           "name": "Skai > Play 1VH (375 x 812px)",
           "type": "FRAME",
           "w": 375,
@@ -38151,7 +38159,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38159,7 +38167,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38167,7 +38175,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38175,7 +38183,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38871,7 +38879,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38887,7 +38895,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38895,7 +38903,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38903,7 +38911,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -39071,7 +39079,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -41633,6 +41641,14 @@
       "status": "partial",
       "claimed": "partial",
       "verdict": "partial"
+    },
+    {
+      "id": "16515-200151",
+      "page": "✅ Trade 1",
+      "scope": "in-scope",
+      "status": "done",
+      "claimed": "done",
+      "verdict": null
     },
     {
       "id": "14180-115254",
@@ -48516,6 +48532,78 @@
     },
     {
       "id": "15641-46175",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15802-45958",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
+      "id": "15802-45062",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
+      "id": "15805-67353",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-68414",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-58836",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-60139",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-61431",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-62510",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "not-started",
+      "claimed": "not-started",
+      "verdict": null
+    },
+    {
+      "id": "15805-63589",
       "page": "🚧 Collectables",
       "scope": "in-scope",
       "status": "not-started",
