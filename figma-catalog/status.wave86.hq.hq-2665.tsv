@@ -1,0 +1,2 @@
+# key	status	primaryFile	route	reason	bp
+15805-61431	not-started	-	-	HQ-2665, 2026-12-16: Collectables page is in scope (Casey round 184), so this mobile 375x812 Play 1VH frame is to be built, but no code implements it and no gaps.tsv line holds it. Its spec is not in the design store (never synced), and this run read the catalog only, with no Figma call; it is unbuilt and unmeasured. Left: sync the node (npm run figma:sync in skai-ui), then build in a separate item against the 768 and 1440 Collectables Play frames and @skai/ui chrome.
