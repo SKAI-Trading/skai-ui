@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "fileKey": "mhF3BkzlTaGiLzJ7kvpmVc",
+ "node": "16677:192742",
+ "page": "✅ Trade 1",
+ "name": "dropdown - direction",
+ "hash": "579ea8e92434ffb5",
+ "syncedAt": "2026-12-16T00:40:45.386Z",
+ "src": "rest",
+ "lastModified": "2026-12-01T19:21:20Z",
+ "tree":
+  {"id":"16677:192742","t":"FRAME","n":"dropdown - direction","b":[0,0,137,84],"l":{"m":"V","g":"s-2","p":["s-2","s-2","s-2","s-2"],"jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-xl","f":["Primary/Green Coal 200"],"s":["Primary/Green Coal 100"],"sw":1,"sa":"INSIDE","fx":"Input hint (dark)","clip":true,"c":[
+   {"id":"16677:192745","t":"FRAME","n":"Frame 228","b":[8,8,121,30],"l":{"m":"H","g":"s-2","p":["s-1,5","s-2","s-1,5","s-2"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded","f":["Primary/Green Coal 100"],"c":[
+    {"id":"16677:192755","t":"INSTANCE","n":"labels/tag","b":[8,6,52,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Green-O"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Buy","Type":"Fill"}},"c":[
+     {"id":"I16677:192755;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+     {"id":"I16677:192755;786:171","t":"TEXT","n":"Label","b":[16.5,2,19,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Green 300"],"tx":{"c":"Buy","st":"Lg/Label 2 300"}},
+     {"id":"I16677:192755;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+      {"id":"I16677:192755;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+     ]}
+    ]}
+   ]},
+   {"id":"16677:192743","t":"FRAME","n":"Frame 231","b":[8,46,121,30],"l":{"m":"H","g":"s-2","p":["s-1,5","s-2","s-1,5","s-2"],"ai":"CENTER","sx":"FILL","sy":"HUG"},"r":"border-radius/rounded","c":[
+    {"id":"16677:192765","t":"INSTANCE","n":"labels/tag","b":[8,6,52,18],"l":{"m":"H","g":"s-1","p":["s-0,5","s-2","s-0,5","s-2"],"ai":"CENTER","jc":"CENTER","sy":"HUG"},"r":"border-radius/rounded-full","f":["App/Red-O"],"ci":{"k":"8814967f2bf9467b55a063061c777f76fbbca2f3","n":"Size=Large, Type=Fill","set":"labels/tag","props":{"Has left icon":false,"Has right icon":false,"Size":"Large","Text":"Sell","Type":"Fill"}},"c":[
+     {"id":"I16677:192765;786:204","t":"INSTANCE","n":"icons/action","b":[8,4,10,10],"vis":false,"clip":true,"ci":{"k":"ddda4a3d6c7f3d47a6e6ef4f85f782c7c3c27f09","n":"Size=16px, Type=Dot","set":"icons/action","props":{"Size":"16px","Type":"Dot"}}},
+     {"id":"I16677:192765;786:171","t":"TEXT","n":"Label","b":[17.5,2,17,14],"l":{"sx":"HUG","sy":"HUG"},"f":["App/Red 300"],"tx":{"c":"Sell","st":"Lg/Label 2 300"}},
+     {"id":"I16677:192765;786:238","t":"FRAME","n":"icons/action","b":[53,4,10,10],"vis":false,"clip":true,"c":[
+      {"id":"I16677:192765;786:239","t":"BOOLEAN_OPERATION","n":"icon","b":[1,1,8,8],"f":["Primary/Green Coal 300"]}
+     ]}
+    ]}
+   ]}
+  ]}
+}
