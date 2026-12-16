@@ -61,11 +61,17 @@ const SelectTrigger = React.forwardRef<
     {...props}
   >
     {children}
-    {/* Solid Figma caret, the same glyph as the nav and profile dropdowns. */}
+    {/*
+      Solid Figma caret, the same 8x4 glyph as the nav and profile dropdowns.
+      It keeps the old chevron's colour rule, the trigger's text colour at 50%,
+      because callers lift it with `[&>svg]:opacity-100` or recolour it with
+      `[&>svg]:text-*`. A caller must not size it: `[&>svg]:size-4` would draw a
+      16x8 triangle.
+    */}
     <SelectPrimitive.Icon asChild>
       <FigmaChevronDownIcon
         data-select-caret=""
-        className="h-1 w-2 shrink-0 text-muted-foreground"
+        className="h-1 w-2 shrink-0 opacity-50"
       />
     </SelectPrimitive.Icon>
   </SelectPrimitive.Trigger>
