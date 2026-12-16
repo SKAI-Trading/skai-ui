@@ -1,8 +1,9 @@
+import type { ReactElement } from "react";
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../components/forms/select";
 
-function caretOf(trigger: React.ReactElement) {
+function caretOf(trigger: ReactElement) {
   const { container } = render(
     <Select>
       {trigger}
