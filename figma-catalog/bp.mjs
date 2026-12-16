@@ -404,7 +404,9 @@ export function bpUnknown() {
  *
  * e.g.  `desktop=done tablet=renders mobile=broken @2026-08-20/overflow-sweep`
  *
- * An omitted width is `unknown`. An empty or absent cell is all-unknown.
+ * An omitted width is `unknown`. An empty or absent cell is all-unknown, and so is a
+ * lone `-`, the catalog's own mark for an empty column (worker rows write it there, and
+ * one such row used to freeze every other row of every wave, as on 2026-12-16).
  *
  * Errors are RETURNED, not thrown, and the caller is expected to refuse to
  * write anything when any row has one. A malformed cell must never degrade to
@@ -418,7 +420,7 @@ export function parseBpCell(cell) {
   let source = null;
 
   const raw = (cell || "").trim();
-  if (!raw) return { verdicts, at, source, errors, present: false };
+  if (!raw || raw === "-") return { verdicts, at, source, errors, present: false };
 
   for (const tok of raw.split(/\s+/)) {
     if (tok.startsWith("@")) {
