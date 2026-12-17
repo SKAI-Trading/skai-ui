@@ -1,0 +1,2 @@
+# key	status	primaryFile	route	reason	bp
+15805-49310	partial	src/components/cards/home/CollectablesHome.tsx	/collectables	HQ-2642: the board is the signed-out Collectables home at 768 under the login dialog. The home was already built; its hero now follows the tablet board (r16, words padded 16, line 14/18, one feature bar at 12/16) and class tests check it. Not rendered or measured at 768. Left: measure the page, compare the sections under the hero (15805:49339, not in the store), and compare the header and the login dialog (448 wide) with this board.	
