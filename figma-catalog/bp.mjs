@@ -349,6 +349,21 @@ export const BP_PX_TO_KEY = Object.freeze(
 );
 
 /**
+ * The breakpoint a board's own pixel width falls in, or null for a token that is
+ * no width. Boards are drawn at widths other than BP_WIDTHS (a 343 card inside the
+ * 375 phone, a 737 panel on the 768 tablet, a 1318 canvas on the desktop), and
+ * HQ's batches write those widths into the bp cell. Each such row used to stop
+ * apply-status from writing anything at all (2026-12-16: five rows of waves 83, 84
+ * and 86 froze the whole catalog), so a width is read by its band: under 480 is
+ * mobile, under 1024 is tablet, 1024 and wider is desktop.
+ */
+export function bpKeyOfPx(token) {
+  if (!/^[1-9][0-9]{1,4}$/.test(token)) return null;
+  const px = Number(token);
+  return px < 480 ? "mobile" : px < 1024 ? "tablet" : "desktop";
+}
+
+/**
  * Hand-authorable CODE-axis verdicts.
  *
  * `renders` is the deliberate rung between `unknown` and `done`, and it is the
@@ -442,7 +457,7 @@ export function parseBpCell(cell) {
     // A board is as often named by its pixel width as by its key, and BP_WIDTHS
     // already fixes which is which. Reading `1440=done` as `desktop=done` costs
     // nothing and keeps a whole class of row out of the refusal path.
-    const w = BP_PX_TO_KEY.get(tok.slice(0, eq)) ?? tok.slice(0, eq);
+    const w = BP_PX_TO_KEY.get(tok.slice(0, eq)) ?? bpKeyOfPx(tok.slice(0, eq)) ?? tok.slice(0, eq);
     const raw_v = tok.slice(eq + 1);
     const v = BP_VERDICT_ALIASES.get(raw_v) ?? raw_v;
     if (!BP_KEYS.includes(w)) {
