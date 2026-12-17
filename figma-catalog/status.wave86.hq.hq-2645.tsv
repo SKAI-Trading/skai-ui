@@ -1,0 +1,2 @@
+# key	status	primaryFile	route	reason	bp
+15820-74274	partial	src/components/cards/BattlesTab.tsx	/collectables/battles	The 768 x 1024 board of the Start a battle dialog: its 448 x 612 modal matches 15816-72218 layer for layer in the stored specs (names, sizes, radii, gaps, fills, type and copy), and the md: classes of the dialog in BattlesTab draw that board; the header and bottom bar behind it are the app shell. Name your battle and Set time limit are not drawn: card-battle create takes only pack, visibility and a challenge handle. Not measured in a browser at 768.
