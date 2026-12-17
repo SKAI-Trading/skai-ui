@@ -1,6 +1,6 @@
 # Figma Frame Catalog — SKAI redesign
 
-_Generated 2026-12-17T18:13:08.169Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
+_Generated 2026-12-17T21:17:15.179Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
 
 Rebuild: `node figma-catalog/build-registry.mjs && node figma-catalog/catalog-view.mjs > figma-frame-catalog.md`
 
@@ -50,13 +50,13 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 | pwa | ✅ | 5 | 5 | 0 | 2 | 5 | 0 | 0 | 0 | 5 |
 | price-grid | ✅ | 20 | 5 | 15 | 1 | 0 | 5 | 0 | 0 | 5 |
 | legal | ✅ | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 6 |
-| collectibles | 🚧 | 223 | 130 | 93 | 46 | 0 | 63 | 36 | 30 | 0 |
+| collectibles | 🚧 | 223 | 130 | 93 | 46 | 0 | 64 | 36 | 29 | 0 |
 | social-v2 | 🚧 | 135 | 49 | 86 | 32 | 0 | 0 | 0 | 49 | 0 |
 | user-flow | 🚧 | 3 | 3 | 0 | 2 | 0 | 0 | 0 | 3 | 0 |
 | missing-play-images | 📍 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | master-sheet | 📍 | 46 | 0 | 46 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cover-images | 📍 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | 6 |
-| **all** | | **5349** | **2695** | | | **1697** | **762** | **106** | **130** | **1032** |
+| **all** | | **5349** | **2695** | | | **1697** | **763** | **106** | **129** | **1032** |
 
 ### Drift against live Figma
 
@@ -79,6 +79,8 @@ Frames that exist in Figma but are not in the catalog:
 | ✅ Keno - Skai originals | 28 | 27 | -1 |
 | ✅ Towers - Skai originals | 31 | 30 | -1 |
 | ✅ Rock Paper Scissors - Skai originals | 25 | 24 | -1 |
+| 🚧 Social v2 | 135 | 174 | 39 |
+| 🚧 Collectables | 223 | 234 | 11 |
 
 ### Pages with no section
 
