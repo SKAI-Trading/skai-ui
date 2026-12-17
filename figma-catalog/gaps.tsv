@@ -33,7 +33,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	4948-143477	ui	On desktop Top holders shows a dash instead of the holder list, and the Buy button on the creator's token is turned off.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	4954-147061	ui	On desktop Top holders shows a dash instead of the holder list, and the Buy button on the creator's token is turned off.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	4966-147666	ui	On desktop Volume and Top holders show a dash, the market cap change and its sparkline are missing, and Buy is turned off, so the token menu has no Trade option.	e3dfafccffe2	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	4972-150250	backend	Waiting on backend work.	d0eaec0441ef	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	4972-150250	ui	Holder counts and the coin chart still show as unavailable here; the screen does not read them yet.	9130f8da42c0	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	4979-154471	backend	Waiting on backend work.	017ff3abb2c8	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	4997-155172	ui	On the creator profile at 1440 the token panel shows a dash for Top holders and its Buy button is turned off, where the design draws a holder list and a working Buy.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	4998-155882	ui	On the live browse page at 1440 the market-cap pill on each stream and the Highest market cap section the design draws are not shown yet.	39471fe709d2	2026-11-14
@@ -50,7 +50,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	5315-92101	ui	On desktop the Roll ticket button beside each ticket stays disabled, the ticket menu and slip icons are close but not exact matches, and the board's +2.2% change figure is not shown.	5d912a059676	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	5383-73349	ui	On desktop How delegation works leaves out the board's lines on partial delegation and on voting while delegated, the delegates list waits on backend work, Delegated to you shows a dash for now, and the illustrations are missing.	27cef0b3c366	2026-11-19
 3sSzw1KewMtUbeLAv7uW0r	5385-74400	ui	On desktop the delegates list waits on backend work, Delegated to you shows a dash until delegation history loads, the vote total shows a SKAI amount, the illustrations are missing, and two board lines are left out.	5e61f83719b6	2026-11-19
-3sSzw1KewMtUbeLAv7uW0r	5387-77602	backend	Waiting on backend work.	8fac7cb79a84	2026-11-20
+3sSzw1KewMtUbeLAv7uW0r	5387-77602	ui	Delegate lists can load now; some labels and figure colours are still to be checked against the board.	178ee381d788	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	5411-117451	ui	The university profile shows a dash for its wallet, handle, description, follows, views, viewers and video count, Top comments is empty, Join and Block are disabled, and courses show no price or cover image.	2254369dc1c0	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	5442-39147	ui	The university profile shows a dash for its wallet, handle, description, follows, views, viewers and video count, Join and Block are disabled, the About cover is blank, and Manifesto and Goals show a dash.	330f5b8b0de7	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	5467-91593	ui	At 1440 Popular orders the shelf by course completions, because enrolments are not recorded yet.	51d07dfbebfd	2026-11-15
@@ -77,7 +77,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	5675-131659	ui	Volume, circulating cap and the 7 and 30 day windows show now; holders, their change and 24-hour transfers fill once the token records finish loading. SKAI's price and caps stay a dash until the token launches.	e8af0d610bbc	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	5694-140556	ui	At 1440 the NFT page has no 30 days range control and shows three tabs where the design draws one Collections list; the artwork is blank and columns with no data yet show a dash.	7e4e6e67a469	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	5711-147902	ui	The Supply APY and Borrow APY columns show a dash where the design shows a rate.	5bd9057b4ffd	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	5711-150322	backend	Waiting on backend work.	61fc7d748c1a	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	5711-150322	ui	Total value locked and 24 hour volume show now; the swaps table's hash and block columns still show a dash.	3019a1bedfb4	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	8524-80494	ui	At 1440 the title sits inside the game card, not above it, with no practice mode toggle; the More games cards lack the line under each, and the About, licence and FAQ block is 18px shorter than drawn.	29db890cefb4	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	8524-125386	ui	At 768 the game title sits inside the game card with its buttons moved to a strip under it and no practice mode toggle, and the bet panel follows the newer game design rather than this earlier one.	45a669b970e5	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	8524-125621	ui	On phone the game card runs full width where this design insets it, and the bet panel follows the newer game design; this design's top bar is not yet compared, and the practice mode chip is left off.	699817a38b25	2026-11-22
@@ -98,13 +98,13 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	9132-76649	ui	On Fisherman Slots, Gem Slots, Vegas Fortune and the game detail strip the community wins filter keeps the old three time ranges; elsewhere All time, Last year and Last month open once full win history is live.	e4cb318ee9e7	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	9185-15853	ui	The trending bet card's tip view, with its blue glow, tip heading and text and outcome bar, is not shown on any page yet; the card only shows its default view.	d312f889ad9c	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	9626-39285	ui	Report user is built and turns on once the reports update goes live and reports are switched on.	0d1106f630b1	2026-11-17
-3sSzw1KewMtUbeLAv7uW0r	9640-214177	backend	Waiting on backend work.	6a033aa74744	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	9640-214177	not-built	The holders list window is not built yet.	04ddaee5db9f	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	9653-215184	backend	Waiting on backend work.	017ff3abb2c8	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	10094-247131	ui	The go-live terms panel matches; the streams page behind it still differs in the spotlight's controls, the side previews and the spacing between sections.	f01d027e2b99	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	10097-221576	ui	On phone the featured market card has no header naming the two teams with their crests above the chart.	5e6344d88537	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	10100-103339	ui	On phone three-way match cards are built and appear when the next soccer round lists; until then they cannot be compared live with the design.	63ab84fe90de	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	10136-262502	ui	At 1440 Activity sits below the preview and starts collapsed instead of open beside it; the lower sections are missing, extra controls show, and inviting guests is not available yet.	094a55193a1d	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	10155-268046	backend	Waiting on backend work.	c08412316a17	2026-11-19
+3sSzw1KewMtUbeLAv7uW0r	10155-268046	not-built	The invite guests window over the stream manager is not built yet.	b8d655f939d1	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	10199-104647	ui	On phone the featured market card has no two-team header above its chart, and a selected market card does not yet show its highlighted outline.	431183abd940	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	10201-106723	ui	The three-way match card is built, but no soccer match is listed right now, so it has not yet been compared live with the design.	4406f7e4cdf4	2026-11-22
 3sSzw1KewMtUbeLAv7uW0r	10202-110892	ui	On phone three-way match cards are built and appear when the next soccer round lists; until then they cannot be compared live with the design.	67a515df6f40	2026-11-22
@@ -175,7 +175,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	11267-123785	ui	At 1440 last and this month's gains and Duration show a dash, the glow and line art are missing, an extra note sits under the chip, and the first option reads Show gains, not Show yesterday's gains.	910f6e0cc220	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11302-129708	ui	The leaderboard has no share button yet, and the share window reads Share portfolio without the design's rank, points to next tier, Win rate and Remaining tiles.	68fb6bfb7698	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11309-136994	backend	Waiting on backend work.	d3ff054b338d	2026-11-17
-3sSzw1KewMtUbeLAv7uW0r	11314-138141	backend	Waiting on backend work.	3e94159d8a35	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	11314-138141	backend	Waiting on backend work.	50cd874ad6ef	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11314-139095	backend	Waiting on backend work.	83326174e620	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	11314-139131	ui	The delegate row menu is built; rows appear once the new delegate data goes live.	cfa00722b4c2	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	11322-142230	ui	The video filter is built; it needs courses with videos, and it opens only for a purchased course.	7029fa411a09	2026-11-17
@@ -209,11 +209,11 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	11474-213159	ui	On mobile Top holders shows a dash instead of the holder avatars, and the Buy button is greyed out and cannot be used, where the design shows it active.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11474-213441	ui	On tablet, with created tokens expanded, Top holders shows a dash instead of the holder avatars, and the Buy button is greyed out and cannot be used, where the design shows it active.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11474-214001	ui	On tablet the token rows show a dash for Volume, with no market-cap change or sparkline, and their menu has no Trade option. Top holders shows a dash and the Buy button is greyed out.	e3dfafccffe2	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	11474-214610	backend	Waiting on backend work.	d0eaec0441ef	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	11474-214610	ui	Holder counts and the coin chart still show as unavailable here; the screen does not read them yet.	9130f8da42c0	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11474-215215	ui	On mobile the token rows show a dash for Volume, with no market-cap change or sparkline, and their menu has no Trade option. Top holders shows a dash and the Buy button is greyed out.	bdcd116446a7	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	11474-215821	backend	Waiting on backend work.	d0eaec0441ef	2026-11-17
-3sSzw1KewMtUbeLAv7uW0r	11474-217233	backend	Waiting on backend work.	6a033aa74744	2026-11-17
-3sSzw1KewMtUbeLAv7uW0r	11474-219363	backend	Waiting on backend work.	6a033aa74744	2026-11-17
+3sSzw1KewMtUbeLAv7uW0r	11474-215821	ui	Holder counts and the coin chart still show as unavailable here; the screen does not read them yet.	9130f8da42c0	2026-12-11
+3sSzw1KewMtUbeLAv7uW0r	11474-217233	not-built	The holders list window is not built yet.	04ddaee5db9f	2026-12-11
+3sSzw1KewMtUbeLAv7uW0r	11474-219363	not-built	The holders list window is not built yet.	04ddaee5db9f	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11474-221594	backend	Waiting on backend work.	017ff3abb2c8	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	11474-222012	backend	Waiting on backend work.	017ff3abb2c8	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	11474-224337	backend	Waiting on backend work.	017ff3abb2c8	2026-11-17
@@ -227,7 +227,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	11477-245788	ui	On tablet the go-live terms sheet opens over the Live browse page, where the design draws it over the stream page with the player showing Not live.	c1df033a9523	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11477-252566	ui	On tablet, while a stream starts, the header lacks the design's token name and View token link, the pause, sound and expand icons are missing, and the video is a little shorter than the design.	d93224bbe273	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11477-254411	ui	On tablet the guest entries, token card and Buy bar are not shown, the cards are a little wider than the design, and the page adds a header, Back to Streams, an alerts bell, moderator tools, Stats and a Channel Ready line.	e1f4b25484b4	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	11477-255979	backend	Waiting on backend work.	ab598ec35da1	2026-11-19
+3sSzw1KewMtUbeLAv7uW0r	11477-255979	not-built	The invite guests window over the stream manager is not built yet.	2ea79ee206a9	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11477-257758	ui	On tablet the activity feed lists only copy-trade alerts, without avatars, where the design shows follows, gifts, invites and favourites. The cards are a little wider, and the page adds moderator tools, Stats and a Channel Ready line.	b1d26b44410e	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11481-261891	ui	On phone the stream's token section from the design (token header, Trade, Tables and Token info tabs, and the Buy bar) is not shown yet, and the token banner and Community tab are not built.	d98df35372ba	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11481-262931	ui	On phone the stream's token section from the design (token header, Trade, Tables and Token info tabs, and the Buy bar) is not shown yet, and the token banner and Community tab are not built.	d98df35372ba	2026-11-14
@@ -237,7 +237,7 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	11481-278244	ui	On phone, while a stream starts, the header lacks the design's token name and View token link, the pause, sound and expand icons are missing, and the video is shorter than the design.	0726482b528f	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11481-280102	ui	On phone the guest entries, token card and Buy bar are not shown, and the page adds a header, Back to Streams, an alerts bell, moderator tools, Stats and a Channel Ready line that the design does not have.	3453166edee6	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11481-282550	ui	On phone the activity feed lists only copy-trade alerts, without avatars, where the design shows follows, gifts, invites and favourites. The page also adds a header, an alerts bell, moderator tools, Stats and a Channel Ready line.	3866279843b6	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	11481-284085	backend	Waiting on backend work.	e193b8914896	2026-11-19
+3sSzw1KewMtUbeLAv7uW0r	11481-284085	not-built	The invite guests window over the stream manager is not built yet.	2224f6b5b2d5	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11520-286072	ui	On tablet the creator's token card shows a dash for Top holders and its Buy button is turned off, where the design shows holders and a working Buy.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11524-286515	ui	On phone the creator's token card shows a dash for Top holders and its Buy button is turned off, where the design shows holders and a working Buy.	8a65c34efee1	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11526-290354	backend	Waiting on backend work.	6a35a1135e1b	2026-11-17
@@ -273,13 +273,13 @@ fileKey	node	kind	gap	notesSha	writtenAt
 3sSzw1KewMtUbeLAv7uW0r	11894-104346	ui	On phones the university profile shows dashes for its wallet, handle, counts and description, Join and Block are disabled, and courses show a dash for price and an empty cover.	0db6f2b3f11a	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11902-121921	ui	On tablet How delegation works leaves out the lines on partial or expiring delegation and reduced voting power. Delegated to you shows a dash until delegation history loads, and no delegates or artwork appear.	e728c40e5f48	2026-11-19
 3sSzw1KewMtUbeLAv7uW0r	11902-122611	ui	On tablet How delegation works leaves out the design's lines on partial or expiring delegation and reduced voting power. The Overview shows a SKAI figure and a delegator count, not votes and users, and no delegates or artwork appear.	cd3e939f9d66	2026-11-14
-3sSzw1KewMtUbeLAv7uW0r	11902-123792	backend	Waiting on backend work.	c07d9656bbdc	2026-11-20
-3sSzw1KewMtUbeLAv7uW0r	11902-124420	backend	Waiting on backend work.	dfcb1e1c0f3b	2026-11-20
+3sSzw1KewMtUbeLAv7uW0r	11902-123792	ui	Delegate lists can load now; some labels and figure colours are still to be checked against the board.	5f0639d5f43e	2026-12-11
+3sSzw1KewMtUbeLAv7uW0r	11902-124420	ui	Delegate lists can load now; some labels and figure colours are still to be checked against the board.	db988828486c	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11907-136716	ui	On phones How delegation works has no artwork and omits the lines on partial or expiring delegation and reduced voting power. Delegated to you shows a dash until delegation history loads, and no delegates appear.	a63be3bb0311	2026-11-19
 3sSzw1KewMtUbeLAv7uW0r	11907-137387	ui	On phones How delegation works leaves out the lines on partial or expiring delegation and reduced voting power. Delegated to you shows a dash until delegation history loads, and no delegates appear.	e3ab2c8e8d08	2026-11-19
 3sSzw1KewMtUbeLAv7uW0r	11907-137821	ui	On phones the Off-chain view offers no partial or expiring delegation, the vote total shows a SKAI amount, and Delegated to you shows a dash until delegation history loads.	059606bc2c6b	2026-11-19
-3sSzw1KewMtUbeLAv7uW0r	11915-139136	backend	Waiting on backend work.	d28f1e08ba3e	2026-11-20
-3sSzw1KewMtUbeLAv7uW0r	11917-139866	backend	Waiting on backend work.	97292c3c7e9c	2026-11-20
+3sSzw1KewMtUbeLAv7uW0r	11915-139136	ui	Delegate lists can load now; some labels and figure colours are still to be checked against the board.	427eea194d31	2026-12-11
+3sSzw1KewMtUbeLAv7uW0r	11917-139866	ui	Delegate lists can load now; some labels and figure colours are still to be checked against the board.	4e409d7730fd	2026-12-11
 3sSzw1KewMtUbeLAv7uW0r	11973-158164	ui	Share price, one-asset composition, TVL change and fee are built; TVL change fills a day after value tracking goes live, and volume waits on the vault activity history.	2135e0b243e9	2026-11-17
 3sSzw1KewMtUbeLAv7uW0r	11973-159235	ui	On tablet the lend panel's Balance shows a dash and its quarter-amount chips are switched off. The token to receive shows its symbol only, not the full name the design prints.	d73185c66726	2026-11-14
 3sSzw1KewMtUbeLAv7uW0r	11973-161769	backend	Waiting on backend work.	3d8eae81f2d8	2026-11-17
@@ -379,10 +379,10 @@ M6r9FEn042UWTQD1zvy6GM	9142-19197	ui	In the Auto panel the Advanced section (On 
 M6r9FEn042UWTQD1zvy6GM	9142-19454	ui	Each live bet's currency mark is built and shows once the crash feed update goes live.	f054f556d5a1	2026-11-17
 M6r9FEn042UWTQD1zvy6GM	9156-1198	ui	On phone the opened live-bets list is 200px tall where the design draws 186px, and each stake is missing its small currency icon, which waits on backend work.	e56cea3b2464	2026-11-14
 M6r9FEn042UWTQD1zvy6GM	9363-1963	ui	At 1440 the text in the game's title bar, the bet panel and the provably fair strip under the game has not yet been compared with the design for size and weight.	ecac97865b21	2026-11-14
-M6r9FEn042UWTQD1zvy6GM	9392-1798	backend	Waiting on backend work.	44a19fcd6432	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	9411-7933	backend	Waiting on backend work.	5b862f33c34a	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	9411-7955	backend	Waiting on backend work.	5d7bac220338	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	9411-7977	backend	Waiting on backend work.	7f03eccc2277	2026-11-17
+M6r9FEn042UWTQD1zvy6GM	9392-1798	backend	Waiting on backend work.	929f783b8632	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	9411-7933	backend	Waiting on backend work.	44539a5c4071	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	9411-7955	backend	Waiting on backend work.	38d46830568c	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	9411-7977	backend	Waiting on backend work.	ef8e553e8a51	2026-12-11
 M6r9FEn042UWTQD1zvy6GM	9433-14989	ui	On phone the bet amount block is sized differently from the design.	668d4e08e2df	2026-11-14
 M6r9FEn042UWTQD1zvy6GM	9433-15057	ui	On phone the bet amount block is sized differently from the design.	668d4e08e2df	2026-11-14
 M6r9FEn042UWTQD1zvy6GM	9433-16420	ui	On desktop every difficulty shows the same board and multiplier ladder, where the design draws one for each; the darts scattered across the board in play are not yet compared with the design.	564df18c109d	2026-11-14
@@ -405,7 +405,7 @@ M6r9FEn042UWTQD1zvy6GM	9948-24437	backend	Waiting on backend work.	5911d79fd544	
 M6r9FEn042UWTQD1zvy6GM	10030-39086	ui	On desktop the hotkeys button the design draws is missing, and the toolbar above the grid, the panel below it and the end of the lower section are not yet compared with the design.	1ccc1872c0ba	2026-11-23
 M6r9FEn042UWTQD1zvy6GM	10030-40751	ui	On desktop the grid canvas is shorter than drawn, sitting between a toolbar and a bottom panel, and the pair card is 1px narrower than designed.	d20b0857f30e	2026-11-23
 M6r9FEn042UWTQD1zvy6GM	10030-41378	ui	On desktop the currency picker sits above the bet amount instead of inside its card, Balance and Potential Profit show no USD value, and the player count and the countdown under the reel show dashes.	a9383a5ea93c	2026-11-14
-M6r9FEn042UWTQD1zvy6GM	10030-42256	backend	Waiting on backend work.	87c51fc5e42c	2026-11-17
+M6r9FEn042UWTQD1zvy6GM	10030-42256	backend	Waiting on backend work.	5228a5deb537	2026-12-11
 M6r9FEn042UWTQD1zvy6GM	10030-42281	ui	In the desktop bet panel the players leaderboard is not shown yet. The currency picker sits above the bet amount instead of inside its card, Balance has no USD value, and Potential Profit lacks its token and USD value.	3daa384e3c20	2026-11-14
 M6r9FEn042UWTQD1zvy6GM	10030-42410	ui	In the desktop Auto panel the currency picker sits above the bet amount instead of inside its card, Balance has no USD value, Potential Profit lacks its token and USD value, the players bar shows a dash, and values use another font.	e643d149429f	2026-11-14
 M6r9FEn042UWTQD1zvy6GM	10030-42517	ui	In the desktop Auto panel with Advanced on, the Auto panel gaps apply, and the On Win and On Loss buttons are rounder, with smaller text and no dark fill when unselected. Stop on Win and Stop on Loss lack their token and USD value.	faeb6947b1c3	2026-11-14
@@ -448,13 +448,13 @@ M6r9FEn042UWTQD1zvy6GM	11234-6787	ui	On tablet the start screen shows a popsicle
 M6r9FEn042UWTQD1zvy6GM	11264-7884	ui	On tablet the home screen has no pay panel, no buy feature panel and no turbo caption, and the spin button sits inside the bar where the design stands it apart above the bar.	7e8df84f5670	2026-11-22
 M6r9FEn042UWTQD1zvy6GM	11275-8533	ui	This frosted version of the tablet home screen follows the main one, which has no pay panel or turbo caption and keeps the spin button inside the bar.	05ecdd77c980	2026-11-22
 M6r9FEn042UWTQD1zvy6GM	11277-9060	ui	On tablet the menu itself is built as drawn; the game screen behind it has no pay panel or turbo caption, and its spin button sits inside the bar instead of standing above it.	0828b069fe51	2026-11-22
-M6r9FEn042UWTQD1zvy6GM	11592-20699	backend	Waiting on backend work.	1081d7db4c15	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	11596-21055	backend	Waiting on backend work.	1081d7db4c15	2026-11-17
+M6r9FEn042UWTQD1zvy6GM	11592-20699	ui	The game now runs on its certified table; this screen has not been measured against its board yet.	29eced5180c1	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	11596-21055	ui	The game now runs on its certified table; this screen has not been measured against its board yet.	29eced5180c1	2026-12-11
 M6r9FEn042UWTQD1zvy6GM	11602-21869	unchecked	This part of the design has not yet been checked against the game.	48b5bdb84278	2026-11-22
-M6r9FEn042UWTQD1zvy6GM	11650-28479	backend	Waiting on backend work.	1081d7db4c15	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	11696-34540	backend	Waiting on backend work.	1081d7db4c15	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	11841-10805	backend	Waiting on backend work.	53deb596ae91	2026-11-17
-M6r9FEn042UWTQD1zvy6GM	11930-24078	backend	Waiting on backend work.	1081d7db4c15	2026-11-17
+M6r9FEn042UWTQD1zvy6GM	11650-28479	ui	The game now runs on its certified table; this screen has not been measured against its board yet.	29eced5180c1	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	11696-34540	ui	The game now runs on its certified table; this screen has not been measured against its board yet.	29eced5180c1	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	11841-10805	backend	Waiting on backend work.	b254f2fd0c9c	2026-12-11
+M6r9FEn042UWTQD1zvy6GM	11930-24078	ui	The game now runs on its certified table; this screen has not been measured against its board yet.	29eced5180c1	2026-12-11
 M6r9FEn042UWTQD1zvy6GM	11930-28028	ui	On phone the game screen inside the page leaves off the turbo caption, and the pill under the reels has smaller corners and is slightly narrower than the design draws.	d4f5e3432ea1	2026-11-22
 M6r9FEn042UWTQD1zvy6GM	11930-28667	ui	On phone this start screen shows filled reels and a multiplier cell that the game does not draw here, and its frosted panels lack their background blur.	72518a3da32f	2026-11-20
 M6r9FEn042UWTQD1zvy6GM	11930-28859	ui	On phone the pill under the reels has 11px corners where the design rounds it fully and is 4px narrower, the turbo caption is left off, a cell win shows as a multiple, and the dividers are not yet compared.	402d3419bf2d	2026-11-22
@@ -565,13 +565,13 @@ kaUnLTKalFjyyNzlKxPQkX	15551-154002	ui	This second Collectables favorites design
 mhF3BkzlTaGiLzJ7kvpmVc	2899-16515	ui	The Claim all now button on the vesting card is shown disabled; claiming from this page is not available yet.	6bafcfebd9e4	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	3908-39491	ui	Signed out, this page asks you to sign in instead, so the signed-out header and sidebar drawn on this board never appear.	6f2801c6b44a	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	4191-123643	ui	In perps trade history the Direction tag reads Buy or Sell where the design reads Close Long, and the Closed PnL figure is not shown yet.	734ee2f8eb41	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	4201-128723	backend	Waiting on backend work.	d8c193320731	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	4207-133479	backend	Waiting on backend work.	0ed4bf65e7c9	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	4201-128723	backend	Waiting on backend work.	80de987368b8	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	4207-133479	backend	Waiting on backend work.	d22ccbab0397	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	4437-112650	ui	The 1 hour ago view is built and works once holder snapshots go live; All related waits on a wallet-graph data provider.	15df6acf7658	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	6925-68955	ui	On tablet the vesting card's Claim all now button is shown but cannot be pressed yet; the design draws it as an active button.	6bafcfebd9e4	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	6934-70311	ui	On phones the vesting card's Claim all now button is shown but cannot be pressed yet; the design draws it as an active button.	6bafcfebd9e4	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	7712-38425	ui	In the trades list the small icon the design shows after each trade's time is missing, so the time sits at the right edge instead.	5e508d8bdd84	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	7890-130857	backend	Waiting on backend work.	ec2c2631aa02	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	7890-130857	backend	Waiting on backend work.	7b19551ea051	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	8650-94501	ui	On phone the Net profit chart counts only your newest 10,000 trades; older trade history is waiting on backend work.	53d67baa3863	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	8650-94724	ui	On phone the Net profit chart counts only your newest 10,000 trades; older trade history is waiting on backend work.	c48099f096a3	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	8650-94950	ui	On phone the Net profit chart counts only your newest 10,000 trades; older trade history is waiting on backend work.	6ee98d6dd57b	2026-11-14
@@ -591,28 +591,28 @@ mhF3BkzlTaGiLzJ7kvpmVc	9048-190933	ui	At 768 the pair search matches the design,
 mhF3BkzlTaGiLzJ7kvpmVc	9058-225926	ui	On phones the scaled order ticket's Amount field has no unit dropdown yet, and the underline under the Scaled order tab also runs under its arrow, where the design underlines only the label.	793625945992	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	9059-238612	ui	The NEW tag is built and shows on markets listed after listing times go live.	0f7c47d9b5a1	2026-11-19
 mhF3BkzlTaGiLzJ7kvpmVc	9059-238855	ui	On phone, with Spot chosen and a quote picked, the pair search boxes the Favorites tab and moves Spot 16px right, where this design draws Favorites bare; the NEW tag on new pairs does not show yet.	862da1ddf16d	2026-11-22
-mhF3BkzlTaGiLzJ7kvpmVc	9061-240109	backend	Waiting on backend work.	f7d27205c99b	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	9061-240109	ui	The pair search's NEW tag is built, but no listed market carries a listing date yet, so none shows it.	39f146fcc2ef	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	9069-263248	ui	On phones the holder filters (1 hour ago, All related) show greyed out and do not work yet, and keyboard focus visits the token details before the filters drawn above them.	9d3c2689a7be	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	9081-267604	ui	On phone the link icon at the end of each news row is a different drawing from the design's, and grey where the design draws it white.	a9a5d11f74ed	2026-11-23
-mhF3BkzlTaGiLzJ7kvpmVc	9081-267988	ui	On phone the type and colours inside the whale activity rows are not yet compared with the design; the tab strip and the table's layout match it.	6bca349b3519	2026-11-23
+mhF3BkzlTaGiLzJ7kvpmVc	9081-267604	ui	The token pair card's link icon and the sentiment card's background glow still differ from this board.	302395854be6	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	9081-267988	ui	The whale rows' pair text and copy icon colour, the token pair card's link icon and the sentiment glow still differ from this board.	39564be88c5d	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	9135-80712	ui	On tablet the signed-out perps page and its signed-out header do not appear: the app asks you to log in before it shows perps.	6efc08b111b8	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	9152-81278	backend	Waiting on backend work.	ec2c2631aa02	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	9152-81278	backend	Waiting on backend work.	7b19551ea051	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	9152-81364	ui	At 768 the chart's open-order price tags, dashed price lines and their labels are not yet compared element by element with the design.	d6466b5ab34b	2026-11-23
 mhF3BkzlTaGiLzJ7kvpmVc	9152-82793	ui	In the Orders table, Cancel all is a plain heading rather than the design's blue link, Direction reads Buy or Sell rather than Close Long, Reduce only shows a dash, and orders lack the Market and Limit buttons.	79132e5fff64	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	9152-89103	backend	Waiting on backend work.	40f5424826f9	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	9152-90527	backend	Waiting on backend work.	0f4e680b1bbc	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	9152-91623	backend	Waiting on backend work.	aba186810250	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	9152-89103	backend	Waiting on backend work.	23676d2df1be	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	9152-90527	backend	Waiting on backend work.	9e67cc7b4bef	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	9152-91623	backend	Waiting on backend work.	0b5d2674d98d	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	9152-92016	ui	In the trade history table the Closed PnL column shows a dash instead of a figure, and the column widths at this width are not yet matched to the design.	5f9d4a8a42ec	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	9154-124786	backend	Waiting on backend work.	ec2c2631aa02	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	9154-124786	backend	Waiting on backend work.	7b19551ea051	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	9419-149915	ui	On phone, the token list's scrollbar is wider than the design's thin bar, the tab bar's divider sits on the opposite edge, and the column's shadow differs. Some card figures show dashes and caller pictures may be missing.	1da2b3d48a52	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	9419-151234	ui	On phone, the token list's scrollbar is wider than the design's thin bar, the tab bar's divider sits on the opposite edge, and the column's shadow differs. Some card figures show dashes and caller pictures may be missing.	1da2b3d48a52	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	9775-95209	ui	On phone the Scaled order sheet's amount has no unit picker yet, and the take profit trigger price line the design shows in the Sell section is not built.	54c92d05a2be	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	9801-121092	ui	On phone the app asks you to sign in before it shows perps, so the signed-out page this design draws is not shown.	e607b46bdd7c	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	9801-122252	ui	On phone the app asks you to sign in before it shows perps, so the signed-out Market long order sheet this design draws is not shown.	71ad55ed2c4e	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	9804-139692	ui	On phone the chart's open-order lines, with their price tags and labels, and the chart's order chip are not yet compared with the design.	6eea4a452839	2026-11-23
-mhF3BkzlTaGiLzJ7kvpmVc	9804-149370	backend	Waiting on backend work.	63674051a17e	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	9804-154738	backend	Waiting on backend work.	aad0c9223e3c	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	9934-144131	backend	Waiting on backend work.	0c7c91a1e5d7	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	9804-149370	backend	Waiting on backend work.	cd475c09cb7e	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	9804-154738	backend	Waiting on backend work.	db868fe60369	2026-12-11
+mhF3BkzlTaGiLzJ7kvpmVc	9934-144131	backend	Waiting on backend work.	d68991d2762b	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	10706-128843	ui	The Dev tokens table has not yet been compared element by element with the design at this 745-wide size.	89bed7b61049	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	10706-128950	ui	At 1440 this copy of the token holders table is an older version of the design's table, and its rows are not yet compared with the newer table the page follows.	940156901a09	2026-11-23
 mhF3BkzlTaGiLzJ7kvpmVc	10706-129546	ui	At 1440 this copy of the holders table with named wallets is an older version of the design's table, and its rows are not yet compared with the newer table the page follows.	a01fffc61460	2026-11-23
@@ -668,7 +668,7 @@ mhF3BkzlTaGiLzJ7kvpmVc	13006-271691	backend	Waiting on backend work.	b145f429f8c
 mhF3BkzlTaGiLzJ7kvpmVc	13006-271971	ui	On tablet (768) the height of the social link buttons has not yet been compared with the design. Only the phone layout has been measured.	4432991b5bfa	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-272165	ui	On tablet the token header's age and viewer count are set a size larger than the design, and the Blacklist dev icon shows at full strength where the design dims it.	4163793ddddf	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-272489	ui	On tablet the ticket's wallet chip and stat bar show a dash where the design shows the wallet count, SOL balance and trade figures, and the wallet chip has no dropdown caret.	5e5389892554	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	13006-273876	backend	Waiting on backend work.	c491b9a20a07	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	13006-273876	backend	Waiting on backend work.	763ef84c40b3	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	13006-275283	ui	On tablet the four sell buttons are disabled, the wallet chip, the token holdings and the stat bar show a dash where the design shows figures, and the wallet chip has no dropdown caret.	fc9e668f94d3	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-276671	ui	On tablet the tile pictures lack the design's dark tint and soft shadow, and the first token tile lacks its blue outline.	56837939f364	2026-11-23
 mhF3BkzlTaGiLzJ7kvpmVc	13006-277256	ui	On phone the live tag on the card is 1.5px wider than drawn, so the viewer count sits 1.5px to the right of where the design puts it.	19d2530516d3	2026-11-23
@@ -683,7 +683,7 @@ mhF3BkzlTaGiLzJ7kvpmVc	13006-290135	ui	On phone the token header is a plain stri
 mhF3BkzlTaGiLzJ7kvpmVc	13006-290303	ui	On phone the wallet chip and stat bar show a dash where the design shows the wallet count, SOL balance and trade figures, the chip has no dropdown caret, and a price preview sits under the amount buttons on purpose.	7e7c01bb2e28	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-291294	ui	On phone the wallet chip and stat bar show a dash where the design shows the wallet count, SOL balance and trade figures, the chip has no dropdown caret, and a price preview sits under the amount buttons on purpose.	459a465a6acc	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-292285	ui	On phone the wallet chip and stat bar show a dash where the design shows the wallet count, SOL balance and trade figures, the chip has no dropdown caret, and a price preview sits under the amount buttons on purpose.	e8b241d28b5f	2026-11-14
-mhF3BkzlTaGiLzJ7kvpmVc	13006-293274	backend	Waiting on backend work.	c5522563594e	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	13006-293274	backend	Waiting on backend work.	1044cb959f7f	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	13006-295541	ui	On phone the header, tabs, scrollers and bottom bar match the design; the pulse column under the tabs, with its pulse card, is not yet fully matched to the design.	3f3637ca876e	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	13006-296673	ui	On phone the tab bar's divider runs along its bottom, not its top as drawn, the list's scrollbar is wider and flush right, its shadow is cut off at the bottom, the bottom nav's active fill differs, and some card figures show a dash.	c52ed353f80f	2026-11-14
 mhF3BkzlTaGiLzJ7kvpmVc	13006-299059	ui	On phone each position card shows a Manage button where the design has a red Sell button and a three-dot menu, Bought and Sold show a dash, and an export link stays under the list on purpose.	7bbef5086b7c	2026-11-14
@@ -761,7 +761,7 @@ mhF3BkzlTaGiLzJ7kvpmVc	13008-38964	ui	On the Send review the From and To caption
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39066	ui	The sending progress window's Transaction details button is greyed out and never opens where the design draws it active, and its close mark and arrow are smaller than drawn.	113c7fe17971	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39188	ui	With an address pasted, the recipient field is shorter than drawn with smaller text, Max stays green where the design greys it, and the amount's token name stays grey instead of white.	3acd24195a2e	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39537	ui	On tablet the arrow on the MoonPay row in Buy is smaller than drawn.	7d44e59fcd28	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	13008-39596	ui	On tablet, with no balance to read, the Swap sheet shows a yellow notice in a colour outside the design, the percent chips sit slightly right, and the header's search, bell and account button are spaced differently from the design.	6f3791c7fa51	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	13008-39596	ui	The header's search field is shorter than the board draws, and the back button's focus ring and chip offset are still to check.	2beb737dab53	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39705	ui	On tablet the Send step markers are rounder than the design's squares, and the header's search, bell and account button are spaced differently from the design.	ddf4aeacfb31	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39805	ui	On tablet the amount's token name stays grey after you type where the design turns it white, the step markers are rounder than drawn, and the header's search, bell and account button are spaced differently from the design.	cf21f6620127	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-39901	ui	On tablet, with an address pasted, Max stays green where the design greys it, and the amount's token name stays grey instead of white.	c26c77366b1b	2026-11-17
@@ -799,13 +799,13 @@ mhF3BkzlTaGiLzJ7kvpmVc	13008-44305	ui	On phones the log out dialog's text runs w
 mhF3BkzlTaGiLzJ7kvpmVc	13008-44377	ui	On tablet the net worth card adds an address line the design does not draw, so everything below sits lower, and the header's search, bell and account button are spaced differently from the design.	f8bdcc62dc82	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-44538	ui	On tablet Token approvals sits 18px lower than drawn, its description is grey and larger than drawn, and the app rows are rounder and taller than the design's.	4558026b9222	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-44719	ui	On tablet the Chart title sits 8px right and the captions and period chips sit a few pixels low, and the header's search, bell and account button are spaced differently from the design.	b174ad07dde7	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	13008-44835	ui	On tablet the Token allocation heading and legend use larger text than drawn, the period row sits 25px high, and holdings show 1.1 SOL instead of 1.10 SOL.	b67d2133c22a	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	13008-44835	ui	Section spacing, tab label size and the tab strip's corners differ from the board, and the header's search field is shorter.	c2083c0e361f	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	13008-45006	ui	On tablet the Spending headline and chips use larger text than drawn so they sit low, the title sits 8px right, and the header's search, bell and account button are spaced differently from the design.	3d22c4fb01a2	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-45196	ui	On tablet the Request title sits 8px right, the step labels and token rows use desktop text sizes, and the search field's corners and placeholder differ from the design.	b7970815f4d9	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-45303	ui	On tablet the Request fields are 2px taller than drawn so the form drifts low, the step labels are larger, and the amount figure is slightly larger than the design's.	b7f822aff8d3	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-45389	ui	On tablet the Request recipient placeholder is larger and darker than drawn, the wallet names keep desktop text sizes, and the title sits 8px right.	a7484956b4ce	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-45470	ui	On tablet the Request available balance line is missing so the fields below sit high, and an extra line under the button describes the request where the design has none.	c33ded4407e9	2026-11-17
-mhF3BkzlTaGiLzJ7kvpmVc	13008-47971	ui	On tablet the expanded share card's backdrop is not blurred as designed, and the card shows a download button the design does not draw.	5f8f8a54ba6e	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	13008-47971	ui	The header's search field is shorter than the board draws at this width.	dca2bb0c207e	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	13008-48792	ui	Bridging runs in the app between Ethereum, Polygon and Base instead of listing outside providers as drawn; bridging into SKAI Chain is not open yet, and the amount card is slightly taller than drawn.	e68ef29ae489	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-48896	ui	The bridge summary is shown here as on the newer desktop design, which this board predates; bridging into SKAI Chain is not open yet, and the amount card is a few pixels taller than drawn.	95801dfdf65f	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	13008-49184	ui	On tablet the backup screen's column is narrower than drawn, so buttons and text wrap, and Recommended backup method is not bold as designed.	d67747e14fd8	2026-11-17
@@ -884,7 +884,7 @@ mhF3BkzlTaGiLzJ7kvpmVc	14178-142962	backend	Waiting on backend work.	16fe665ec6e
 mhF3BkzlTaGiLzJ7kvpmVc	14178-157280	backend	Waiting on backend work.	d555c8bde8d2	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	14315-246829	backend	Waiting on backend work.	a171d196452a	2026-11-17
 mhF3BkzlTaGiLzJ7kvpmVc	15402-181831	ui	At least one social and Pump live now filter; Original socials, Original avatar and Alpha group mentions have no figure yet.	72b2126be6d4	2026-11-19
-mhF3BkzlTaGiLzJ7kvpmVc	15695-62179	ui	On phones the spending table shows three columns, so Balance sits off screen until you scroll sideways, where this design shows Wallet and Balance only; the headline and chips are larger than drawn.	a5c6faeabaa5	2026-11-17
+mhF3BkzlTaGiLzJ7kvpmVc	15695-62179	ui	The spending table runs narrower than the board, and three of its rows use a darker fill.	4ed2c9e9272f	2026-12-11
 mhF3BkzlTaGiLzJ7kvpmVc	16225-103138	unchecked	This share trade card design has not yet been checked against the app.	da39a3ee5e6b	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	16240-160342	unchecked	This alternate share trade card design has not yet been checked against the app.	da39a3ee5e6b	2026-11-22
 mhF3BkzlTaGiLzJ7kvpmVc	16240-164471	unchecked	This share trade card design at 768 has not yet been checked against the app.	da39a3ee5e6b	2026-11-22
