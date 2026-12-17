@@ -252,9 +252,10 @@ export function EmailVerificationModal({
         /* Horizontal inset 8 / 16 / 24, so the six OTP boxes get the modal's
            full content width at every rung. The vertical inset is not a pair:
            the August boards put the controls row at y=24 and end the resend
-           line 24 off the floor at 375 (11229:188072, 358x342 at x=8), and at
-           y=16 over the same 24 at 768 (11225:181606, 468x375 at 150,325). The
-           May set this file was first built from had a flat 16 at 375, and
+           line 24 off the floor at 375 (11229:188072, 358x342 at x=8). At 768
+           the newer Collectables board governs: 12 all round in a 448 box
+           (modal 15805:48501 on 15805:50484, 448x329), 16 between the blocks,
+           where the August 768 boards drew 16 over 24, 468 wide. The May set this file was first built from had a flat 16 at 375, and
            Casey's ruling of 2026-09-19 takes August.
 
            The hairline is an inset ring rather than a border, as in
@@ -262,10 +263,8 @@ export function EmailVerificationModal({
            and a 1px border took 2 off it (340 across six cells) and stood the
            box 344 where 11229:188072 draws 342.
 
-           Corners are 20 / 26 / 32. The 768 boxes 2598:3052 and 2598:4532
-           round at 26, the radius auth-modal already draws for the same
-           family; 28 matched no board. */
-        className="relative w-full max-w-[358px] rounded-[20px] bg-green-coal-200 px-2 pb-6 pt-6 shadow-[inset_0_0_0_1px_#123f3c,0px_10px_80px_0px_rgba(0,0,0,0.25)] md:max-w-[468px] md:rounded-[26px] md:px-4 md:pt-4 lg:max-w-md lg:rounded-[32px] lg:px-6 lg:pt-6"
+           Corners are 20 / 16 / 32, the 16 from 15805:48501. */
+        className="relative w-full max-w-[358px] rounded-[20px] bg-green-coal-200 px-2 pb-6 pt-6 shadow-[inset_0_0_0_1px_#123f3c,0px_10px_80px_0px_rgba(0,0,0,0.25)] md:max-w-md md:rounded-[16px] md:px-3 md:pb-3 md:pt-3 lg:max-w-md lg:rounded-[32px] lg:px-6 lg:pb-6 lg:pt-6"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Back and Close Buttons — the frame's `controls` row carries its own
@@ -277,7 +276,7 @@ export function EmailVerificationModal({
             10734:77915), and Type=Close (10734:77920). The arrow is white
             like the close. The board draws it dimmed while the label beside
             it and the control stay live, which round 196 rules a board slip. */}
-        <div className="mb-5 flex items-center justify-between px-2 md:mb-6 md:px-0">
+        <div className="mb-5 flex items-center justify-between px-2 md:mb-4 md:px-0 lg:mb-6">
           <button
             onClick={onBack}
             disabled={loading}
@@ -322,23 +321,23 @@ export function EmailVerificationModal({
             The -4% holds at 1440 too, so the 18 there tracks -0.72, not the
             -0.56 of the 14: both runs of 15455:42242 on the Collectables
             verification board (kaUn) are Manrope 18/24 at -4%. */}
-        <p className="font-manrope mb-5 text-center text-[14px] font-normal leading-[18px] tracking-[-0.56px] text-[#E0E0E0] md:mb-6 md:leading-[18.05px] lg:text-[18px] lg:leading-[24px] lg:tracking-[-0.72px]">
+        <p className="font-manrope mb-5 text-center text-[14px] font-normal leading-[18px] tracking-[-0.56px] text-[#E0E0E0] md:mb-4 md:leading-[18.05px] lg:mb-6 lg:text-[18px] lg:leading-[24px] lg:tracking-[-0.72px]">
           Enter the verification code sent to <br />
           <span className="font-bold">{email}</span>
         </p>
 
         {/* Code Input */}
-        <div className="mb-5 md:mb-6">
+        <div className="mb-5 md:mb-4 lg:mb-6">
           {/* Figma 2005:20664 — the six inputs are `flex-[1_0_0]`, i.e. they
               split the modal's full content width evenly (8px gutter), not a
               narrow centred cluster of fixed 44/52/56px boxes. That fixed-width
               layout was the "pop up size do not match" report (8658d6a4). */}
-          <div className="mb-5 flex justify-center gap-2 md:mb-6">
+          <div className="mb-5 flex justify-center gap-2 md:mb-4 lg:mb-6">
             {code.map((digit, index) => (
               <div
                 key={index}
                 /* Box height is the frame's, not a square: Figma 2005:30127
-                   draws 50.33x72 at 375, 2005:19935 66x76 at 768 and
+                   draws 50.33x72 at 375, 15805:48513 64x78 at 768 and
                    2005:11472 60x78 at 1440 — px-16/py-24, px-16/py-24 and
                    px-16/py-20 around a single centred digit. The old
                    48/56/60 heights ran 18-24px short at every width while the
@@ -370,7 +369,7 @@ export function EmailVerificationModal({
                    transition, so the ring and its shadow arrive with the
                    blue stroke rather than ahead of it. */
                 className={cn(
-                  "flex h-[72px] flex-1 min-w-0 items-center justify-center rounded-xl border bg-green-coal transition-[border-color,box-shadow] md:h-[76px] lg:h-[78px] lg:rounded-2xl",
+                  "flex h-[72px] flex-1 min-w-0 items-center justify-center rounded-xl border bg-green-coal transition-[border-color,box-shadow] md:h-[78px] lg:h-[78px] lg:rounded-2xl",
                   localError
                     ? "border-[#FF4444]"
                     : "border-green-coal-100 focus-within:border-[#56C7F3] lg:focus-within:shadow-[inset_0_0_0_0.5px_#56C7F3,0px_4px_12px_rgba(0,0,0,0.24)]"
@@ -389,14 +388,14 @@ export function EmailVerificationModal({
                   onPaste={index === 0 ? handlePaste : undefined}
                   disabled={loading}
                   /* An empty cell shows a "0" in Ash on the same Mulish Light
-                     face at 768 and 375 (2598:3052, 11229:188072). It is the
-                     input's placeholder, so it never counts as a digit.
+                     face at 375 (11229:188072). It is the input's
+                     placeholder, so it never counts as a digit.
 
-                     At 1440 an empty cell is empty. Each of the six cells of
-                     the onboarding modal 10734:77915 (10734:77927 to
-                     10734:77932) holds a content row with nothing in it, and
-                     round 196 Q2 rules that the newest board governs at its
-                     own width, so from lg the placeholder is transparent. */
+                     At 768 and 1440 an empty cell is empty: the cells of
+                     15805:50484 hide their placeholder, and those of the
+                     onboarding modal 10734:77915 hold nothing. Round 196 Q2
+                     rules that the newest board governs at its own width, so
+                     from md the placeholder is transparent. */
                   placeholder="0"
                   /* Figma 2005:20667 — the OTP digits are the "Numbers" ramp
                      (Mulish Light), not Manrope. Manrope rendered the code in
@@ -404,7 +403,7 @@ export function EmailVerificationModal({
                      half of report 8658d6a4. Sizes are 20 / 24 / 32 at -4%
                      tracking (2005:30129, 2005:19937, 2005:11474); the desktop
                      step was rendering 28. */
-                  className="font-mulish h-full w-full border-none bg-transparent text-center text-[20px] font-light leading-none tracking-[-0.8px] text-white placeholder:text-ash focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-[24px] md:tracking-[-0.96px] lg:text-[32px] lg:tracking-[-1.28px] lg:placeholder:text-transparent"
+                  className="font-mulish h-full w-full border-none bg-transparent text-center text-[20px] font-light leading-none tracking-[-0.8px] text-white placeholder:text-ash focus:outline-none disabled:cursor-not-allowed disabled:opacity-50 md:text-[24px] md:tracking-[-0.96px] lg:text-[32px] md:placeholder:text-transparent lg:tracking-[-1.28px]"
                   aria-label={`Digit ${index + 1}`}
                 />
               </div>
@@ -464,10 +463,11 @@ export function EmailVerificationModal({
                count is Sky Blue, and it is set in Mulish, the numbers face:
                10/14 at 375, 12/16 at 768 and 14/18 at 1440 (2598:3052,
                11229:188039, 10734:78604). " seconds" stays in the line's
-               Gray 100 Manrope. The 768 step has no token (Mulish 12/16). */
+               Gray 100 Manrope. At 768 the newer 15805:48520 sets the count in
+               Manrope 12/16 like the rest of the line. */
             <p className="font-manrope text-para-2-mobile text-[#E0E0E0] md:text-para-2-tablet lg:text-para-2">
               Resend code in{" "}
-              <span className="font-mulish text-label-2-mobile text-sky-blue md:text-[12px] md:leading-[16px] lg:text-number-4">
+              <span className="font-mulish text-label-2-mobile text-sky-blue md:font-manrope md:text-[12px] md:leading-[16px] lg:font-mulish lg:text-number-4">
                 {timer}
               </span>{" "}
               seconds

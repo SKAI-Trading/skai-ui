@@ -32,13 +32,13 @@ const classesOf = (el: Element | null): string[] => {
 const cellOf = (index: number) => screen.getByLabelText(`Digit ${index}`).parentElement;
 
 describe("email verification modal, Temporary landing boards", () => {
-  it("rounds the box 20 / 26 / 32", () => {
+  it("rounds the box 20 / 16 / 32", () => {
     renderModal();
     const box = classesOf(screen.getByRole("heading", { name: "Email verification" }).parentElement);
-    expect(box).toEqual(expect.arrayContaining(["rounded-[20px]", "md:rounded-[26px]", "lg:rounded-[32px]"]));
+    expect(box).toEqual(expect.arrayContaining(["rounded-[20px]", "md:rounded-[16px]", "lg:rounded-[32px]"]));
     expect(box).not.toContain("md:rounded-[28px]");
     // 448 at 1440 is the theme's max-w-md (28rem).
-    expect(box).toEqual(expect.arrayContaining(["max-w-[358px]", "md:max-w-[468px]", "lg:max-w-md", "bg-green-coal-200"]));
+    expect(box).toEqual(expect.arrayContaining(["max-w-[358px]", "md:max-w-md", "lg:max-w-md", "bg-green-coal-200"]));
   });
 
   it("sets the address Bold in the line's Gray 100, not white", () => {
@@ -177,17 +177,17 @@ describe("email verification modal, the 1440 onboarding board", () => {
   // Each of the cells 10734:77927 to 10734:77932 holds an empty content row:
   // this board draws no glyph in an empty cell, where the 768 and 375 boards
   // draw the Ash 0. The newest board governs at its own width (round 196 Q2).
-  it("draws no glyph in an empty cell from lg, and keeps the Ash 0 below it", () => {
+  it("draws no glyph in an empty cell from md, and keeps the Ash 0 below it", () => {
     renderModal();
     for (let i = 1; i <= 6; i += 1) {
       const input = screen.getByLabelText(`Digit ${i}`);
       const classes = classesOf(input);
       expect(input).toHaveAttribute("placeholder", "0");
       expect(classes).toContain("placeholder:text-ash");
-      expect(classes).toContain("lg:placeholder:text-transparent");
+      expect(classes).toContain("md:placeholder:text-transparent");
       // Only the placeholder goes: a typed digit stays white at every width.
       expect(classes).toContain("text-white");
-      expect(classes.filter((c) => /(^|:)text-transparent$/.test(c))).toEqual(["lg:placeholder:text-transparent"]);
+      expect(classes.filter((c) => /(^|:)text-transparent$/.test(c))).toEqual(["md:placeholder:text-transparent"]);
     }
   });
 });
@@ -242,5 +242,46 @@ describe("email verification modal, Collectables boards at 1440", () => {
     for (let i = 1; i <= 6; i += 1) {
       expect(classesOf(cellOf(i))).not.toContain(ACTIVE_RING);
     }
+  });
+});
+
+/**
+ * The Collectables 768 board 15805:50484, read from the design store: modal
+ * 15805:48501 is 448 x 329 with 12 padding, 16 radius and 16 between blocks.
+ * jsdom lays nothing out, so this pins the class that carries each term, and
+ * the lg class that keeps the 1440 value from inheriting the 768 one.
+ */
+describe("email verification modal, Collectables board at 768", () => {
+  it("pads 12 inside a 448 box and keeps 24 at 1440", () => {
+    renderModal();
+    const box = classesOf(screen.getByRole("heading", { name: "Email verification" }).parentElement);
+    expect(box).toEqual(
+      expect.arrayContaining(["md:px-3", "md:pt-3", "md:pb-3", "lg:px-6", "lg:pt-6", "lg:pb-6"]),
+    );
+  });
+
+  it("spaces controls, code row, Continue and resend line by 16", () => {
+    renderModal();
+    const controls = classesOf(screen.getByRole("button", { name: "Back" }).parentElement);
+    const description = classesOf(screen.getByText("david@skai.trade").parentElement);
+    const row = cellOf(1)!.parentElement;
+    for (const classes of [controls, description, classesOf(row), classesOf(row!.parentElement)]) {
+      expect(classes).toEqual(expect.arrayContaining(["md:mb-4", "lg:mb-6"]));
+    }
+  });
+
+  it("stands each cell 78 tall", () => {
+    renderModal();
+    for (let i = 1; i <= 6; i += 1) {
+      expect(classesOf(cellOf(i))).toContain("md:h-[78px]");
+    }
+  });
+
+  it("sets the count in Manrope 12/16 at 768 and Mulish at the other widths", () => {
+    renderModal();
+    const count = classesOf(screen.getByText("30"));
+    expect(count).toEqual(
+      expect.arrayContaining(["font-mulish", "md:font-manrope", "lg:font-mulish", "md:text-[12px]", "md:leading-[16px]"]),
+    );
   });
 });
