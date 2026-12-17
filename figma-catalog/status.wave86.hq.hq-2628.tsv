@@ -1,3 +1,2 @@
-# HQ-2628 status: Start a battle modal
-key	status	primaryFile	route	reason	bp
-15818-73686	partial	src/components/collectables/StartBattleModal.tsx	-	Built from the frame spec (get_design_context) and tested; not measured at 354 wide, not mounted on a screen, and the pack list and friend picker have no data source yet.	
+# key	status	primaryFile	route	reason	bp
+15818-73686	partial	src/components/collectables/StartBattleModal.tsx	-	Mounted: BattlesTab CreateBattle now renders StartBattleModal (skai-ui Dialog, Select, RadioGroup, SkaiButton), keeping the handle search and check; the picked challenge card takes the 2px border. Not measured at 354 wide. Name your battle and Set time limit are not drawn: blocked-on-backend, card-battle create takes only pack, visibility and a challenge handle.	
