@@ -1,6 +1,6 @@
 # Figma Frame Catalog — SKAI redesign
 
-_Generated 2026-12-16T14:16:31.064Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
+_Generated 2026-12-17T18:13:08.169Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
 
 Rebuild: `node figma-catalog/build-registry.mjs && node figma-catalog/catalog-view.mjs > figma-frame-catalog.md`
 
@@ -10,8 +10,8 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 
 | Section | Rdy | Frames | Screens | Scaffold | Families | Done | Partial | Not started | Untriaged | Cited |
 |---------|:---:|-------:|--------:|---------:|---------:|-----:|--------:|------------:|----------:|------:|
-| governance | ✅ | 727 | 403 | 324 | 87 | 244 | 125 | 3 | 0 | 10 |
-| social | ✅ | 444 | 276 | 168 | 50 | 152 | 55 | 31 | 0 | 201 |
+| governance | ✅ | 727 | 403 | 324 | 87 | 244 | 131 | 3 | 0 | 10 |
+| social | ✅ | 444 | 276 | 168 | 50 | 152 | 58 | 37 | 0 | 201 |
 | trade | ✅ | 484 | 265 | 219 | 48 | 178 | 57 | 0 | 9 | 92 |
 | trade-2 | ✅ | 440 | 237 | 203 | 51 | 103 | 87 | 10 | 0 | 76 |
 | home | ✅ | 296 | 197 | 99 | 50 | 169 | 21 | 0 | 0 | 102 |
@@ -22,7 +22,7 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 | wallet | ✅ | 186 | 133 | 53 | 35 | 121 | 9 | 0 | 0 | 59 |
 | onboarding | ✅ | 151 | 116 | 35 | 20 | 90 | 14 | 12 | 0 | 1 |
 | vegas-fortune | ✅ | 96 | 83 | 13 | 1 | 3 | 3 | 1 | 0 | 0 |
-| fisherman-slots | ✅ | 79 | 70 | 9 | 1 | 48 | 6 | 0 | 0 | 0 |
+| fisherman-slots | ✅ | 79 | 70 | 9 | 1 | 48 | 11 | 0 | 0 | 0 |
 | safari-slots | ✅ | 72 | 62 | 10 | 1 | 31 | 2 | 0 | 0 | 0 |
 | gem-slots | ✅ | 66 | 57 | 9 | 1 | 23 | 30 | 3 | 0 | 0 |
 | cosmic-slots | ✅ | 62 | 54 | 8 | 1 | 37 | 0 | 1 | 0 | 0 |
@@ -50,13 +50,13 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 | pwa | ✅ | 5 | 5 | 0 | 2 | 5 | 0 | 0 | 0 | 5 |
 | price-grid | ✅ | 20 | 5 | 15 | 1 | 0 | 5 | 0 | 0 | 5 |
 | legal | ✅ | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 6 |
-| collectibles | 🚧 | 223 | 130 | 93 | 46 | 0 | 59 | 38 | 33 | 0 |
+| collectibles | 🚧 | 223 | 130 | 93 | 46 | 0 | 63 | 36 | 30 | 0 |
 | social-v2 | 🚧 | 135 | 49 | 86 | 32 | 0 | 0 | 0 | 49 | 0 |
 | user-flow | 🚧 | 3 | 3 | 0 | 2 | 0 | 0 | 0 | 3 | 0 |
 | missing-play-images | 📍 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | master-sheet | 📍 | 46 | 0 | 46 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cover-images | 📍 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | 6 |
-| **all** | | **5349** | **2676** | | | **1697** | **744** | **102** | **133** | **1032** |
+| **all** | | **5349** | **2695** | | | **1697** | **762** | **106** | **130** | **1032** |
 
 ### Drift against live Figma
 
@@ -114,7 +114,7 @@ Recorded as out of scope in `pages.json` (`outOfScope` carries the reason):
 | Learn > Skai university > Sample course > Purchased | 6 | desktop, tablet, mobile | - | done | [5443-69253](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5443-69253&m=dev) |
 | Learn > Skai university > Sample course > Purchased > Sample video | 6 | desktop, tablet, mobile | show transcript | done | [5446-83004](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5446-83004&m=dev) |
 | Governance > Proposals | 6 | desktop, tablet, mobile | - | done | [5371-63275](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5371-63275&m=dev) |
-| Governance > Proposals > Financials | 6 | desktop, tablet, mobile | - | frame-defect/blocked-on-backend | [5387-76925](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5387-76925&m=dev) |
+| Governance > Proposals > Financials | 6 | desktop, tablet, mobile | - | frame-defect/partial | [5387-76925](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5387-76925&m=dev) |
 | Governance > Proposals > Staking | 6 | desktop, tablet, mobile | - | done | [5376-71276](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5376-71276&m=dev) |
 | Earn > Faucet | 6 | desktop, tablet, mobile | - | done | [5280-87638](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5280-87638&m=dev) |
 | Account > Account settings > Private key | 6 | desktop, mobile, tablet | step 2 | done | [5529-73867](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5529-73867&m=dev) |
@@ -143,7 +143,7 @@ Recorded as out of scope in `pages.json` (`outOfScope` carries the reason):
 | Explorer > Gaming | 3 | desktop, tablet, mobile | - | done | [5702-144185](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5702-144185&m=dev) |
 | Explorer > Governance | 3 | desktop, tablet, mobile | - | done | [5707-145880](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5707-145880&m=dev) |
 | Explorer > Addresses | 3 | desktop, tablet, mobile | - | done/frame-defect/partial | [5720-152742](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5720-152742&m=dev) |
-| Explorer > DeFi | 3 | desktop, tablet, mobile | - | blocked-on-backend/done/partial | [5711-150322](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5711-150322&m=dev) |
+| Explorer > DeFi | 3 | desktop, tablet, mobile | - | partial/done | [5711-150322](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5711-150322&m=dev) |
 | Explorer > Lending | 3 | desktop, tablet, mobile | - | partial/done | [5711-147902](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5711-147902&m=dev) |
 | Explorer > Social | 3 | desktop, tablet, mobile | - | done | [5707-146891](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5707-146891&m=dev) |
 | Explorer > Blocks | 3 | desktop, tablet, mobile | - | done/frame-defect | [5689-136816](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5689-136816&m=dev) |
@@ -208,10 +208,10 @@ Recorded as out of scope in `pages.json` (`outOfScope` carries the reason):
 | Social > create story > prepare story | 3 | desktop, mobile, tablet | - | not-started | [10324-107730](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10324-107730&m=dev) |
 | Social > share post | 3 | desktop, mobile, tablet | - | done | [10256-150766](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10256-150766&m=dev) |
 | Social > Sample creator profile > Following | 3 | desktop, mobile, tablet | modal | done | [5118-200749](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5118-200749&m=dev) |
-| Social > Sample creator profile > Holders | 3 | desktop, mobile, tablet | modal | blocked-on-backend | [9640-214177](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=9640-214177&m=dev) |
+| Social > Sample creator profile > Holders | 3 | desktop, mobile, tablet | modal | not-started | [9640-214177](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=9640-214177&m=dev) |
 | Social > Sample creator profile > Followers | 3 | desktop, mobile, tablet | modal | done | [5120-201706](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=5120-201706&m=dev) |
 | Social > Sample creator profile > Tokens | 3 | desktop, mobile, tablet | - | partial | [4966-147666](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=4966-147666&m=dev) |
-| Social > Sample creator profile > Creator overview | 3 | desktop, mobile, tablet | - | blocked-on-backend | [4972-150250](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=4972-150250&m=dev) |
+| Social > Sample creator profile > Creator overview | 3 | desktop, mobile, tablet | - | partial | [4972-150250](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=4972-150250&m=dev) |
 | Social > Sample creator profile > Posts | 3 | desktop, mobile, tablet | - | blocked-on-backend | [4979-154471](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=4979-154471&m=dev) |
 | Social > Sample creator profile > Groups | 3 | desktop, mobile, tablet | - | partial/done | [4997-155172](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=4997-155172&m=dev) |
 | Social > Messages > Sample Conversation > attachment | 3 | desktop, mobile, tablet | - | done | [10216-138151](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10216-138151&m=dev) |
@@ -228,7 +228,7 @@ Recorded as out of scope in `pages.json` (`outOfScope` carries the reason):
 | Social > Live > Go live > setup stream | 3 | desktop, tablet, mobile | - | done | [10094-250637](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10094-250637&m=dev) |
 | Social > Live > Go live > setup stream > Skai studio > select thumbnail | 3 | desktop, tablet, mobile | - | done | [10094-253395](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10094-253395&m=dev) |
 | Social > Live > Go live > setup stream > Skai studio > select thumbnail > starting stream | 3 | desktop, tablet, mobile | - | done/partial | [10102-259223](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10102-259223&m=dev) |
-| Social > Live > Go live > setup stream > Skai studio > select thumbnail > starting stream > stream manager > invite guests | 3 | desktop, tablet, mobile | - | blocked-on-backend | [10155-268046](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10155-268046&m=dev) |
+| Social > Live > Go live > setup stream > Skai studio > select thumbnail > starting stream > stream manager > invite guests | 3 | desktop, tablet, mobile | - | not-started | [10155-268046](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10155-268046&m=dev) |
 | Social > Live > Go live > setup stream > OBS | 3 | desktop, tablet, mobile | - | done | [10094-256369](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10094-256369&m=dev) |
 | Social > Live > Stream type modal > Sample stream > Chat settings | 3 | desktop, tablet, mobile | - | done | [10025-225705](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10025-225705&m=dev) |
 | Social > Live > Stream type modal > Sample stream > Stream viewers | 3 | desktop, tablet, mobile | - | done | [10025-228194](https://www.figma.com/design/3sSzw1KewMtUbeLAv7uW0r/Skai-Web-App?node-id=10025-228194&m=dev) |
@@ -625,7 +625,7 @@ Recorded as out of scope in `pages.json` (`outOfScope` carries the reason):
 
 | Family | Frames | Devices | Variants | Impl / status | Example |
 |--------|-------:|---------|----------|---------------|---------|
-| Casino > Hooked | 70 | desktop, mobile, tablet | Load screen - desktop; Load screen ALT - desktop; Load screen > features - desktop; Load screen > features > home - desktop; Load screen > features > home > menu - desktop; Safari A 1 … | done/furniture/blocked-on-backend/frame-defect/partial | [11306-15099](https://www.figma.com/design/M6r9FEn042UWTQD1zvy6GM/Skai-Games?node-id=11306-15099&m=dev) |
+| Casino > Hooked | 70 | desktop, mobile, tablet | Load screen - desktop; Load screen ALT - desktop; Load screen > features - desktop; Load screen > features > home - desktop; Load screen > features > home > menu - desktop; Safari A 1 … | done/furniture/partial/frame-defect | [11306-15099](https://www.figma.com/design/M6r9FEn042UWTQD1zvy6GM/Skai-Games?node-id=11306-15099&m=dev) |
 
 ## Safari-slots
 
@@ -795,7 +795,7 @@ _No titled screens yet._
 |--------|-------:|---------|----------|---------------|---------|
 | (section root) | 40 | tablet, mobile | - | partial/not-started | [15752-35085](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15752-35085&m=dev) |
 | Collectables > Home | 10 | desktop | not signed in; not signed in > Login; not signed in > Sign up; not signed in > Sign up - referral open; not signed in > Sign up - referral open > with external wallet - Phantom; not signed in > Login > Email verification … | partial | [15375-78805](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15375-78805&m=dev) |
-| Collectables > Home > My cards > Deposit | 6 | desktop | empty; helpful tips - step 3 > Shipment created; helpful tips; helpful tips - step 2; helpful tips - step 3 | not-started | [15613-30793](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15613-30793&m=dev) |
+| Collectables > Home > My cards > Deposit | 6 | desktop | empty; helpful tips - step 3 > Shipment created; helpful tips; helpful tips - step 2; helpful tips - step 3 | partial/not-started/blocked-on-backend | [15613-30793](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15613-30793&m=dev) |
 | Collectables > Markets | 5 | desktop | with card behaviour (hover on price area); with sidebar open; with sidebar open / halfway | partial | [15456-56373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15456-56373&m=dev) |
 | Collectables > Markets > Sample product > Make offer | 5 | desktop | new user; new user > email verification; new user > email verification > auto wallet creation | partial/not-started | [15515-40352](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15515-40352&m=dev) |
 | Collectables > Home > My cards | 5 | desktop | show claim; show claim > Claim now; show claim > Claim now > Successful claim | partial/not-started | [15547-146029](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15547-146029&m=dev) |

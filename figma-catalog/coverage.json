@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T14:16:38.826Z",
+  "generated": "2026-12-17T18:13:14.835Z",
   "harvestedAt": "2026-12-16",
   "rollup": {
     "pages": 40,
@@ -8,21 +8,14 @@
     "genuine": 3450,
     "ruledOut": 347,
     "genuineWithRuledOut": 3797,
-    "ruledOutUncited": [
-      "vverify.fisherman-slots.tsv 11680-33011",
-      "vverify.home.tsv 5854-80845",
-      "vverify.predict.tsv 10211-15507",
-      "vverify.predict.tsv 3269-17599",
-      "vverify.predict.tsv 10097-220101",
-      "vverify.vegas-fortune.tsv 10448-4297"
-    ],
+    "ruledOutUncited": [],
     "frameDefectsOut": 306,
     "genuineWithFrameDefects": 3756,
     "frameDefectUncited": [],
-    "matched": 3365,
+    "matched": 3370,
     "done": 2477,
     "verified": 2206,
-    "visuallyDowngraded": 38,
+    "visuallyDowngraded": 14,
     "visualUnmapped": [],
     "visualRetired": [
       {
@@ -43,17 +36,17 @@
       "refusedByRecord": [],
       "stale": []
     },
-    "partial": 688,
-    "notStarted": 47,
-    "blocked": 146,
+    "partial": 709,
+    "notStarted": 50,
+    "blocked": 126,
     "frameDefect": 0,
     "catalogFurniture": 5,
-    "unknown": 2,
-    "liveOnly": 85,
+    "unknown": 3,
+    "liveOnly": 80,
     "rollupOnly": 1,
     "defaultNamed": 145,
     "ambiguous": 399,
-    "conflicts": 25
+    "conflicts": 26
   },
   "doneRows": {
     "total": 5202,
@@ -62,10 +55,10 @@
     "sayingFurniture": 27
   },
   "rows": {
-    "total": 27633,
+    "total": 27975,
     "namingNoNodeId": 339,
     "namingNoLiveNodeId": 982,
-    "unrecognisedTokens": 94232
+    "unrecognisedTokens": 95177
   },
   "statusFiles": [
     {
@@ -7755,6 +7748,12 @@
       "ids": 12
     },
     {
+      "file": "status.wave83.hq.governance-5f962af8f644.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
       "file": "status.wave83.hq.governance-730b6ce68596.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7797,6 +7796,12 @@
       "ids": 6
     },
     {
+      "file": "status.wave83.hq.social-e3db787b98f5.tsv",
+      "rows": 6,
+      "withLiveId": 6,
+      "ids": 6
+    },
+    {
       "file": "status.wave83.hq.trade-03e901e36f53.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7827,6 +7832,12 @@
       "ids": 6
     },
     {
+      "file": "status.wave83.hq.trade-7a10f47b14ed.tsv",
+      "rows": 8,
+      "withLiveId": 8,
+      "ids": 8
+    },
+    {
       "file": "status.wave83.hq.trade-b1da85befc66.tsv",
       "rows": 12,
       "withLiveId": 12,
@@ -7851,6 +7862,12 @@
       "ids": 12
     },
     {
+      "file": "status.wave84.catalog-truth.tsv",
+      "rows": 47,
+      "withLiveId": 47,
+      "ids": 47
+    },
+    {
       "file": "status.wave84.hq.baccarat-3e73f6ef3265.tsv",
       "rows": 6,
       "withLiveId": 6,
@@ -7861,6 +7878,12 @@
       "rows": 5,
       "withLiveId": 5,
       "ids": 5
+    },
+    {
+      "file": "status.wave84.hq.governance-31880bce2e71-retry-1.tsv",
+      "rows": 7,
+      "withLiveId": 7,
+      "ids": 7
     },
     {
       "file": "status.wave84.hq.governance-458e4beabca5.tsv",
@@ -7881,6 +7904,18 @@
       "ids": 12
     },
     {
+      "file": "status.wave84.hq.governance-6f48dfb5906f.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.governance-730b6ce68596-retry-1.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
       "file": "status.wave84.hq.governance-7948b0a367ce.tsv",
       "rows": 3,
       "withLiveId": 3,
@@ -7891,6 +7926,12 @@
       "rows": 12,
       "withLiveId": 12,
       "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.home-041bcea6dc32.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 3
     },
     {
       "file": "status.wave84.hq.home-2-fff7b378b831.tsv",
@@ -7905,16 +7946,34 @@
       "ids": 1
     },
     {
+      "file": "status.wave84.hq.play-548b094076f7-retry-1.tsv",
+      "rows": 6,
+      "withLiveId": 6,
+      "ids": 6
+    },
+    {
       "file": "status.wave84.hq.play-ad8c1e753e0d.tsv",
       "rows": 3,
       "withLiveId": 3,
       "ids": 3
     },
     {
+      "file": "status.wave84.hq.play-ef77f3b08d4f.tsv",
+      "rows": 2,
+      "withLiveId": 2,
+      "ids": 2
+    },
+    {
       "file": "status.wave84.hq.predict-7f9a582e6ae3-retry-1.tsv",
       "rows": 11,
       "withLiveId": 11,
       "ids": 11
+    },
+    {
+      "file": "status.wave84.hq.predict-8887b4a380b1-retry-1.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
     },
     {
       "file": "status.wave84.hq.predict-a01d74be74ab-retry-1.tsv",
@@ -7927,6 +7986,12 @@
       "rows": 12,
       "withLiveId": 12,
       "ids": 14
+    },
+    {
+      "file": "status.wave84.hq.price-grid-d1b2d3e00e9e.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 3
     },
     {
       "file": "status.wave84.hq.safari-slots-f8dcfc0fc8c9.tsv",
@@ -7947,10 +8012,34 @@
       "ids": 11
     },
     {
+      "file": "status.wave84.hq.trade-2-1df5c88fee48.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.trade-2-3f5163fe2da1.tsv",
+      "rows": 11,
+      "withLiveId": 11,
+      "ids": 11
+    },
+    {
       "file": "status.wave84.hq.trade-2-565f2a774150.tsv",
       "rows": 12,
       "withLiveId": 12,
       "ids": 12
+    },
+    {
+      "file": "status.wave84.hq.trade-2-9cee2c56aa40-retry-1.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 13
+    },
+    {
+      "file": "status.wave84.hq.trade-2-a804bbca621a-retry-1.tsv",
+      "rows": 6,
+      "withLiveId": 6,
+      "ids": 6
     },
     {
       "file": "status.wave84.hq.trade-89b06dcde6e9.tsv",
@@ -7965,6 +8054,12 @@
       "ids": 11
     },
     {
+      "file": "status.wave84.hq.wallet-2-0a78fbc0be85.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
       "file": "status.wave84.hq.wallet-2-2e59736df4a9.tsv",
       "rows": 11,
       "withLiveId": 11,
@@ -7975,6 +8070,12 @@
       "rows": 4,
       "withLiveId": 4,
       "ids": 4
+    },
+    {
+      "file": "status.wave84.hq.wallet-2-6ebea1a5f26b.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
     },
     {
       "file": "status.wave84.hq.wallet-2-785423793919.tsv",
@@ -8001,10 +8102,28 @@
       "ids": 121
     },
     {
+      "file": "status.wave85.hq.collectibles-1e68cfa2b154.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave85.hq.collectibles-2f5be2c2b084.tsv",
+      "rows": 4,
+      "withLiveId": 4,
+      "ids": 4
+    },
+    {
       "file": "status.wave85.hq.collectibles-56f4245c2eff.tsv",
       "rows": 1,
       "withLiveId": 1,
       "ids": 1
+    },
+    {
+      "file": "status.wave85.hq.collectibles-hq1837.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 4
     },
     {
       "file": "status.wave85.hq.governance-22c0c7231e36.tsv",
@@ -8013,13 +8132,97 @@
       "ids": 12
     },
     {
+      "file": "status.wave85.hq.governance-c33c869e20d3.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave85.hq.governance-f2533c970d03-retry-1.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave85.hq.home-2-8e0c05fc7ef5.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 3
+    },
+    {
+      "file": "status.wave85.hq.home-af404f4192de.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
       "file": "status.wave85.hq.hq-642.tsv",
       "rows": 1,
       "withLiveId": 1,
       "ids": 2
     },
     {
+      "file": "status.wave85.hq.hq-643.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
       "file": "status.wave85.hq.hq-648.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave85.hq.social-31aeb730819b.tsv",
+      "rows": 10,
+      "withLiveId": 10,
+      "ids": 10
+    },
+    {
+      "file": "status.wave85.hq.social-550119c4c91a.tsv",
+      "rows": 11,
+      "withLiveId": 11,
+      "ids": 12
+    },
+    {
+      "file": "status.wave86.hq.governance-5cd85b98b60d-retry-2.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
+    },
+    {
+      "file": "status.wave86.hq.home-041bcea6dc32-retry-1.tsv",
+      "rows": 3,
+      "withLiveId": 3,
+      "ids": 3
+    },
+    {
+      "file": "status.wave86.hq.hq-1388.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-1400.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2628.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2638.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 3
+    },
+    {
+      "file": "status.wave86.hq.hq-2641.tsv",
       "rows": 1,
       "withLiveId": 1,
       "ids": 1
@@ -8032,6 +8235,12 @@
     },
     {
       "file": "status.wave86.hq.hq-2659.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.hq-2660.tsv",
       "rows": 1,
       "withLiveId": 1,
       "ids": 1
@@ -8085,10 +8294,88 @@
       "ids": 1
     },
     {
+      "file": "status.wave86.hq.predict-661d2cc52adc.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave86.hq.safari-slots-f8dcfc0fc8c9-retry-1.tsv",
+      "rows": 2,
+      "withLiveId": 2,
+      "ids": 2
+    },
+    {
+      "file": "status.wave86.hq.wallet-2-a14c8acdf892-retry-1.tsv",
+      "rows": 4,
+      "withLiveId": 4,
+      "ids": 4
+    },
+    {
       "file": "status.wave86.hq.wallet-2-measured.tsv",
       "rows": 24,
       "withLiveId": 24,
       "ids": 24
+    },
+    {
+      "file": "status.wave87.hq.governance-b251c5362f0d-retry-1.tsv",
+      "rows": 11,
+      "withLiveId": 11,
+      "ids": 11
+    },
+    {
+      "file": "status.wave87.hq.governance-d7e889b6e050.tsv",
+      "rows": 6,
+      "withLiveId": 6,
+      "ids": 6
+    },
+    {
+      "file": "status.wave87.hq.wallet-2-785423793919-retry-1.tsv",
+      "rows": 5,
+      "withLiveId": 5,
+      "ids": 5
+    },
+    {
+      "file": "status.wave87.hq.wallet-2-8c14457c4079-retry-1.tsv",
+      "rows": 2,
+      "withLiveId": 2,
+      "ids": 2
+    },
+    {
+      "file": "status.wave87.hq.wallet-2-e77d303d25d5-retry-1.tsv",
+      "rows": 10,
+      "withLiveId": 10,
+      "ids": 10
+    },
+    {
+      "file": "status.wave88.hq.hq-2660.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave88.hq.trade-2-9cee2c56aa40-retry-2.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 13
+    },
+    {
+      "file": "status.wave89.hq.hq-1842.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave89.hq.hq-1845.tsv",
+      "rows": 1,
+      "withLiveId": 1,
+      "ids": 1
+    },
+    {
+      "file": "status.wave89.hq.wallet-2-6ebea1a5f26b-retry-1.tsv",
+      "rows": 12,
+      "withLiveId": 12,
+      "ids": 12
     },
     {
       "file": "status.wave9.games-zero-a.tsv",
@@ -9225,8 +9512,9 @@
       "visuallyDowngraded": 0,
       "byStatus": {
         "done": 231,
-        "blocked-on-backend": 32,
-        "partial": 56
+        "blocked-on-backend": 23,
+        "partial": 59,
+        "not-started": 6
       },
       "liveOnly": []
     },
@@ -9343,8 +9631,8 @@
       "visuallyDowngraded": 0,
       "byStatus": {
         "done": 412,
-        "partial": 143,
-        "blocked-on-backend": 23
+        "partial": 149,
+        "blocked-on-backend": 17
       },
       "liveOnly": []
     },
@@ -9613,17 +9901,17 @@
         "13008-55685"
       ],
       "genuine": 175,
-      "matched": 158,
+      "matched": 159,
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
       "conflicts": 0,
       "verified": 61,
-      "visuallyDowngraded": 38,
+      "visuallyDowngraded": 14,
       "byStatus": {
         "done": 61,
         "partial": 95,
-        "unknown": 2
+        "unknown": 3
       },
       "liveOnly": [
         {
@@ -9650,13 +9938,6 @@
         {
           "id": "16506-192046",
           "name": "Skai > Wallet > continue on web > home > notifications - sample notification (transaction) 1VH (1440 x 900px)",
-          "type": "FRAME",
-          "w": 1440,
-          "h": 900
-        },
-        {
-          "id": "16515-196749",
-          "name": "Skai > Wallet > continue on web > home > swap > review swap 1VH (1440 x 900px)",
           "type": "FRAME",
           "w": 1440,
           "h": 900
@@ -9839,8 +10120,8 @@
       "visuallyDowngraded": 0,
       "byStatus": {
         "done": 265,
-        "partial": 39,
-        "blocked-on-backend": 12
+        "partial": 40,
+        "blocked-on-backend": 11
       },
       "liveOnly": [
         {
@@ -11344,7 +11625,7 @@
       "visuallyDowngraded": 0,
       "byStatus": {
         "done": 33,
-        "blocked-on-backend": 5,
+        "partial": 5,
         "furniture": 1
       },
       "liveOnly": []
@@ -11358,7 +11639,7 @@
       "openReports": 0,
       "scope": "wip",
       "harvestedAt": "2026-12-16",
-      "note": "Added by harvest.mjs ingest 2026-10-09. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it.",
+      "note": "Added by harvest.mjs ingest 2026-10-09. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it. Re-checked 2026-12-11: no ruling has been made on it, and it holds no frames, so its scope moves no figure.",
       "live": 0,
       "furniture": 0,
       "furnitureWhy": {},
@@ -11386,7 +11667,7 @@
       "openReports": 0,
       "scope": "wip",
       "harvestedAt": "2026-12-16",
-      "note": "Added by harvest.mjs ingest 2026-10-11. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it.",
+      "note": "Added by harvest.mjs ingest 2026-10-11. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it. Re-checked 2026-12-11: the page name still says not approved and no ruling approves its frames, so it stays wip.",
       "live": 9,
       "furniture": 0,
       "furnitureWhy": {},
@@ -11478,7 +11759,7 @@
       "openReports": 0,
       "scope": "wip",
       "harvestedAt": "2026-12-16",
-      "note": "Added by harvest.mjs ingest 2026-10-11. Scope is PROVISIONAL until ruled on; coverage.mjs reports it and does not count it.",
+      "note": "Scope wip, re-checked 2026-12-11. A draft a build session drew for bug report cf95f650 (X mentions on the Trench token page), one frame 15827:51841. Casey approved it as drawn on 2026-10-11 (popup, ~06:55Z). pages.json's rule for an approved draft is that it moves onto Trade 2 and is catalogued there; that move is a Figma edit not made yet, so this page stays reported and not counted. The feature is still dark: X_MENTIONS is false in the app's features.ts on main (2026-12-11), the same wait Casey's 2026-11-27 ruling gives the agent-drawn Hacksaw pages.",
       "live": 1,
       "furniture": 0,
       "furnitureWhy": {},
@@ -12097,25 +12378,19 @@
       "frameDefects": 0,
       "frameDefectIds": [],
       "genuine": 165,
-      "matched": 130,
+      "matched": 134,
       "rollupOnly": 0,
       "defaultNamed": 0,
       "ambiguous": 0,
-      "conflicts": 1,
+      "conflicts": 2,
       "verified": 0,
       "visuallyDowngraded": 0,
       "byStatus": {
-        "partial": 85,
-        "not-started": 45
+        "partial": 91,
+        "not-started": 42,
+        "blocked-on-backend": 1
       },
       "liveOnly": [
-        {
-          "id": "15818-73686",
-          "name": "modal",
-          "type": "FRAME",
-          "w": 354,
-          "h": 612
-        },
         {
           "id": "15816-72218",
           "name": "modal",
@@ -12180,13 +12455,6 @@
           "h": 1024
         },
         {
-          "id": "15805-55180",
-          "name": "Skai > Play (768 x 1024px)",
-          "type": "FRAME",
-          "w": 768,
-          "h": 1024
-        },
-        {
           "id": "15805-52832",
           "name": "Skai > Play (768 x 1024px)",
           "type": "FRAME",
@@ -12195,13 +12463,6 @@
         },
         {
           "id": "15805-51658",
-          "name": "Skai > Play (768 x 1024px)",
-          "type": "FRAME",
-          "w": 768,
-          "h": 1024
-        },
-        {
-          "id": "15805-50484",
           "name": "Skai > Play (768 x 1024px)",
           "type": "FRAME",
           "w": 768,
@@ -12320,13 +12581,6 @@
           "h": 812
         },
         {
-          "id": "15799-40784",
-          "name": "Skai > Play 1VH (375 x 812px)",
-          "type": "FRAME",
-          "w": 375,
-          "h": 812
-        },
-        {
           "id": "15805-65055",
           "name": "Skai > Play 1VH (375 x 812px)",
           "type": "FRAME",
@@ -12401,9 +12655,9 @@
       "visuallyDowngraded": 0,
       "byStatus": {
         "done": 240,
-        "blocked-on-backend": 32,
-        "not-started": 37,
-        "partial": 79,
+        "blocked-on-backend": 23,
+        "not-started": 43,
+        "partial": 82,
         "furniture": 1
       },
       "liveOnly": []
@@ -20839,6 +21093,20 @@
         "status.wave84.liveonly.tsv:89"
       ],
       "kind": "same-generation"
+    },
+    {
+      "id": "15630-35427",
+      "page": "🚧 Collectables",
+      "name": "dropdown-shipments",
+      "statuses": [
+        "not-started",
+        "partial"
+      ],
+      "rows": [
+        "status.wave85.hq.collectibles-2f5be2c2b084.tsv:5",
+        "status.wave85.hq.collectibles-hq1837.tsv:10"
+      ],
+      "kind": "same-generation"
     }
   ],
   "frameStatuses": [
@@ -26214,8 +26482,8 @@
       "id": "9640-214177",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -26246,8 +26514,8 @@
       "id": "4972-150250",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "deferred"
     },
     {
@@ -26598,8 +26866,8 @@
       "id": "10155-268046",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -27750,8 +28018,8 @@
       "id": "11477-255979",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -27934,8 +28202,8 @@
       "id": "11481-284085",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -28158,8 +28426,8 @@
       "id": "11474-215821",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "deferred"
     },
     {
@@ -28190,8 +28458,8 @@
       "id": "11474-219363",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -28510,8 +28778,8 @@
       "id": "11474-214610",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "deferred"
     },
     {
@@ -28542,8 +28810,8 @@
       "id": "11474-217233",
       "page": "✅ Social",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": "deferred"
     },
     {
@@ -29062,8 +29330,8 @@
       "id": "5711-150322",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -29502,8 +29770,8 @@
       "id": "5387-77602",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -31910,16 +32178,16 @@
       "id": "11902-123792",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
       "id": "11902-124420",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -32694,16 +32962,16 @@
       "id": "11915-139136",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
       "id": "11917-139866",
       "page": "✅ Governance and Utilities",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37903,7 +38171,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37911,7 +38179,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37919,7 +38187,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -37977,6 +38245,14 @@
       "status": "done",
       "claimed": "done",
       "verdict": "match"
+    },
+    {
+      "id": "16515-196749",
+      "page": "✅ Wallet 2",
+      "scope": "in-scope",
+      "status": "unknown",
+      "claimed": "unknown",
+      "verdict": null
     },
     {
       "id": "13008-28886",
@@ -38135,7 +38411,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38231,7 +38507,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38239,7 +38515,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38247,7 +38523,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38383,7 +38659,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38439,7 +38715,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38575,7 +38851,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38671,7 +38947,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38679,7 +38955,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38687,7 +38963,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38735,7 +39011,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38743,7 +39019,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38759,7 +39035,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38807,7 +39083,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38815,7 +39091,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38823,7 +39099,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38831,7 +39107,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38967,7 +39243,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38975,7 +39251,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38983,7 +39259,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -38991,7 +39267,7 @@
       "page": "✅ Wallet 2",
       "scope": "in-scope",
       "status": "partial",
-      "claimed": "done",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -41182,8 +41458,8 @@
       "id": "9061-240109",
       "page": "✅ Trade 1",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": "partial"
     },
     {
@@ -47318,8 +47594,8 @@
       "id": "11592-20699",
       "page": "✅ Hooked - Skai originals",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -47350,8 +47626,8 @@
       "id": "11596-21055",
       "page": "✅ Hooked - Skai originals",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -47430,8 +47706,8 @@
       "id": "11650-28479",
       "page": "✅ Hooked - Skai originals",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -47470,8 +47746,8 @@
       "id": "11696-34540",
       "page": "✅ Hooked - Skai originals",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -47526,8 +47802,8 @@
       "id": "11930-24078",
       "page": "✅ Hooked - Skai originals",
       "scope": "in-scope",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -47628,6 +47904,14 @@
     },
     {
       "id": "15535-120817",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
+      "id": "15818-73686",
       "page": "🚧 Collectables",
       "scope": "in-scope",
       "status": "partial",
@@ -48222,8 +48506,8 @@
       "id": "15632-35909",
       "page": "🚧 Collectables",
       "scope": "in-scope",
-      "status": "not-started",
-      "claimed": "not-started",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -48374,8 +48658,8 @@
       "id": "15613-30793",
       "page": "🚧 Collectables",
       "scope": "in-scope",
-      "status": "not-started",
-      "claimed": "not-started",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -48398,8 +48682,8 @@
       "id": "15626-31682",
       "page": "🚧 Collectables",
       "scope": "in-scope",
-      "status": "not-started",
-      "claimed": "not-started",
+      "status": "blocked-on-backend",
+      "claimed": "blocked-on-backend",
       "verdict": null
     },
     {
@@ -48539,6 +48823,22 @@
       "verdict": null
     },
     {
+      "id": "15805-55180",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
+      "id": "15805-50484",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
       "id": "15802-45958",
       "page": "🚧 Collectables",
       "scope": "in-scope",
@@ -48548,6 +48848,14 @@
     },
     {
       "id": "15802-45062",
+      "page": "🚧 Collectables",
+      "scope": "in-scope",
+      "status": "partial",
+      "claimed": "partial",
+      "verdict": null
+    },
+    {
+      "id": "15799-40784",
       "page": "🚧 Collectables",
       "scope": "in-scope",
       "status": "partial",
@@ -48814,8 +49122,8 @@
       "id": "9640-214177",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {
@@ -48846,8 +49154,8 @@
       "id": "4972-150250",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -49302,8 +49610,8 @@
       "id": "10155-268046",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {
@@ -50502,8 +50810,8 @@
       "id": "11477-255979",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {
@@ -50686,8 +50994,8 @@
       "id": "11481-284085",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {
@@ -50998,8 +51306,8 @@
       "id": "11474-215821",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -51030,8 +51338,8 @@
       "id": "11474-219363",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {
@@ -51510,8 +51818,8 @@
       "id": "11474-214610",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "partial",
+      "claimed": "partial",
       "verdict": null
     },
     {
@@ -51550,8 +51858,8 @@
       "id": "11474-217233",
       "page": "✅ Social (18 Sept, 2026)",
       "scope": "tombstone",
-      "status": "blocked-on-backend",
-      "claimed": "blocked-on-backend",
+      "status": "not-started",
+      "claimed": "not-started",
       "verdict": null
     },
     {

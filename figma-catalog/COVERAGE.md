@@ -17,19 +17,19 @@ This file carries no run date, so it is byte-identical whenever its inputs are. 
 | Denominator if those were still counted | 3797 |
 | Frame defects out of the measurement (`frame-defect`, design owns the redraw) | 306 |
 | Denominator if those were still counted | 3756 |
-| Genuine frames with a catalog row (matched by node id) | 3365 (97.5%) |
+| Genuine frames with a catalog row (matched by node id) | 3370 (97.7%) |
 | — of those, covered ONLY by a rollup row (a row naming ≥8 ids) | 1 (0.0% of matched) |
-| Genuine frames with NO row — live-only drift | 85 (2.5%) |
+| Genuine frames with NO row — live-only drift | 80 (2.3%) |
 
 | Status of the matched frames | count | % of genuine |
 |---|---:|---:|
 | `done` | 2477 | 71.8% |
-| `partial` | 688 | 19.9% |
-| `not-started` | 47 | 1.4% |
-| `blocked-on-backend` | 146 | 4.2% |
+| `partial` | 709 | 20.6% |
+| `not-started` | 50 | 1.4% |
+| `blocked-on-backend` | 126 | 3.7% |
 | `frame-defect` | 0 | 0.0% |
 | `furniture` (catalog says furniture, this script says genuine) | 5 | 0.1% |
-| `unknown` | 2 | 0.1% |
+| `unknown` | 3 | 0.1% |
 
 ### Why 906 nodes were excluded — the whole rule, so it can be argued with
 
@@ -55,11 +55,11 @@ That is 18.1% of in-scope live nodes, inside the 14–25% band SCHEMA.md predict
 
 Read the caveat section before quoting that. It is not 71.8% measured parity.
 
-**347 frame(s) carry a `ruled-out` verdict and are NOT in that denominator.** A ruled-out frame is one the product decided against: nothing was built and nothing is owed, so it is neither work completed nor work outstanding and it leaves the measurement, exactly as a page-level `excluded` scope does. Counted in, the denominator is 3797 and the figure reads 65.2%; counted out it is 3450 and reads 71.8%. **The difference is the denominator shrinking, not frames being closed** — the `done` count is identical either way. Each such verdict must cite its ruling by date in the reason or it is refused and the frame stays in scope. 6 line(s) claimed `ruled-out` WITHOUT citing a dated ruling and were refused: vverify.fisherman-slots.tsv 11680-33011, vverify.home.tsv 5854-80845, vverify.predict.tsv 10211-15507, vverify.predict.tsv 3269-17599, vverify.predict.tsv 10097-220101, vverify.vegas-fortune.tsv 10448-4297.
+**347 frame(s) carry a `ruled-out` verdict and are NOT in that denominator.** A ruled-out frame is one the product decided against: nothing was built and nothing is owed, so it is neither work completed nor work outstanding and it leaves the measurement, exactly as a page-level `excluded` scope does. Counted in, the denominator is 3797 and the figure reads 65.2%; counted out it is 3450 and reads 71.8%. **The difference is the denominator shrinking, not frames being closed** — the `done` count is identical either way. Each such verdict must cite its ruling by date in the reason or it is refused and the frame stays in scope.
 
 **306 frame(s) are frame defects and are NOT in that denominator either (Casey 2026-10-05 #2).** The frame is wrong and the code is right, so design owns the redraw and nothing is owed in code. Counted in, the denominator is 3756 and the figure reads 65.9%. A frame leaves only when every row of its newest generation says `frame-defect` and one of them states the defect in its reason (40 characters or more); a split generation, or a visual verdict that resolves it elsewhere, keeps it in.
 
-**2206 of those 2477 (63.9% of scope) carry a visual verdict of `match` from a vverify.<section>.tsv row — somebody compared the build to the Figma frame.** The other 271 are `done` by a status row alone, which is a claim about code mapping, not a measurement. 38 frames whose status rows claimed more than their visual verdict supports are counted at the verdict, the same rule apply-verify.mjs applies to registry.json (partial/deferred pulls `done` to `partial`; not-wired forces `not-started`). Until 2026-09-09 this tally ignored the verdicts entirely; `vverify.trade-bugrefs.tsv`, `vverify.trench.tsv` belong to retired sections and bind through pages.json `retiredSections` at the lowest precedence — 0 active line(s) between them, deciding 0 frame(s); 24 frame(s) take their verdict from a batch's own table over a different verdict in their section's shared table (`vverify.wallet-2.HQ-2542.tsv` 24): a batch's table applies after every shared table, so a line appended to the shared table later does not change them (SCHEMA.md, "vverify tables").
+**2206 of those 2477 (63.9% of scope) carry a visual verdict of `match` from a vverify.<section>.tsv row — somebody compared the build to the Figma frame.** The other 271 are `done` by a status row alone, which is a claim about code mapping, not a measurement. 14 frames whose status rows claimed more than their visual verdict supports are counted at the verdict, the same rule apply-verify.mjs applies to registry.json (partial/deferred pulls `done` to `partial`; not-wired forces `not-started`). Until 2026-09-09 this tally ignored the verdicts entirely; `vverify.trade-bugrefs.tsv`, `vverify.trench.tsv` belong to retired sections and bind through pages.json `retiredSections` at the lowest precedence — 0 active line(s) between them, deciding 0 frame(s); 24 frame(s) take their verdict from a batch's own table over a different verdict in their section's shared table (`vverify.wallet-2.HQ-2542.tsv` 24): a batch's table applies after every shared table, so a line appended to the shared table later does not change them (SCHEMA.md, "vverify tables").
 
 ## Out of the roll-up
 
@@ -76,21 +76,21 @@ Read the caveat section before quoting that. It is not 71.8% measured parity.
 
 | Page | Scope | Live | furn | gen | row | `done` | `part` | `n/s` | `blk` | only | cov |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| ✅ Governance and Utilities | in-scope | 725 | 67 | 578 | 578 | 412 | 143 | 0 | 23 | 0 | 100.0% |
-| ✅ Trade 1 | in-scope | 449 | 61 | 332 | 316 | 265 | 39 | 0 | 12 | 16 | 95.2% |
-| ✅ Social | in-scope | 442 | 41 | 319 | 319 | 231 | 56 | 0 | 32 | 0 | 100.0% |
+| ✅ Governance and Utilities | in-scope | 725 | 67 | 578 | 578 | 412 | 149 | 0 | 17 | 0 | 100.0% |
+| ✅ Trade 1 | in-scope | 449 | 61 | 332 | 316 | 265 | 40 | 0 | 11 | 16 | 95.2% |
+| ✅ Social | in-scope | 442 | 41 | 319 | 319 | 231 | 59 | 6 | 23 | 0 | 100.0% |
 | ✅ Trade 2 | in-scope | 420 | 43 | 294 | 294 | 190 | 90 | 0 | 14 | 0 | 100.0% |
 | ✅ Play | in-scope | 441 | 78 | 269 | 260 | 223 | 33 | 2 | 1 | 9 | 96.7% |
 | ✅ Home 1 | in-scope | 286 | 45 | 224 | 219 | 215 | 4 | 0 | 0 | 5 | 97.8% |
 | ✅ Home 2 | in-scope | 270 | 48 | 205 | 205 | 160 | 25 | 0 | 20 | 0 | 100.0% |
 | ✅ Predict | in-scope | 284 | 30 | 189 | 189 | 126 | 62 | 0 | 1 | 0 | 100.0% |
-| ✅ Wallet 2 | in-scope | 210 | 23 | 175 | 158 | 61 | 95 | 0 | 0 | 17 | 90.3% |
-| 🚧 Collectables | in-scope | 223 | 58 | 165 | 130 | 0 | 85 | 45 | 0 | 35 | 78.8% |
+| ✅ Wallet 2 | in-scope | 210 | 23 | 175 | 159 | 61 | 95 | 0 | 0 | 16 | 90.9% |
+| 🚧 Collectables | in-scope | 223 | 58 | 165 | 134 | 0 | 91 | 42 | 1 | 31 | 81.2% |
 | ✅ Wallet 1 | in-scope | 178 | 11 | 151 | 151 | 151 | 0 | 0 | 0 | 0 | 100.0% |
 | ✅ Onboarding and Authentication | in-scope | 151 | 27 | 94 | 94 | 91 | 3 | 0 | 0 | 0 | 100.0% |
 | ✅ Starbound - Skai originals | in-scope | 62 | 18 | 43 | 43 | 42 | 0 | 0 | 0 | 0 | 100.0% |
 | 🌎 Cover Images - Skai Originals | in-scope | 44 | 2 | 42 | 42 | 42 | 0 | 0 | 0 | 0 | 100.0% |
-| ✅ Hooked - Skai originals | in-scope | 79 | 32 | 39 | 39 | 33 | 0 | 0 | 5 | 0 | 100.0% |
+| ✅ Hooked - Skai originals | in-scope | 79 | 32 | 39 | 39 | 33 | 5 | 0 | 0 | 0 | 100.0% |
 | ✅ Sugar Rush - Skai originals | in-scope | 66 | 22 | 34 | 34 | 13 | 20 | 0 | 0 | 0 | 100.0% |
 | ✅ Untamed - Skai originals | in-scope | 72 | 28 | 33 | 33 | 31 | 2 | 0 | 0 | 0 | 100.0% |
 | ✅ Coinflip - Skai originals | in-scope | 46 | 12 | 30 | 30 | 30 | 0 | 0 | 0 | 0 | 100.0% |
@@ -117,7 +117,7 @@ Read the caveat section before quoting that. It is not 71.8% measured parity.
 | ✅ Price Grid - Skai originals | in-scope | 20 | 13 | 5 | 5 | 2 | 3 | 0 | 0 | 0 | 100.0% |
 | ✅ Video Poker - Skai originals | in-scope | 14 | 5 | 2 | 2 | 1 | 1 | 0 | 0 | 0 | 100.0% |
 | Towars Draft (Disregard) | excluded | 53 | 43 | 10 | 0 | 0 | 0 | 0 | 0 | 10 | 0.0% |
-| ✅ Social (18 Sept, 2026) | tombstone | 442 | 40 | 389 | 389 | 240 | 79 | 37 | 32 | 0 | 100.0% |
+| ✅ Social (18 Sept, 2026) | tombstone | 442 | 40 | 389 | 389 | 240 | 82 | 43 | 23 | 0 | 100.0% |
 | ✝️ Trade (moved to "Skai Web App 2") | tombstone | 154 | 37 | 106 | 106 | 59 | 45 | 0 | 1 | 0 | 100.0% |
 | ✝️ Home (moved to "Skai Web App 2") | tombstone | 20 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | ✝️ Wallet (moved to "Skai Web App 2") | tombstone | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
@@ -299,10 +299,9 @@ Ranked by count. These are the unassessed frames.
 3440-64371	3035x469	Timeline
 ```
 
-### 🚧 Collectables — 35 live-only of 165 genuine  _(in-scope)_
+### 🚧 Collectables — 31 live-only of 165 genuine  _(in-scope)_
 
 ```
-15818-73686	354x612	modal
 15816-72218	448x612	modal
 15816-72762	1440x2073	Skai > Trade > Collectables > Home > Leaderboard > Battles > Sample battle (1440 x 900px)
 15812-71706	1440x900	Skai > Trade > Collectables > Home > My cards > Transfer 1VH (1440 x 900px)
@@ -312,10 +311,8 @@ Ranked by count. These are the unassessed frames.
 15805-57668	768x1024	Skai > Play (768 x 1024px)
 15804-46501	768x1024	Skai > Play (768 x 1024px)
 15805-54006	768x1024	Skai > Play (768 x 1024px)
-15805-55180	768x1024	Skai > Play (768 x 1024px)
 15805-52832	768x1024	Skai > Play (768 x 1024px)
 15805-51658	768x1024	Skai > Play (768 x 1024px)
-15805-50484	768x1024	Skai > Play (768 x 1024px)
 15805-49310	768x1024	Skai > Play (768 x 1024px)
 15782-26533	768x1680	Skai > Play (768 x 1024px)
 15782-28820	768x1910	Skai > Play (768 x 1024px)
@@ -332,21 +329,19 @@ Ranked by count. These are the unassessed frames.
 15820-77179	375x812	Skai > Play 1VH (375 x 812px)
 15820-77688	375x812	Skai > Play 1VH (375 x 812px)
 15820-78197	375x812	Skai > Play 1VH (375 x 812px)
-15799-40784	375x812	Skai > Play 1VH (375 x 812px)
 15805-65055	375x812	Skai > Play 1VH (375 x 812px)
 15805-66134	375x812	Skai > Play 1VH (375 x 812px)
 15812-69486	768x1024	Skai > Play (768 x 1024px)
 15812-70342	375x812	Skai > Play 1VH (375 x 812px)
 ```
 
-### ✅ Wallet 2 — 17 live-only of 175 genuine  _(in-scope)_
+### ✅ Wallet 2 — 16 live-only of 175 genuine  _(in-scope)_
 
 ```
 16505-190800	1440x900	Skai > Wallet > continue on web > home > account > security 1VH (1440 x 900px)
 16505-191490	1440x900	Skai > Wallet > continue on web > home > notifications - sample notification (badges) 1VH (1440 x 900px)
 16506-191733	1440x900	Skai > Wallet > continue on web > home > notifications - sample notification (rewards) 1VH (1440 x 900px)
 16506-192046	1440x900	Skai > Wallet > continue on web > home > notifications - sample notification (transaction) 1VH (1440 x 900px)
-16515-196749	1440x900	Skai > Wallet > continue on web > home > swap > review swap 1VH (1440 x 900px)
 16509-194269	1440x900	Skai > Wallet > continue on web > home > request from user - step 2 > share request 1VH (1440 x 900px)
 16512-195168	1440x900	Skai > Wallet > continue on web > home > request with QR - step 2 > share request 1VH (1440 x 900px)
 16515-196357	1440x900	Skai > Wallet > continue on web > home > request with QR - step 2 > share request 1VH (1440 x 900px)
@@ -911,13 +906,14 @@ Ranked by count. These are the unassessed frames.
 
 ## Drift D — one frame, two lanes, two different verdicts
 
-**25 of the 3365 in-scope matched frames (0.7%) are named by two or more rows that DISAGREE on status** — 25 across all scopes. The tables above resolve each one to its worst verdict so no number can flatter, but a resolution is not an agreement: a `done`/`not-started` pair on a single frame means one of the two lanes is wrong, and nothing in the catalog currently says which.
+**26 of the 3370 in-scope matched frames (0.8%) are named by two or more rows that DISAGREE on status** — 26 across all scopes. The tables above resolve each one to its worst verdict so no number can flatter, but a resolution is not an agreement: a `done`/`not-started` pair on a single frame means one of the two lanes is wrong, and nothing in the catalog currently says which.
 
 | the disagreement | frames |
 |---|---:|
 | `done + partial` | 23 |
 | `done + frame-defect + partial` | 1 |
 | `partial + unknown` | 1 |
+| `not-started + partial` | 1 |
 
 ## Drift C — rows that cannot be matched to any live frame
 
@@ -1107,13 +1103,13 @@ Not drift in the frame sense: these rows may describe real, finished work. But t
 
 **3. Coverage is not correctness.** "A row names this node id" is all the matched column claims. It does not mean anyone opened the frame.
 
-**4. Coverage is understated wherever rows carry no node id.** 339 of 27633 status rows (1.2%) name no node id at all, and 982 (3.6%) name none that is a live top-level child — so they cannot be attributed to a frame and contribute nothing to the matched counts above. `apply-status.mjs` folds those rows onto frames by TITLE instead, which is why the registry looks better covered than this report does. Titles are not identities in this library, so the fix is to put node ids in the rows, not to trust the title match. Drift C lists every file, worst first.
+**4. Coverage is understated wherever rows carry no node id.** 339 of 27975 status rows (1.2%) name no node id at all, and 982 (3.5%) name none that is a live top-level child — so they cannot be attributed to a frame and contribute nothing to the matched counts above. `apply-status.mjs` folds those rows onto frames by TITLE instead, which is why the registry looks better covered than this report does. Titles are not identities in this library, so the fix is to put node ids in the rows, not to trust the title match. Drift C lists every file, worst first.
 
 **5. 27 `done` rows say FURNITURE in their own reason.** They are Directory strips and Breakpoint rulers filed as finished work because the vocabulary had no better slot at the time. They should be re-filed as `furniture`, which SCHEMA.md now excludes from the parity denominator. This script already excludes them on the live side, so they inflate no percentage here — but they do inflate any count taken from the rows.
 
-**6. Node-id tokens are filtered, and the filter is measured rather than guessed.** 94232 id-shaped token occurrences across the status files matched no node id and were discarded. Most are source-code line ranges — `points-game/index.ts:5542-5545` yields `5542-5545`, which is indistinguishable by shape from a real node id — plus dates (`2026-08`) and file:line refs (`3:2`). Sample: `2201-2202`, `2026-08`, `3:2`, `2846-2847`, `2:1`, `5:1`, `269-270`, `681-682`. The 666 plausible-shaped unknowns were put to Figma directly (`getNodeByIdAsync` in each of the three files); 616 resolved to a real node and are now classified in Drift B, and the rest are confirmed noise.
+**6. Node-id tokens are filtered, and the filter is measured rather than guessed.** 95177 id-shaped token occurrences across the status files matched no node id and were discarded. Most are source-code line ranges — `points-game/index.ts:5542-5545` yields `5542-5545`, which is indistinguishable by shape from a real node id — plus dates (`2026-08`) and file:line refs (`3:2`). Sample: `2201-2202`, `2026-08`, `3:2`, `2846-2847`, `2:1`, `5:1`, `269-270`, `681-682`. The 666 plausible-shaped unknowns were put to Figma directly (`getNodeByIdAsync` in each of the three files); 616 resolved to a real node and are now classified in Drift B, and the rest are confirmed noise.
 
-**7. A node id is unique only within a Figma file, and status rows do not record one.** 606 live ids exist in more than one of the 4 tracked files — Skai-Web-App-2 began as a copy of Skai-Web-App, so a whole block of ids is duplicated, and SCHEMA.md already records `6330-54594` as home scaffolding in one file and a dice Breakpoint in another. **399 of the 3365 in-scope matches are on such an id.** Inside the roll-up: ✅ Social 319/319, ✅ Trade 1 80/316. Outside it: ✝️ Trade (moved to "Skai Web App 2") 106/106 (tombstone), ✅ Social (18 Sept, 2026) 389/389 (tombstone). No such id is matched on two in-scope pages, so no row counts twice in the headline: each page outside the roll-up is credited with the same rows as the in-scope page whose ids it shares, and only that in-scope page is counted. The fix is a fileKey column on the row; guessing one here would be worse than naming the doubt.
+**7. A node id is unique only within a Figma file, and status rows do not record one.** 606 live ids exist in more than one of the 4 tracked files — Skai-Web-App-2 began as a copy of Skai-Web-App, so a whole block of ids is duplicated, and SCHEMA.md already records `6330-54594` as home scaffolding in one file and a dice Breakpoint in another. **399 of the 3370 in-scope matches are on such an id.** Inside the roll-up: ✅ Social 319/319, ✅ Trade 1 80/316. Outside it: ✝️ Trade (moved to "Skai Web App 2") 106/106 (tombstone), ✅ Social (18 Sept, 2026) 389/389 (tombstone). No such id is matched on two in-scope pages, so no row counts twice in the headline: each page outside the roll-up is credited with the same rows as the in-scope page whose ids it shares, and only that in-scope page is counted. The fix is a fileKey column on the row; guessing one here would be worse than naming the doubt.
 
 **8. 145 in-scope genuine frames still carry a default `Frame N` / `Group N` name.** They cannot be identified from their name at all, by a person or a script — which is its own reason not to trust title matching, and the reason they are counted as genuine rather than assumed empty.
 
