@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T21:16:50.421Z",
+  "generated": "2026-12-17T21:23:47.834Z",
   "families": {
     "home/welcome > onboarding Qs": {
       "section": "home",
@@ -14911,10 +14911,9 @@
     "collectibles/Collectables > Home > My cards > Transfer": {
       "section": "collectibles",
       "family": "Collectables > Home > My cards > Transfer",
-      "frameCount": 3,
+      "frameCount": 2,
       "frames": [
         "kaUnLTKalFjyyNzlKxPQkX:15639-40867",
-        "kaUnLTKalFjyyNzlKxPQkX:15812-71706",
         "kaUnLTKalFjyyNzlKxPQkX:15641-43469"
       ],
       "devices": [
@@ -14971,7 +14970,7 @@
     "collectibles/(section root)": {
       "section": "collectibles",
       "family": "(section root)",
-      "frameCount": 40,
+      "frameCount": 52,
       "frames": [
         "kaUnLTKalFjyyNzlKxPQkX:15752-35085",
         "kaUnLTKalFjyyNzlKxPQkX:15779-24313",
@@ -15012,7 +15011,19 @@
         "kaUnLTKalFjyyNzlKxPQkX:15805-65055",
         "kaUnLTKalFjyyNzlKxPQkX:15805-66134",
         "kaUnLTKalFjyyNzlKxPQkX:15812-69486",
-        "kaUnLTKalFjyyNzlKxPQkX:15812-70342"
+        "kaUnLTKalFjyyNzlKxPQkX:15837-34780",
+        "kaUnLTKalFjyyNzlKxPQkX:15850-52401",
+        "kaUnLTKalFjyyNzlKxPQkX:15851-53281",
+        "kaUnLTKalFjyyNzlKxPQkX:15850-52861",
+        "kaUnLTKalFjyyNzlKxPQkX:15837-34895",
+        "kaUnLTKalFjyyNzlKxPQkX:15833-34485",
+        "kaUnLTKalFjyyNzlKxPQkX:15833-36343",
+        "kaUnLTKalFjyyNzlKxPQkX:15812-70342",
+        "kaUnLTKalFjyyNzlKxPQkX:15841-50698",
+        "kaUnLTKalFjyyNzlKxPQkX:15861-53602",
+        "kaUnLTKalFjyyNzlKxPQkX:15847-51368",
+        "kaUnLTKalFjyyNzlKxPQkX:15833-37132",
+        "kaUnLTKalFjyyNzlKxPQkX:15833-38193"
       ],
       "devices": [
         "tablet",
@@ -15027,12 +15038,13 @@
     "social-v2/Social v2": {
       "section": "social-v2",
       "family": "Social v2",
-      "frameCount": 9,
+      "frameCount": 10,
       "frames": [
         "kaUnLTKalFjyyNzlKxPQkX:15723-38810",
         "kaUnLTKalFjyyNzlKxPQkX:15723-46499",
         "kaUnLTKalFjyyNzlKxPQkX:15723-72957",
         "kaUnLTKalFjyyNzlKxPQkX:15788-65914",
+        "kaUnLTKalFjyyNzlKxPQkX:15855-110823",
         "kaUnLTKalFjyyNzlKxPQkX:15723-53213",
         "kaUnLTKalFjyyNzlKxPQkX:15064-628",
         "kaUnLTKalFjyyNzlKxPQkX:15723-44308",
@@ -15067,6 +15079,25 @@
       "dirs": [],
       "proposedStatus": "not-started"
     },
+    "social-v2/Social v2 > discover > preview community > join community": {
+      "section": "social-v2",
+      "family": "Social v2 > discover > preview community > join community",
+      "frameCount": 2,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15843-127032",
+        "kaUnLTKalFjyyNzlKxPQkX:15853-15974"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "step 2"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
     "social-v2/Social v2 > discover > preview community > Tokens": {
       "section": "social-v2",
       "family": "Social v2 > discover > preview community > Tokens",
@@ -15079,6 +15110,25 @@
         "desktop"
       ],
       "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > discover > preview community > Leaderboard": {
+      "section": "social-v2",
+      "family": "Social v2 > discover > preview community > Leaderboard",
+      "frameCount": 2,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15842-123796",
+        "kaUnLTKalFjyyNzlKxPQkX:15857-116032"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "communities"
+      ],
       "citedFileCount": 0,
       "citedFiles": [],
       "dirs": [],
@@ -15551,16 +15601,160 @@
     "social-v2/Social v2 > sample user profile": {
       "section": "social-v2",
       "family": "Social v2 > sample user profile",
-      "frameCount": 2,
+      "frameCount": 4,
       "frames": [
         "kaUnLTKalFjyyNzlKxPQkX:15791-86453",
+        "kaUnLTKalFjyyNzlKxPQkX:15832-104482",
+        "kaUnLTKalFjyyNzlKxPQkX:15832-105584",
         "kaUnLTKalFjyyNzlKxPQkX:15791-146782"
       ],
       "devices": [
         "desktop"
       ],
       "variants": [
+        "following",
+        "following > unfollow",
         "sidebar open"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > media": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > media",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15835-121488"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > media ALT": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > media ALT",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15835-122568"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > replies": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > replies",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15832-110028"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > token": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > token",
+      "frameCount": 5,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15832-111667",
+        "kaUnLTKalFjyyNzlKxPQkX:15835-116214",
+        "kaUnLTKalFjyyNzlKxPQkX:15835-117325",
+        "kaUnLTKalFjyyNzlKxPQkX:15832-113317",
+        "kaUnLTKalFjyyNzlKxPQkX:15835-114798"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "User PnL chart",
+        "User PnL chart ALT",
+        "position"
+      ],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > active search": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > active search",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15835-120253"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > followers": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > followers",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15832-106732"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > sample user profile > following": {
+      "section": "social-v2",
+      "family": "Social v2 > sample user profile > following",
+      "frameCount": 1,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15832-107809"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [],
+      "citedFileCount": 0,
+      "citedFiles": [],
+      "dirs": [],
+      "proposedStatus": "not-started"
+    },
+    "social-v2/Social v2 > community": {
+      "section": "social-v2",
+      "family": "Social v2 > community",
+      "frameCount": 3,
+      "frames": [
+        "kaUnLTKalFjyyNzlKxPQkX:15855-112064",
+        "kaUnLTKalFjyyNzlKxPQkX:15855-114608",
+        "kaUnLTKalFjyyNzlKxPQkX:15865-118062"
+      ],
+      "devices": [
+        "desktop"
+      ],
+      "variants": [
+        "non selected"
       ],
       "citedFileCount": 0,
       "citedFiles": [],

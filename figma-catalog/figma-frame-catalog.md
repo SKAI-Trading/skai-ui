@@ -1,6 +1,6 @@
 # Figma Frame Catalog — SKAI redesign
 
-_Generated 2026-12-17T21:17:15.179Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
+_Generated 2026-12-17T21:24:13.398Z from `figma-catalog/registry.json`. Files: Skai-Web-App `3sSzw1KewMtUbeLAv7uW0r`, Skai-Web-App-2 `mhF3BkzlTaGiLzJ7kvpmVc`, Skai-Games `M6r9FEn042UWTQD1zvy6GM`, Skai-Web-App-3 `kaUnLTKalFjyyNzlKxPQkX`._
 
 Rebuild: `node figma-catalog/build-registry.mjs && node figma-catalog/catalog-view.mjs > figma-frame-catalog.md`
 
@@ -50,13 +50,13 @@ Readiness is the marker on the Figma page itself (`✅` ready-for-dev, `🚧` un
 | pwa | ✅ | 5 | 5 | 0 | 2 | 5 | 0 | 0 | 0 | 5 |
 | price-grid | ✅ | 20 | 5 | 15 | 1 | 0 | 5 | 0 | 0 | 5 |
 | legal | ✅ | 10 | 0 | 10 | 0 | 0 | 0 | 0 | 0 | 6 |
-| collectibles | 🚧 | 223 | 130 | 93 | 46 | 0 | 64 | 36 | 29 | 0 |
-| social-v2 | 🚧 | 135 | 49 | 86 | 32 | 0 | 0 | 0 | 49 | 0 |
+| collectibles | 🚧 | 234 | 141 | 93 | 46 | 0 | 64 | 36 | 40 | 0 |
+| social-v2 | 🚧 | 174 | 70 | 104 | 42 | 0 | 0 | 0 | 70 | 0 |
 | user-flow | 🚧 | 3 | 3 | 0 | 2 | 0 | 0 | 0 | 3 | 0 |
 | missing-play-images | 📍 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | master-sheet | 📍 | 46 | 0 | 46 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cover-images | 📍 | 48 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | 6 |
-| **all** | | **5349** | **2695** | | | **1697** | **763** | **106** | **129** | **1032** |
+| **all** | | **5399** | **2727** | | | **1697** | **763** | **106** | **161** | **1032** |
 
 ### Drift against live Figma
 
@@ -79,8 +79,6 @@ Frames that exist in Figma but are not in the catalog:
 | ✅ Keno - Skai originals | 28 | 27 | -1 |
 | ✅ Towers - Skai originals | 31 | 30 | -1 |
 | ✅ Rock Paper Scissors - Skai originals | 25 | 24 | -1 |
-| 🚧 Social v2 | 135 | 174 | 39 |
-| 🚧 Collectables | 223 | 234 | 11 |
 
 ### Pages with no section
 
@@ -795,7 +793,7 @@ _No titled screens yet._
 
 | Family | Frames | Devices | Variants | Impl / status | Example |
 |--------|-------:|---------|----------|---------------|---------|
-| (section root) | 40 | tablet, mobile | - | partial/not-started | [15752-35085](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15752-35085&m=dev) |
+| (section root) | 52 | tablet, mobile | - | partial/not-started | [15752-35085](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15752-35085&m=dev) |
 | Collectables > Home | 10 | desktop | not signed in; not signed in > Login; not signed in > Sign up; not signed in > Sign up - referral open; not signed in > Sign up - referral open > with external wallet - Phantom; not signed in > Login > Email verification … | partial | [15375-78805](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15375-78805&m=dev) |
 | Collectables > Home > My cards > Deposit | 6 | desktop | empty; helpful tips - step 3 > Shipment created; helpful tips; helpful tips - step 2; helpful tips - step 3 | partial/not-started/blocked-on-backend | [15613-30793](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15613-30793&m=dev) |
 | Collectables > Markets | 5 | desktop | with card behaviour (hover on price area); with sidebar open; with sidebar open / halfway | partial | [15456-56373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15456-56373&m=dev) |
@@ -805,7 +803,6 @@ _No titled screens yet._
 | Collectables > Markets > Sample product | 3 | desktop | - | partial | [15512-19207](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15512-19207&m=dev) |
 | Collectables > Home > Leaderboard > Battles > Sample battle | 3 | desktop | messaging | partial/not-started | [15539-132712](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15539-132712&m=dev) |
 | Collectables > Home > Open packs > Sample product | 3 | desktop | multiple content pack | partial | [15544-138726](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15544-138726&m=dev) |
-| Collectables > Home > My cards > Transfer | 3 | desktop | select user | not-started | [15639-40867](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15639-40867&m=dev) |
 | Collectables > Home > My cards > Transfer > step 3 | 3 | desktop | review; review - confirm; review - confirm > Successful | not-started | [15641-44836](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15641-44836&m=dev) |
 | Collectables > Home > Leaderboard > Battles > Start a battle | 2 | desktop | - | partial | [15535-120817](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15535-120817&m=dev) |
 | Collectables > Home > Signed in | 2 | desktop | old user; new user | partial | [15455-53373](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15455-53373&m=dev) |
@@ -813,6 +810,7 @@ _No titled screens yet._
 | Collectables > Home > Open packs | 2 | desktop | - | partial | [15529-114415](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15529-114415&m=dev) |
 | Collectables > Home > Open packs > Sample product > Open pack > run process | 2 | desktop | - | partial | [15546-143000](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15546-143000&m=dev) |
 | Collectables > Home > My cards > Withdraw > step 4 | 2 | desktop | review; review > Successful | not-started | [15610-26970](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15610-26970&m=dev) |
+| Collectables > Home > My cards > Transfer | 2 | desktop | select user | not-started | [15639-40867](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15639-40867&m=dev) |
 | Collectables | 1 | desktop | - | partial | [15368-72983](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15368-72983&m=dev) |
 | Collectables > Home > Leaderboard | 1 | desktop | - | partial | [15450-23474](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15450-23474&m=dev) |
 | Collectables > Home > Leaderboard > Battles | 1 | desktop | - | partial | [15534-115878](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15534-115878&m=dev) |
@@ -846,13 +844,17 @@ _No titled screens yet._
 
 | Family | Frames | Devices | Variants | Impl / status | Example |
 |--------|-------:|---------|----------|---------------|---------|
-| Social v2 | 9 | desktop | sidebar open; scenario 2 | unknown | [15723-38810](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15723-38810&m=dev) |
+| Social v2 | 10 | desktop | sidebar open; scenario 2 | unknown | [15723-38810](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15723-38810&m=dev) |
+| Social v2 > sample user profile > token | 5 | desktop | User PnL chart; User PnL chart ALT; position | unknown | [15832-111667](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15832-111667&m=dev) |
+| Social v2 > sample user profile | 4 | desktop | following; following > unfollow; sidebar open | unknown | [15791-86453](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15791-86453&m=dev) |
 | Social v2 > discover | 3 | desktop | list view | unknown | [15788-71658](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15788-71658&m=dev) |
 | Social v2 > messages > sample conversation | 3 | desktop | scroll effect | unknown | [15726-79323](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15726-79323&m=dev) |
 | Social v2 > create post | 3 | desktop | empty; with attached image | unknown | [15723-61055](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15723-61055&m=dev) |
+| Social v2 > community | 3 | desktop | non selected | unknown | [15855-112064](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15855-112064&m=dev) |
+| Social v2 > discover > preview community > join community | 2 | desktop | step 2 | unknown | [15843-127032](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15843-127032&m=dev) |
 | Social v2 > discover > preview community > Tokens | 2 | desktop | - | unknown | [15254-76223](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15254-76223&m=dev) |
+| Social v2 > discover > preview community > Leaderboard | 2 | desktop | communities | unknown | [15842-123796](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15842-123796&m=dev) |
 | Social v2 > messages | 2 | desktop | empty | unknown | [15723-76180](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15723-76180&m=dev) |
-| Social v2 > sample user profile | 2 | desktop | sidebar open | unknown | [15791-86453](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15791-86453&m=dev) |
 | Social v2 > discover > preview community | 1 | desktop | - | unknown | [15121-125789](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15121-125789&m=dev) |
 | Social v2 > discover ALT | 1 | desktop | - | unknown | [15788-69738](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15788-69738&m=dev) |
 | Social v2 > messages > sample conversation > dropdown options | 1 | desktop | - | unknown | [15787-53011](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15787-53011&m=dev) |
@@ -878,6 +880,12 @@ _No titled screens yet._
 | Social v2 ALT 5b | 1 | desktop | - | unknown | [15350-13670](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15350-13670&m=dev) |
 | Social v2 ALT 3B | 1 | desktop | - | unknown | [15309-75287](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15309-75287&m=dev) |
 | Social v2 ALT 4 | 1 | desktop | - | unknown | [15309-74004](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15309-74004&m=dev) |
+| Social v2 > sample user profile > media | 1 | desktop | - | unknown | [15835-121488](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15835-121488&m=dev) |
+| Social v2 > sample user profile > media ALT | 1 | desktop | - | unknown | [15835-122568](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15835-122568&m=dev) |
+| Social v2 > sample user profile > replies | 1 | desktop | - | unknown | [15832-110028](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15832-110028&m=dev) |
+| Social v2 > sample user profile > active search | 1 | desktop | - | unknown | [15835-120253](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15835-120253&m=dev) |
+| Social v2 > sample user profile > followers | 1 | desktop | - | unknown | [15832-106732](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15832-106732&m=dev) |
+| Social v2 > sample user profile > following | 1 | desktop | - | unknown | [15832-107809](https://www.figma.com/design/kaUnLTKalFjyyNzlKxPQkX/Skai-Web-App-3?node-id=15832-107809&m=dev) |
 
 ## User-flow
 
