@@ -1,0 +1,2 @@
+# key	status	primaryFile	route	reason	bp
+15805-51658	not-started	-	-	HQ-2640, 2026-12-17: page Collectables is in-scope (live/_pages.json). Frame is a 768x1024 Play board: tablet header, ticker, bottom nav and an Email verification modal overlay with code inputs. It is sign-in/Play chrome, not a collectables screen, so nothing under src/components/collectables applies; not built and not measured. Left: compare with the Play hub 768 board and the email-verification dialog in the app, then build any difference in their own files (the claim must be extended).
